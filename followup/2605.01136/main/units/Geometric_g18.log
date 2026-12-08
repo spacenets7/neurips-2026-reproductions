@@ -1,0 +1,22 @@
+[check] Geometric Fig2: starting
+[check] Geometric Fig2: precomputing exact ER probabilities for 6503 edges
+[check] Geometric Fig2: ER probability stats min=9.172e-05, median=1.522e-04, max=3.145e-03
+Traceback (most recent call last):
+  File "~/campaign/repo/followup/2605.01136/spectral_followup.py", line 182, in _unit_job
+    return run_unit(family, master_seed_for(g, bench), repeats, d, graph_index=g)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/campaign/repo/followup/2605.01136/spectral_followup.py", line 120, in run_unit
+    sel, traj, fin = au.run_fig2_family(family, A, X, cfg, search_seed=search_seed, repeat_seed_base=repeat_base)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/campaign/work/2605.01136/synthetic_final.py", line 568, in run_fig2_family
+    out = select_budget_for_target(A, er_sampler, c_grid, target, search_seed + 1000 * i)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/campaign/work/2605.01136/synthetic_final.py", line 483, in select_budget_for_target
+    eps_emp, lam_min, lam_max = empirical_epsilon_exact(L, combinatorial_laplacian(As))
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/campaign/work/2605.01136/synthetic_final.py", line 295, in empirical_epsilon_exact
+    lam = eigh(A, Bm, eigvals_only=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/campaign/work/2605.01136/.venv/lib/python3.11/site-packages/scipy/linalg/_decomp.py", line 592, in eigh
+    raise LinAlgError(f'The leading minor of order {info-n} of B is not '
+numpy.linalg.LinAlgError: The leading minor of order 319 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.

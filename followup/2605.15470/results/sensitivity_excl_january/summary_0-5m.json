@@ -1,0 +1,129 @@
+{
+ "status": "descriptive post-hoc sensitivity; not pre-registered; does not replace the primary result",
+ "rule": "exclude observation dates in 2024-01",
+ "seed": 260515470,
+ "bootstrap_reps": 10000,
+ "block_length": 4,
+ "leads": {
+  "1": {
+   "all_52": {
+    "n_inits": 52,
+    "obs_dates": "2024-01-04 .. 2024-12-26",
+    "valid_obs": 76363,
+    "njord_rmse": 0.777382022179112,
+    "glo12_matched": {
+     "matched_obs": 76363,
+     "rmse_njord": 0.7773820218871892,
+     "rmse_glo12": 0.7933584269728905,
+     "delta_glo12_minus_njord": 0.015976405085701306,
+     "weeks_njord_lower": 41,
+     "weeks": 52,
+     "delta_ci95_block": [
+      0.00918229933215533,
+      0.022911209815821967
+     ]
+    },
+    "njord_rmse_ci95_block": [
+     0.6570128930350833,
+     0.9032414931867314
+    ]
+   },
+   "excl_january": {
+    "n_inits": 48,
+    "obs_dates": "2024-02-01 .. 2024-12-26",
+    "valid_obs": 60877,
+    "njord_rmse": 0.8357697957360914,
+    "glo12_matched": {
+     "matched_obs": 60877,
+     "rmse_njord": 0.8357697954203588,
+     "rmse_glo12": 0.8507147660567922,
+     "delta_glo12_minus_njord": 0.014944970636433408,
+     "weeks_njord_lower": 38,
+     "weeks": 48,
+     "delta_ci95_block": [
+      0.008018456493735606,
+      0.022407924372699627
+     ]
+    },
+    "njord_rmse_ci95_block": [
+     0.7217324028807431,
+     0.9351943807370751
+    ]
+   },
+   "january_only": {
+    "n_inits": 4,
+    "obs_dates": "2024-01-04 .. 2024-01-25",
+    "valid_obs": 15486,
+    "njord_rmse": 0.4837965500224679,
+    "glo12_matched": {
+     "matched_obs": 15486,
+     "rmse_njord": 0.4837965498535882,
+     "rmse_glo12": 0.5086479508907658,
+     "delta_glo12_minus_njord": 0.024851401037177534,
+     "weeks_njord_lower": 3,
+     "weeks": 4
+    }
+   }
+  },
+  "3": {
+   "all_52": {
+    "n_inits": 52,
+    "obs_dates": "2024-01-06 .. 2024-12-28",
+    "valid_obs": 75538,
+    "njord_rmse": 0.8323420834748515,
+    "glo12_matched": {
+     "matched_obs": 75534,
+     "rmse_njord": 0.8322975809705676,
+     "rmse_glo12": 0.8632611751565429,
+     "delta_glo12_minus_njord": 0.030963594185975274,
+     "weeks_njord_lower": 38,
+     "weeks": 52,
+     "delta_ci95_block": [
+      0.01084756108873285,
+      0.05324045259215359
+     ]
+    },
+    "njord_rmse_ci95_block": [
+     0.7105422709900617,
+     0.9639108859121526
+    ]
+   },
+   "excl_january": {
+    "n_inits": 48,
+    "obs_dates": "2024-02-03 .. 2024-12-28",
+    "valid_obs": 59447,
+    "njord_rmse": 0.8704217150480987,
+    "glo12_matched": {
+     "matched_obs": 59443,
+     "rmse_njord": 0.8703701461500604,
+     "rmse_glo12": 0.889384023722402,
+     "delta_glo12_minus_njord": 0.01901387757234163,
+     "weeks_njord_lower": 34,
+     "weeks": 48,
+     "delta_ci95_block": [
+      0.007303261412299986,
+      0.0330556605676302
+     ]
+    },
+    "njord_rmse_ci95_block": [
+     0.7288332789022155,
+     0.9946744815663542
+    ]
+   },
+   "january_only": {
+    "n_inits": 4,
+    "obs_dates": "2024-01-06 .. 2024-01-27",
+    "valid_obs": 16091,
+    "njord_rmse": 0.673234367711094,
+    "glo12_matched": {
+     "matched_obs": 16091,
+     "rmse_njord": 0.6732343675573489,
+     "rmse_glo12": 0.7590028644948733,
+     "delta_glo12_minus_njord": 0.08576849693752442,
+     "weeks_njord_lower": 4,
+     "weeks": 4
+    }
+   }
+  }
+ }
+}

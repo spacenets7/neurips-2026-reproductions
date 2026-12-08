@@ -1,0 +1,13 @@
+{
+ "user": 49.683,
+ "nice": 0.0,
+ "system": 0.667,
+ "idle": 49.598,
+ "iowait": 0.034,
+ "irq": 0.0,
+ "softirq": 0.017,
+ "steal": 0.0,
+ "guest": 0.0,
+ "guest_nice": 0.0,
+ "total_jiffies": 17529
+}

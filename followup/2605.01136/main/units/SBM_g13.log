@@ -1,0 +1,17 @@
+[check] SBM Fig2: starting
+[check] SBM Fig2: precomputing exact ER probabilities for 4474 edges
+[check] SBM Fig2: ER probability stats min=1.332e-04, median=2.205e-04, max=3.755e-04
+[check] SBM Fig2 target=0.18: selected c=7.687, q=14189, eps=0.358
+[check] SBM Fig2 target=0.26: selected c=6.122, q=11299, eps=0.386
+[check] SBM Fig2 target=0.36: selected c=8.000, q=14766, eps=0.350
+[check] SBM Fig2 target=0.48: selected c=5.496, q=10144, eps=0.487
+[check] SBM Fig2 target=0.60: selected c=4.557, q=8410, eps=0.600
+[check] SBM Fig2 target=0.72: selected c=2.991, q=5521, eps=0.717
+[check] SBM Fig2 target=0.18 repeat=0: eps=0.372, final_gap_one=0.007, final_gap_two=0.004
+[check] SBM Fig2 target=0.26 repeat=0: eps=0.443, final_gap_one=0.007, final_gap_two=0.004
+[check] SBM Fig2 target=0.36 repeat=0: eps=0.402, final_gap_one=0.005, final_gap_two=0.003
+[check] SBM Fig2 target=0.48 repeat=0: eps=0.436, final_gap_one=0.007, final_gap_two=0.004
+[check] SBM Fig2 target=0.60 repeat=0: eps=0.444, final_gap_one=0.009, final_gap_two=0.006
+[check] SBM Fig2 target=0.72 repeat=0: eps=0.630, final_gap_one=0.009, final_gap_two=0.004
+[check] SBM diag: precomputing exact ER probabilities for 4474 edges
+[check] SBM diag: ER probability stats min=1.332e-04, median=2.205e-04, max=3.755e-04

@@ -1,0 +1,10 @@
+2026-12-08 07:28:36.542484: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1796714916.576649   18672 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1796714916.586627   18672 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-08 07:28:52.419526: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:152] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+ENV {"python": "3.12.3", "platform": "Linux-7.0.0-1017-gcp-x86_64-with-glibc2.39", "cpu_count": 2, "threads_arg": 1, "tf_intra": 1, "tf_gpus": [], "upstream_file": "~/rmogp/experiments/energy_efficiency/energy_efficiency.py", "numpy": "1.26.4", "scipy": "1.17.1", "scikit-learn": "1.9.1", "tensorflow": "2.18.1", "tf-keras": "2.18.0", "tensorflow-probability": "0.25.0", "gpflow": "2.11.3", "pandas": "3.0.6", "openpyxl": "3.1.5"}
+DATA X(768, 8) Y(768, 2) file_sha256=0089fcffc1415e41e2ff63730cca5280efe54fc43d722dfde1b0aaa808e35dc4
+CONFIG scenarios=['uniform'] eps=0.1 maxiter=None repo_tol={'MOGP': 1e-05, 'R-MOGP': 1e-05, 't-MOGP': 1e-05, 'L-MOGP': 1e-06} tols=['repo'] methods=['R-MOGP'] splits=[1]
+FIT uniform split=1 R-MOGP tol=1e-05 rmse=0.13956059448409228 runtime=53.19s cpu=41.27s nfev=23 nit=21 status=0 grad_inf=0.2147777748351285 penalty=0 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+DONE new_fits=1 maxrss_mb=751

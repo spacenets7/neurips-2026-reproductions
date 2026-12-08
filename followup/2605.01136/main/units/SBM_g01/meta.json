@@ -1,0 +1,26 @@
+{
+  "family": "SBM",
+  "graph": 1,
+  "master_seed": 2000000,
+  "repeats": 1,
+  "seconds_total": 11.878547191619873,
+  "seconds_graph_and_fallback_check": 0.14646482467651367,
+  "seconds_author_fig2": 11.268516063690186,
+  "nonfinite_gap_values": 0,
+  "pid": 24397,
+  "env": {
+    "python": "3.11.15",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "platform": "Linux-7.0.0-1017-gcp-x86_64-with-glibc2.39",
+    "author_commit": "06032f75ce27a69efe48d44fb87df185a781a9a5",
+    "author_sha256": "5b640f27a7d4560b7ff6c4d1e8aac8ede3d0a5898932ae6d568f7863a6c358a9",
+    "blas_threads": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "status": "done"
+}

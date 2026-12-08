@@ -1,0 +1,124 @@
+run tw-main-r4: timer rdtsc at 2800201080 Hz (measured), read-pair overhead p50 36 ticks
+sentinel support/nt500_md4_h16/lightgbm/panel: reference 1, drift above 2.0%
+  0 warm-up after 0 cells: ok
+  1 measure after 0 cells: ok; first-load effect treewalker/all-on/serving -0.3%, treewalker_fullwalk/-/serving +0.2%
+
+scenario_credit/lightgbm/whatif-v1-k1-G128: 2000 groups, 256000 rows
+  sample: fraction 0.2560, 512 of 2000 groups, 65,536 of 256,000 rows (expected 65,536, +0.0%)
+  oracle: pass on 512 rows
+  serving: 4 rounds x 12 blocks, stopped by precision
+  method                  variant                           mode       latency       p5-p95 blocks  speedup  95% interval         p99 us    us/row  row-wtd  95% interval
+  treewalker              all-on                            serving      75.39         73.82-76.79    1.000  [1.000, 1.000]        99.46    0.5903    1.000  [1.000, 1.000]
+  treewalker_fullwalk     -                                 serving    1629.15     1613.87-1637.43   21.608  [21.394, 21.769]    1715.67   12.6628   21.451  [21.302, 21.599]
+
+scenario_credit/lightgbm/whatif-v1-k1-G16: 2000 groups, 32000 rows
+  oracle: pass on 512 rows
+  serving: 4 rounds x 12 blocks, stopped by precision
+  method                  variant                           mode       latency       p5-p95 blocks  speedup  95% interval         p99 us    us/row  row-wtd  95% interval
+  treewalker              all-on                            serving      40.67         39.72-41.20    1.000  [1.000, 1.000]        55.36    2.5676    1.000  [1.000, 1.000]
+  treewalker_fullwalk     -                                 serving     247.31       245.33-248.99    6.080  [6.049, 6.128]       283.55   15.5460    6.055  [6.032, 6.076]
+
+scenario_credit/lightgbm/whatif-v1-k1-G4: 2000 groups, 8000 rows
+  oracle: pass on 256 rows
+  serving: 4 rounds x 12 blocks, stopped by precision
+  method                  variant                           mode       latency       p5-p95 blocks  speedup  95% interval         p99 us    us/row  row-wtd  95% interval
+  treewalker              all-on                            serving      32.15         31.61-33.13    1.000  [1.000, 1.000]        47.64    8.2532    1.000  [1.000, 1.000]
+  treewalker_fullwalk     -                                 serving      74.44         72.06-75.10    2.315  [2.279, 2.325]       101.63   18.9272    2.293  [2.262, 2.317]
+
+scenario_credit/lightgbm/whatif-v1-k1-G64: 2000 groups, 128000 rows
+  sample: fraction 0.5120, 1024 of 2000 groups, 65,536 of 128,000 rows (expected 65,536, +0.0%)
+  oracle: pass on 512 rows
+  serving: 4 rounds x 12 blocks, stopped by precision
+  method                  variant                           mode       latency       p5-p95 blocks  speedup  95% interval         p99 us    us/row  row-wtd  95% interval
+  treewalker              all-on                            serving      53.57         52.63-55.05    1.000  [1.000, 1.000]        70.50    0.8414    1.000  [1.000, 1.000]
+  treewalker_fullwalk     -                                 serving     890.88       886.34-898.01   16.631  [16.485, 16.762]     950.38   13.8439   16.453  [16.354, 16.553]
+
+scenario_credit/lightgbm/whatif-v1-k2-G128: 2000 groups, 256000 rows
+  sample: fraction 0.2560, 512 of 2000 groups, 65,536 of 256,000 rows (expected 65,536, +0.0%)
+  oracle: pass on 512 rows
+  serving: 4 rounds x 12 blocks, stopped by precision
+  method                  variant                           mode       latency       p5-p95 blocks  speedup  95% interval         p99 us    us/row  row-wtd  95% interval
+  treewalker              all-on                            serving      93.64         91.43-94.88    1.000  [1.000, 1.000]       120.83    0.7283    1.000  [1.000, 1.000]
+  treewalker_fullwalk     -                                 serving    1655.85     1643.96-1666.64   17.684  [17.538, 17.829]    1749.41   12.8888   17.698  [17.572, 17.828]
+
+scenario_credit/lightgbm/whatif-v1-k2-G16: 2000 groups, 32000 rows
+  oracle: pass on 512 rows
+  serving: 4 rounds x 12 blocks, stopped by precision
+  method                  variant                           mode       latency       p5-p95 blocks  speedup  95% interval         p99 us    us/row  row-wtd  95% interval
+  treewalker              all-on                            serving      50.70         49.95-51.55    1.000  [1.000, 1.000]        69.11    3.1794    1.000  [1.000, 1.000]
+  treewalker_fullwalk     -                                 serving     254.69       252.46-256.47    5.024  [5.001, 5.057]       301.96   16.0130    5.036  [5.018, 5.056]
+
+scenario_credit/lightgbm/whatif-v1-k2-G4: 2000 groups, 8000 rows
+  oracle: pass on 256 rows
+  serving: 4 rounds x 12 blocks, stopped by precision
+  method                  variant                           mode       latency       p5-p95 blocks  speedup  95% interval         p99 us    us/row  row-wtd  95% interval
+  treewalker              all-on                            serving      39.91         39.31-40.58    1.000  [1.000, 1.000]        55.81   10.0722    1.000  [1.000, 1.000]
+  treewalker_fullwalk     -                                 serving      75.92         74.71-76.78    1.902  [1.886, 1.920]       102.95   19.3079    1.917  [1.909, 1.925]
+
+scenario_credit/lightgbm/whatif-v1-k2-G64: 2000 groups, 128000 rows
+  sample: fraction 0.5120, 1024 of 2000 groups, 65,536 of 128,000 rows (expected 65,536, +0.0%)
+  oracle: pass on 512 rows
+  serving: 4 rounds x 12 blocks, stopped by precision
+  method                  variant                           mode       latency       p5-p95 blocks  speedup  95% interval         p99 us    us/row  row-wtd  95% interval
+  treewalker              all-on                            serving      70.33         69.19-71.34    1.000  [1.000, 1.000]       100.37    1.1032    1.000  [1.000, 1.000]
+  treewalker_fullwalk     -                                 serving     907.18       903.26-912.06   12.899  [12.826, 12.987]     992.91   14.1667   12.842  [12.752, 12.924]
+
+scenario_credit/lightgbm/whatif-v1-k4-G128: 2000 groups, 256000 rows
+  sample: fraction 0.2560, 512 of 2000 groups, 65,536 of 256,000 rows (expected 65,536, +0.0%)
+  oracle: pass on 512 rows
+  serving: 4 rounds x 12 blocks, stopped by precision
+  method                  variant                           mode       latency       p5-p95 blocks  speedup  95% interval         p99 us    us/row  row-wtd  95% interval
+  treewalker              all-on                            serving     124.86       120.79-128.31    1.000  [1.000, 1.000]       177.25    0.9691    1.000  [1.000, 1.000]
+  treewalker_fullwalk     -                                 serving    1726.18     1710.63-1744.91   13.825  [13.656, 13.976]    1864.26   13.4830   13.913  [13.693, 14.099]
+
+scenario_credit/lightgbm/whatif-v1-k4-G16: 2000 groups, 32000 rows
+  oracle: pass on 512 rows
+  serving: 4 rounds x 12 blocks, stopped by precision
+  method                  variant                           mode       latency       p5-p95 blocks  speedup  95% interval         p99 us    us/row  row-wtd  95% interval
+  treewalker              all-on                            serving      67.99         65.30-69.09    1.000  [1.000, 1.000]        91.31    4.2370    1.000  [1.000, 1.000]
+  treewalker_fullwalk     -                                 serving     270.34       266.98-272.34    3.977  [3.946, 4.009]       315.84   16.9873    4.009  [3.992, 4.027]
+
+scenario_credit/lightgbm/whatif-v1-k4-G4: 2000 groups, 8000 rows
+  oracle: pass on 256 rows
+  serving: 4 rounds x 12 blocks, stopped by precision
+  method                  variant                           mode       latency       p5-p95 blocks  speedup  95% interval         p99 us    us/row  row-wtd  95% interval
+  treewalker              all-on                            serving      50.69         49.49-52.11    1.000  [1.000, 1.000]        71.82   12.8753    1.000  [1.000, 1.000]
+  treewalker_fullwalk     -                                 serving      78.93         77.31-80.45    1.557  [1.544, 1.574]       105.44   20.0422    1.557  [1.544, 1.569]
+
+scenario_credit/lightgbm/whatif-v1-k4-G64: 2000 groups, 128000 rows
+  sample: fraction 0.5120, 1024 of 2000 groups, 65,536 of 128,000 rows (expected 65,536, +0.0%)
+  oracle: pass on 512 rows
+  serving: 4 rounds x 12 blocks, stopped by precision
+  method                  variant                           mode       latency       p5-p95 blocks  speedup  95% interval         p99 us    us/row  row-wtd  95% interval
+  treewalker              all-on                            serving      94.36         92.90-95.69    1.000  [1.000, 1.000]       121.65    1.4650    1.000  [1.000, 1.000]
+  treewalker_fullwalk     -                                 serving     947.32       940.26-951.99   10.039  [9.947, 10.121]     1030.92   14.7882   10.094  [10.039, 10.145]
+
+scenario_credit/lightgbm/whatif-v1-k8-G128: 2000 groups, 256000 rows
+  sample: fraction 0.2560, 512 of 2000 groups, 65,536 of 256,000 rows (expected 65,536, +0.0%)
+  oracle: pass on 512 rows
+  serving: 4 rounds x 12 blocks, stopped by precision
+  method                  variant                           mode       latency       p5-p95 blocks  speedup  95% interval         p99 us    us/row  row-wtd  95% interval
+  treewalker              all-on                            serving     180.68       166.12-191.77    1.000  [1.000, 1.000]       238.68    1.3880    1.000  [1.000, 1.000]
+  treewalker_fullwalk     -                                 serving    1838.87     1801.00-1870.06   10.177  [9.853, 10.321]     2047.15   14.3128   10.312  [10.202, 10.446]
+
+scenario_credit/lightgbm/whatif-v1-k8-G16: 2000 groups, 32000 rows
+  oracle: pass on 512 rows
+  serving: 4 rounds x 12 blocks, stopped by precision
+  method                  variant                           mode       latency       p5-p95 blocks  speedup  95% interval         p99 us    us/row  row-wtd  95% interval
+  treewalker              all-on                            serving      90.92         89.12-92.32    1.000  [1.000, 1.000]       120.65    5.5862    1.000  [1.000, 1.000]
+  treewalker_fullwalk     -                                 serving     290.08       287.96-295.33    3.190  [3.160, 3.222]       397.86   18.2724    3.271  [3.242, 3.306]
+
+scenario_credit/lightgbm/whatif-v1-k8-G4: 2000 groups, 8000 rows
+  oracle: pass on 256 rows
+  serving: 4 rounds x 12 blocks, stopped by precision
+  method                  variant                           mode       latency       p5-p95 blocks  speedup  95% interval         p99 us    us/row  row-wtd  95% interval
+  treewalker              all-on                            serving      62.55         60.87-63.15    1.000  [1.000, 1.000]        87.54   15.6432    1.000  [1.000, 1.000]
+  treewalker_fullwalk     -                                 serving      82.18         79.95-83.83    1.314  [1.304, 1.332]       111.24   20.8829    1.335  [1.328, 1.342]
+
+scenario_credit/lightgbm/whatif-v1-k8-G64: 2000 groups, 128000 rows
+  sample: fraction 0.5120, 1024 of 2000 groups, 65,536 of 128,000 rows (expected 65,536, +0.0%)
+  oracle: pass on 512 rows
+  serving: 4 rounds x 12 blocks, stopped by precision
+  method                  variant                           mode       latency       p5-p95 blocks  speedup  95% interval         p99 us    us/row  row-wtd  95% interval
+  treewalker              all-on                            serving     134.28       129.47-136.65    1.000  [1.000, 1.000]       175.98    2.0416    1.000  [1.000, 1.000]
+  treewalker_fullwalk     -                                 serving    1008.34      997.47-1016.35    7.509  [7.422, 7.639]      1125.61   15.6989    7.690  [7.628, 7.752]

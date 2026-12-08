@@ -1,0 +1,67 @@
+{
+  "note": "Timing only. Throwaway seeds 9.01e8, 9.02e8 (never analysed). BLAS OMP/OPENBLAS/MKL threads=1 per worker. Host: 2 vCPU = 2 hyperthreads of one core; other agents idle except lock holder.",
+  "wall": {
+    "1": 27.999109745025635,
+    "2": 25.37588882446289
+  },
+  "speedup_2_vs_1": 1.1033745433986102,
+  "per_unit": [
+    {
+      "workers": 1,
+      "unit": "Geometric_g00",
+      "master_seed": 901000000,
+      "seconds": 6.728245735168457,
+      "pid": 23557
+    },
+    {
+      "workers": 1,
+      "unit": "Geometric_g01",
+      "master_seed": 902000000,
+      "seconds": 6.74652886390686,
+      "pid": 23557
+    },
+    {
+      "workers": 1,
+      "unit": "SBM_g00",
+      "master_seed": 901000000,
+      "seconds": 7.315337896347046,
+      "pid": 23557
+    },
+    {
+      "workers": 1,
+      "unit": "SBM_g01",
+      "master_seed": 902000000,
+      "seconds": 6.821589231491089,
+      "pid": 23557
+    },
+    {
+      "workers": 2,
+      "unit": "Geometric_g00",
+      "master_seed": 901000000,
+      "seconds": 12.940697193145752,
+      "pid": 23588
+    },
+    {
+      "workers": 2,
+      "unit": "Geometric_g01",
+      "master_seed": 902000000,
+      "seconds": 11.737745761871338,
+      "pid": 23588
+    },
+    {
+      "workers": 2,
+      "unit": "SBM_g00",
+      "master_seed": 901000000,
+      "seconds": 12.816012859344482,
+      "pid": 23587
+    },
+    {
+      "workers": 2,
+      "unit": "SBM_g01",
+      "master_seed": 902000000,
+      "seconds": 11.798074722290039,
+      "pid": 23587
+    }
+  ],
+  "determinism": "final.csv and diag.csv byte-identical between 1- and 2-worker runs for all 4 units"
+}

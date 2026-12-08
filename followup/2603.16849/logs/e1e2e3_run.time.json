@@ -1,0 +1,13 @@
+{
+ "cmd": [
+  "sh",
+  "-c",
+  "~/gist_audit/.venv/bin/python -B -W ignore gist_operator_diagnostic.py --repo ~/campaign/work/2603.16849/gist --out results > logs/e1e2e3_run.log 2> logs/e1e2e3_run.stderr"
+ ],
+ "start_utc": "2026-12-08T07:30:34.867186+00:00",
+ "wall_s": 56.807,
+ "exit": 0,
+ "user_s": 65.039391,
+ "sys_s": 1.4328159999999999,
+ "max_rss_kib": 516800
+}

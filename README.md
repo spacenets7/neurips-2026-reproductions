@@ -12,6 +12,10 @@ Five independent reproductions of NeurIPS 2026 results in graph neural networks,
 | **R-MOGP** · Table 2 | **Outlier advantage reproduced.** The robust method reduced RMSE in both contamination scenarios. The exact clean-data row remains inconclusive. Across 30 fresh clean splits, the mean paired gap was −0.00064 RMSE. | [Reproduction](papers/2510.26401/README.md) · [Space](https://huggingface.co/spaces/spacenets/2510.26401) · [Trace](traces/2510.26401/README.md) |
 | **Njord** · Table 11 | **Verified under the pinned observation selector.** All five surface-temperature RMSEs match to three decimals. Lead days 1 and 3 use only the January 3 forecast initialization. | [Reproduction](papers/2605.15470/README.md) · [Space](https://huggingface.co/spaces/spacenets/2605.15470) · [Trace](traces/2605.15470/README.md) |
 
+## Follow-up campaign
+
+[followup/](followup/README.md) adds pre-registered follow-up runs for all five papers. These include fresh seeds and splits, repeated benchmark rounds, an operator-level GIST diagnostic, and scoring of every Njord initialization at leads 1 and 3. Each paper folder states the frozen protocol, results, failures, caveats and the effect on the verdicts above. The published results above are unchanged.
+
 ## Verify the saved evidence
 
 Run this from the repository root with Python 3.11 or later. The verifier uses the standard library and checks the bundled results and checksums offline.

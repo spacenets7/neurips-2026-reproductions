@@ -1,0 +1,72 @@
+{
+  "fixed_support/coord": {
+    "gram": [
+      [
+        "1/2",
+        "1/44"
+      ],
+      [
+        "1/44",
+        "1/2"
+      ]
+    ],
+    "cross_weight": "1/23",
+    "cross_weight_float": 0.043478260869565216
+  },
+  "fixed_support/rot": {
+    "gram": [
+      [
+        "1/2",
+        "5/22"
+      ],
+      [
+        "5/22",
+        "1/2"
+      ]
+    ],
+    "cross_weight": "5/16",
+    "cross_weight_float": 0.3125
+  },
+  "iid_li/coord": {
+    "gram": [
+      [
+        "1/2",
+        "1/40"
+      ],
+      [
+        "1/40",
+        "1/2"
+      ]
+    ],
+    "cross_weight": "1/21",
+    "cross_weight_float": 0.047619047619047616
+  },
+  "iid_li/rot": {
+    "gram": [
+      [
+        "1/2",
+        "9/40"
+      ],
+      [
+        "9/40",
+        "1/2"
+      ]
+    ],
+    "cross_weight": "9/29",
+    "cross_weight_float": 0.3103448275862069
+  },
+  "gaussian/either": {
+    "gram": [
+      [
+        "1/2",
+        "1/(2 pi)"
+      ],
+      [
+        "1/(2 pi)",
+        "1/2"
+      ]
+    ],
+    "cross_weight": "1/(pi+1)",
+    "cross_weight_float": 0.24145300700522387
+  }
+}

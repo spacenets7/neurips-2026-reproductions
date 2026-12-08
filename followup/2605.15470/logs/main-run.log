@@ -1,0 +1,176 @@
+
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 326.94it/s]
+
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files:  17%|█▋        | 1/6 [00:01<00:09,  1.94s/it]
+Fetching 6 files:  33%|███▎      | 2/6 [00:02<00:03,  1.12it/s]
+Fetching 6 files:  67%|██████▋   | 4/6 [00:02<00:00,  2.51it/s]
+Fetching 6 files:  83%|████████▎ | 5/6 [00:03<00:00,  1.85it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:03<00:00,  2.36it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:03<00:00,  1.80it/s]
+20240104: 673,632 obs loaded in 0.8s
+  loaded init 2024-01-03 leads [0, 2] in 1.9s rss_peak=547MB
+  20240104 <- init 20240103 lead 1: 673,632 selected, 3508 valid 0-5m, 2.5s, rss_peak=618MB
+20240106: 691,065 obs loaded in 0.7s
+  20240106 <- init 20240103 lead 3: 691,065 selected, 4098 valid 0-5m, 0.5s, rss_peak=656MB
+20240111: 665,641 obs loaded in 0.7s
+  loaded init 2024-01-10 leads [0, 2] in 1.5s rss_peak=656MB
+  20240111 <- init 20240110 lead 1: 665,641 selected, 3994 valid 0-5m, 2.1s, rss_peak=660MB
+20240113: 631,601 obs loaded in 0.7s
+  20240113 <- init 20240110 lead 3: 631,601 selected, 4201 valid 0-5m, 0.5s, rss_peak=676MB
+20240118: 647,575 obs loaded in 0.7s
+  loaded init 2024-01-17 leads [0, 2] in 1.6s rss_peak=676MB
+  20240118 <- init 20240117 lead 1: 647,575 selected, 4240 valid 0-5m, 2.1s, rss_peak=676MB
+20240120: 668,034 obs loaded in 0.7s
+  20240120 <- init 20240117 lead 3: 668,034 selected, 3655 valid 0-5m, 0.5s, rss_peak=676MB
+20240125: 659,673 obs loaded in 0.7s
+  loaded init 2024-01-24 leads [0, 2] in 1.7s rss_peak=676MB
+  20240125 <- init 20240124 lead 1: 659,673 selected, 3744 valid 0-5m, 2.2s, rss_peak=676MB
+20240127: 716,693 obs loaded in 0.7s
+  20240127 <- init 20240124 lead 3: 716,693 selected, 4137 valid 0-5m, 0.5s, rss_peak=696MB
+20240104_20240103.csv.gz: 3543 rows, njord valid 3508, glo12 valid 3538, matched 3508, 5.9s rss_peak=501MB
+20240106_20240103.csv.gz: 4125 rows, njord valid 4098, glo12 valid 4111, matched 4098, 3.9s rss_peak=523MB
+20240111_20240110.csv.gz: 4099 rows, njord valid 3994, glo12 valid 4083, matched 3994, 3.9s rss_peak=529MB
+20240113_20240110.csv.gz: 4220 rows, njord valid 4201, glo12 valid 4206, matched 4201, 3.8s rss_peak=531MB
+20240118_20240117.csv.gz: 4260 rows, njord valid 4240, glo12 valid 4253, matched 4240, 4.0s rss_peak=531MB
+20240120_20240117.csv.gz: 3682 rows, njord valid 3655, glo12 valid 3671, matched 3655, 3.9s rss_peak=532MB
+20240125_20240124.csv.gz: 3766 rows, njord valid 3744, glo12 valid 3754, matched 3744, 3.8s rss_peak=533MB
+20240127_20240124.csv.gz: 4218 rows, njord valid 4137, glo12 valid 4156, matched 4137, 4.2s rss_peak=533MB
+/dev/root        29G   24G  4.5G  85% ~
+
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files:  17%|█▋        | 1/6 [00:01<00:07,  1.51s/it]
+Fetching 6 files:  33%|███▎      | 2/6 [00:01<00:02,  1.44it/s]
+Fetching 6 files:  83%|████████▎ | 5/6 [00:02<00:00,  2.37it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:02<00:00,  2.56it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:02<00:00,  2.09it/s]
+
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files:  17%|█▋        | 1/6 [00:01<00:06,  1.35s/it]
+Fetching 6 files:  33%|███▎      | 2/6 [00:01<00:02,  1.56it/s]
+Fetching 6 files:  50%|█████     | 3/6 [00:01<00:01,  2.43it/s]
+Fetching 6 files:  83%|████████▎ | 5/6 [00:02<00:00,  2.15it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:02<00:00,  2.27it/s]
+
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files:  17%|█▋        | 1/6 [00:01<00:06,  1.32s/it]
+Fetching 6 files:  50%|█████     | 3/6 [00:01<00:01,  1.78it/s]
+Fetching 6 files:  67%|██████▋   | 4/6 [00:02<00:01,  1.79it/s]
+Fetching 6 files:  83%|████████▎ | 5/6 [00:02<00:00,  2.27it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:02<00:00,  2.25it/s]
+
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files:  17%|█▋        | 1/6 [00:01<00:06,  1.20s/it]
+Fetching 6 files:  33%|███▎      | 2/6 [00:01<00:02,  1.59it/s]
+Fetching 6 files:  67%|██████▋   | 4/6 [00:01<00:00,  3.08it/s]
+Fetching 6 files:  83%|████████▎ | 5/6 [00:02<00:00,  2.38it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:02<00:00,  3.10it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:02<00:00,  2.45it/s]
+20240201: 608,552 obs loaded in 0.7s
+  loaded init 2024-01-31 leads [0, 2] in 1.8s rss_peak=537MB
+  20240201 <- init 20240131 lead 1: 608,552 selected, 1145 valid 0-5m, 2.3s, rss_peak=605MB
+20240203: 592,043 obs loaded in 0.6s
+  20240203 <- init 20240131 lead 3: 592,043 selected, 1188 valid 0-5m, 0.4s, rss_peak=616MB
+20240208: 636,855 obs loaded in 0.6s
+  loaded init 2024-02-07 leads [0, 2] in 1.4s rss_peak=616MB
+  20240208 <- init 20240207 lead 1: 636,855 selected, 1264 valid 0-5m, 1.8s, rss_peak=638MB
+20240210: 606,209 obs loaded in 0.6s
+  20240210 <- init 20240207 lead 3: 606,209 selected, 1315 valid 0-5m, 0.4s, rss_peak=662MB
+20240215: 623,241 obs loaded in 0.6s
+  loaded init 2024-02-14 leads [0, 2] in 1.5s rss_peak=662MB
+  20240215 <- init 20240214 lead 1: 623,241 selected, 1477 valid 0-5m, 2.0s, rss_peak=662MB
+20240217: 658,383 obs loaded in 0.7s
+  20240217 <- init 20240214 lead 3: 658,383 selected, 1260 valid 0-5m, 0.4s, rss_peak=662MB
+20240222: 645,319 obs loaded in 0.6s
+  loaded init 2024-02-21 leads [0, 2] in 1.5s rss_peak=662MB
+  20240222 <- init 20240221 lead 1: 645,319 selected, 1160 valid 0-5m, 1.9s, rss_peak=677MB
+20240224: 642,640 obs loaded in 0.7s
+  20240224 <- init 20240221 lead 3: 642,640 selected, 1142 valid 0-5m, 0.4s, rss_peak=677MB
+20240104_20240103.csv.gz: resumed
+20240106_20240103.csv.gz: resumed
+20240111_20240110.csv.gz: resumed
+20240113_20240110.csv.gz: resumed
+20240118_20240117.csv.gz: resumed
+20240120_20240117.csv.gz: resumed
+20240125_20240124.csv.gz: resumed
+20240127_20240124.csv.gz: resumed
+20240201_20240131.csv.gz: 1200 rows, njord valid 1145, glo12 valid 1156, matched 1145, 6.2s rss_peak=496MB
+20240203_20240131.csv.gz: 1200 rows, njord valid 1188, glo12 valid 1192, matched 1188, 4.2s rss_peak=519MB
+20240208_20240207.csv.gz: 1547 rows, njord valid 1264, glo12 valid 1271, matched 1264, 4.0s rss_peak=522MB
+20240210_20240207.csv.gz: 1339 rows, njord valid 1315, glo12 valid 1330, matched 1315, 3.9s rss_peak=522MB
+20240215_20240214.csv.gz: 1493 rows, njord valid 1477, glo12 valid 1487, matched 1477, 3.9s rss_peak=522MB
+20240217_20240214.csv.gz: 1290 rows, njord valid 1260, glo12 valid 1284, matched 1260, 3.9s rss_peak=522MB
+20240222_20240221.csv.gz: 1180 rows, njord valid 1160, glo12 valid 1169, matched 1160, 3.8s rss_peak=524MB
+20240224_20240221.csv.gz: 1166 rows, njord valid 1142, glo12 valid 1163, matched 1142, 4.0s rss_peak=524MB
+/dev/root        29G   24G  4.5G  85% ~
+
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files:  17%|█▋        | 1/6 [00:01<00:07,  1.55s/it]
+Fetching 6 files:  67%|██████▋   | 4/6 [00:01<00:00,  3.09it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:02<00:00,  2.22it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:02<00:00,  2.07it/s]
+
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files:  17%|█▋        | 1/6 [00:01<00:07,  1.44s/it]
+Fetching 6 files:  67%|██████▋   | 4/6 [00:01<00:00,  3.18it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:02<00:00,  2.48it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:02<00:00,  2.28it/s]
+
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files:  17%|█▋        | 1/6 [00:01<00:06,  1.29s/it]
+Fetching 6 files:  33%|███▎      | 2/6 [00:01<00:02,  1.65it/s]
+Fetching 6 files:  67%|██████▋   | 4/6 [00:01<00:00,  2.74it/s]
+Fetching 6 files:  83%|████████▎ | 5/6 [00:02<00:00,  2.67it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:02<00:00,  2.85it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:02<00:00,  2.35it/s]
+
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files:  17%|█▋        | 1/6 [00:01<00:08,  1.62s/it]
+Fetching 6 files:  67%|██████▋   | 4/6 [00:01<00:00,  2.74it/s]
+Fetching 6 files:  83%|████████▎ | 5/6 [00:02<00:00,  1.87it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:02<00:00,  2.11it/s]
+20240229: 651,511 obs loaded in 0.8s
+  loaded init 2024-02-28 leads [0, 2] in 1.6s rss_peak=544MB
+  20240229 <- init 20240228 lead 1: 651,511 selected, 1240 valid 0-5m, 2.0s, rss_peak=619MB
+20240302: 587,833 obs loaded in 0.6s
+  20240302 <- init 20240228 lead 3: 587,833 selected, 1104 valid 0-5m, 0.3s, rss_peak=623MB
+20240307: 600,164 obs loaded in 0.6s
+  loaded init 2024-03-06 leads [0, 2] in 1.5s rss_peak=623MB
+  20240307 <- init 20240306 lead 1: 600,164 selected, 1247 valid 0-5m, 1.8s, rss_peak=628MB
+20240309: 629,777 obs loaded in 0.6s
+  20240309 <- init 20240306 lead 3: 629,777 selected, 1132 valid 0-5m, 0.3s, rss_peak=628MB
+20240314: 627,236 obs loaded in 0.6s
+  loaded init 2024-03-13 leads [0, 2] in 1.5s rss_peak=628MB
+  20240314 <- init 20240313 lead 1: 627,236 selected, 1077 valid 0-5m, 1.9s, rss_peak=628MB
+20240316: 654,743 obs loaded in 0.7s
+  20240316 <- init 20240313 lead 3: 654,743 selected, 1236 valid 0-5m, 0.4s, rss_peak=641MB
+20240321: 627,779 obs loaded in 0.6s
+  loaded init 2024-03-20 leads [0, 2] in 1.6s rss_peak=641MB
+  20240321 <- init 20240320 lead 1: 627,779 selected, 1218 valid 0-5m, 2.0s, rss_peak=641MB
+20240323: 633,723 obs loaded in 0.7s
+  20240323 <- init 20240320 lead 3: 633,723 selected, 1153 valid 0-5m, 0.4s, rss_peak=641MB
+20240104_20240103.csv.gz: resumed
+20240106_20240103.csv.gz: resumed
+20240111_20240110.csv.gz: resumed
+20240113_20240110.csv.gz: resumed
+20240118_20240117.csv.gz: resumed
+20240120_20240117.csv.gz: resumed
+20240125_20240124.csv.gz: resumed
+20240127_20240124.csv.gz: resumed
+20240201_20240131.csv.gz: resumed
+20240203_20240131.csv.gz: resumed
+20240208_20240207.csv.gz: resumed
+20240210_20240207.csv.gz: resumed
+20240215_20240214.csv.gz: resumed
+20240217_20240214.csv.gz: resumed
+20240222_20240221.csv.gz: resumed
+20240224_20240221.csv.gz: resumed
+20240229_20240228.csv.gz: 1249 rows, njord valid 1240, glo12 valid 1243, matched 1240, 5.9s rss_peak=505MB
+20240302_20240228.csv.gz: 1147 rows, njord valid 1104, glo12 valid 1119, matched 1104, 3.9s rss_peak=530MB
+20240307_20240306.csv.gz: 1301 rows, njord valid 1247, glo12 valid 1260, matched 1247, 3.8s rss_peak=530MB
+20240309_20240306.csv.gz: 1148 rows, njord valid 1132, glo12 valid 1141, matched 1132, 3.9s rss_peak=530MB
+20240314_20240313.csv.gz: 1085 rows, njord valid 1077, glo12 valid 1083, matched 1077, 3.9s rss_peak=532MB
+20240316_20240313.csv.gz: 1253 rows, njord valid 1236, glo12 valid 1246, matched 1236, 3.8s rss_peak=534MB
+20240321_20240320.csv.gz: 1247 rows, njord valid 1218, glo12 valid 1243, matched 1218, 3.9s rss_peak=534MB
+20240323_20240320.csv.gz: 1168 rows, njord valid 1153, glo12 valid 1164, matched 1153, 3.6s rss_peak=536MB

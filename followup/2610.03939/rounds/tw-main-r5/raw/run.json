@@ -1,0 +1,235 @@
+{
+  "binary_sha256": "73ec5bb8ff4c67c4642983b2714ebfad765f024cc0acdc85a4ff13109bbb9ef3",
+  "events": {
+    "reason": "no event table for Intel family Some(6) model Some(85) (mapped: family 6, models 0xCF, 0xAD)",
+    "table": null
+  },
+  "hardware_counters": "no event table for Intel family Some(6) model Some(85) (mapped: family 6, models 0xCF, 0xAD)",
+  "host": {
+    "arch": "x86_64",
+    "aslr": "2",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.80GHz",
+    "cpu_id": {
+      "cpu_family": "6",
+      "cpu_implementer": null,
+      "cpu_part": null,
+      "model": "85",
+      "stepping": "7",
+      "vendor_id": "GenuineIntel"
+    },
+    "features": [
+      "external-bench",
+      "quickscorer-bench",
+      "pmu"
+    ],
+    "governor": null,
+    "kernel": "7.0.0-1017-gcp",
+    "kernel_version": "#19~24.04.1-Ubuntu SMP PREEMPT Thu Oct 29 22:34:06 UTC 2026",
+    "logical_cpus": 1,
+    "os": "linux",
+    "perf_event_paranoid": "4",
+    "pinned_cpus": [
+      0
+    ],
+    "profile": "release",
+    "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+    "rustflags": "-C target-cpu=native",
+    "smt_active": "1"
+  },
+  "invocations": [
+    {
+      "cells_done": [
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k1-G4",
+          "seconds": 1.502795574
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k1-G16",
+          "seconds": 3.791654658
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k1-G64",
+          "seconds": 6.362176638
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k1-G128",
+          "seconds": 6.002598878
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k2-G4",
+          "seconds": 1.639843014
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k2-G16",
+          "seconds": 4.050915544
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k2-G64",
+          "seconds": 6.6552705880000005
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k2-G128",
+          "seconds": 6.180278387
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k4-G4",
+          "seconds": 1.841416525
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k4-G16",
+          "seconds": 4.506050364
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k4-G64",
+          "seconds": 7.141905903
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k4-G128",
+          "seconds": 6.615860828
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k8-G4",
+          "seconds": 2.060215631
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k8-G16",
+          "seconds": 5.05699166
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k8-G64",
+          "seconds": 7.894486782
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k8-G128",
+          "seconds": 7.245049698
+        }
+      ],
+      "cells_failed": [],
+      "cells_skipped": [],
+      "finished": 1796716973,
+      "peak_rss_bytes": 46878720,
+      "started": 1796716890
+    }
+  ],
+  "manifest": {
+    "artifacts_dir": "~/campaign/work/2610.03939/repo/experiments/artifacts",
+    "cells": 16,
+    "grids_sha256": "7ca400b8a22ea567e90319e7e171f4c56288ced78b7f5cde42c963e34031b522",
+    "source": {
+      "commit": "e7fdd9c6c422b91c80c64fdb4d02f1ed04abdb83",
+      "dirty": true,
+      "from": "git"
+    },
+    "suite": "scenario-v1"
+  },
+  "natives": {
+    "lightgbm": null,
+    "xgboost": null
+  },
+  "output_schema": 6,
+  "run": {
+    "batch_rows": 1024,
+    "exact_sums": false,
+    "fresh_process": true,
+    "hardware_counters": true,
+    "max_rounds": 10,
+    "max_rows_per_round": 65536,
+    "min_groups_per_round": 200,
+    "min_rounds": 4,
+    "mode_budget_secs": 120.0,
+    "precision_pct": 1.0,
+    "seed": 42,
+    "sentinel_cell": "support/nt500_md4_h16/lightgbm/panel",
+    "sentinel_drift_pct": 2.0,
+    "sentinel_every": 25,
+    "target_batches": 12,
+    "xgboost_process_arches": [
+      "x86_64"
+    ],
+    "xgboost_processes": 6
+  },
+  "sentinel": {
+    "cell": "support/nt500_md4_h16/lightgbm/panel",
+    "every": 25,
+    "interfaces": {
+      "treewalker": {
+        "serving": "predict_group"
+      },
+      "treewalker_fullwalk": {
+        "serving": "predict_full_walk"
+      }
+    },
+    "records": [
+      {
+        "cells_done": 0,
+        "index": 0,
+        "role": "warm-up",
+        "status": "ok",
+        "totals": {
+          "treewalker/all-on/serving": [
+            746680508,
+            113536
+          ],
+          "treewalker_fullwalk/-/serving": [
+            2811901118,
+            113536
+          ]
+        },
+        "unix_time": 1796716892
+      },
+      {
+        "cells_done": 0,
+        "index": 1,
+        "role": "measure",
+        "status": "ok",
+        "totals": {
+          "treewalker/all-on/serving": [
+            752817738,
+            113536
+          ],
+          "treewalker_fullwalk/-/serving": [
+            2811869654,
+            113536
+          ]
+        },
+        "unix_time": 1796716894
+      }
+    ]
+  },
+  "source": {
+    "commit": "e7fdd9c6c422b91c80c64fdb4d02f1ed04abdb83",
+    "dirty": false,
+    "from": "git"
+  },
+  "started": 1796716890,
+  "suite": "scenario-v1",
+  "system_info": null,
+  "timer": {
+    "amortized_check": {
+      "amortized_mean": 264.6537,
+      "calls": 20000,
+      "difference": 95.29769999999996,
+      "overhead_p50": 36,
+      "per_call_mean": 359.9514
+    },
+    "calibration": {
+      "check_ms": 200,
+      "counter": "rdtsc",
+      "hz": 2800201054.4613147,
+      "measured_hz": 2800201054.4613147,
+      "overhead": {
+        "max": 9502,
+        "mean": 35.93332,
+        "min": 34,
+        "n": 100000,
+        "p50": 36,
+        "p90": 38,
+        "p99": 38
+      },
+      "relative_difference": 0.0,
+      "resolution_ticks": 34,
+      "source": "measured"
+    }
+  },
+  "tl2cgen_runtime": null
+}

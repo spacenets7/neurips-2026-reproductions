@@ -1,0 +1,19 @@
+2026-12-08 10:10:43.515248: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1796724643.534750   32310 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1796724643.540547   32310 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-08 10:10:55.109831: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:152] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+ENV {"python": "3.12.3", "platform": "Linux-7.0.0-1017-gcp-x86_64-with-glibc2.39", "cpu_count": 2, "threads_arg": 2, "tf_intra": 2, "tf_gpus": [], "upstream_file": "~/rmogp/experiments/energy_efficiency/energy_efficiency.py", "numpy": "1.26.4", "scipy": "1.17.1", "scikit-learn": "1.9.1", "tensorflow": "2.18.1", "tf-keras": "2.18.0", "tensorflow-probability": "0.25.0", "gpflow": "2.11.3", "pandas": "3.0.6", "openpyxl": "3.1.5"}
+DATA X(768, 8) Y(768, 2) file_sha256=0089fcffc1415e41e2ff63730cca5280efe54fc43d722dfde1b0aaa808e35dc4
+CONFIG scenarios=['none'] eps=0.1 maxiter=None repo_tol={'MOGP': 1e-05, 'R-MOGP': 1e-05, 't-MOGP': 1e-05, 'L-MOGP': 1e-06} tols=['1e-9'] methods=['MOGP', 'R-MOGP'] splits=[40, 46, 52, 58, 64]
+FIT none split=40 MOGP tol=1e-09 rmse=0.10691273303455673 runtime=49.27s cpu=87.88s nfev=53 nit=49 status=0 grad_inf=0.01087882476849108 penalty=0 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+FIT none split=40 R-MOGP tol=1e-09 rmse=0.10554049619920684 runtime=44.18s cpu=79.00s nfev=48 nit=42 status=0 grad_inf=0.0012447866562219835 penalty=0 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+FIT none split=46 MOGP tol=1e-09 rmse=0.13025564735517578 runtime=47.67s cpu=84.76s nfev=52 nit=38 status=0 grad_inf=0.02015563507686986 penalty=0 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+FIT none split=46 R-MOGP tol=1e-09 rmse=0.1173584018749435 runtime=36.20s cpu=64.61s nfev=39 nit=35 status=0 grad_inf=0.005787335066192876 penalty=0 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+FIT none split=52 MOGP tol=1e-09 rmse=0.11533047647178697 runtime=42.90s cpu=76.61s nfev=46 nit=40 status=0 grad_inf=0.017834861131621745 penalty=0 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+FIT none split=52 R-MOGP tol=1e-09 rmse=0.15424989943972378 runtime=132.43s cpu=236.15s nfev=145 nit=96 status=2 grad_inf=0.004382841811016367 penalty=0 msg='ABNORMAL: '
+FIT none split=58 MOGP tol=1e-09 rmse=0.17395311455332094 runtime=39.85s cpu=70.98s nfev=43 nit=35 status=0 grad_inf=0.030530192271920026 penalty=0 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+FIT none split=58 R-MOGP tol=1e-09 rmse=0.1896122740461694 runtime=45.25s cpu=80.84s nfev=49 nit=42 status=0 grad_inf=0.005449868880749254 penalty=0 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+FIT none split=64 MOGP tol=1e-09 rmse=0.25095719938391864 runtime=103.42s cpu=184.22s nfev=113 nit=76 status=2 grad_inf=20.91879272668082 penalty=0 msg='ABNORMAL: '
+FIT none split=64 R-MOGP tol=1e-09 rmse=0.18867454230564895 runtime=108.40s cpu=187.68s nfev=118 nit=52 status=2 grad_inf=0.09257443785523442 penalty=0 msg='ABNORMAL: '
+DONE new_fits=10 maxrss_mb=772

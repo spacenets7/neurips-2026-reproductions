@@ -1,0 +1,7 @@
+{
+  "family": "Geometric",
+  "graph": 8,
+  "master_seed": 9000000,
+  "status": "failed",
+  "error": "LinAlgError('The leading minor of order 319 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.')"
+}

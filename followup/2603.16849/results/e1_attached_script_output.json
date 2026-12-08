@@ -1,0 +1,17 @@
+{
+  "ambient_dimension": 100,
+  "nonzeros_per_column": 10,
+  "both_input_grams": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "sparse_coordinate_cross_weight": "1/23",
+  "sparse_rotated_cross_weight": "5/16",
+  "gaussian_cross_weight_for_either_pair": 0.24145300700522387
+}

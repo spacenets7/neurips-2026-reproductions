@@ -1,0 +1,13 @@
+{
+ "cmd": [
+  "sh",
+  "-c",
+  ".venv/bin/treewalker-exp prepare --suite scenario-v1 --framework lightgbm && .venv/bin/treewalker-exp prepare --suite factorial --cell \"support/nt500_md4_h16/lightgbm/panel\""
+ ],
+ "start_utc": "2026-12-08T07:36:19.007612+00:00",
+ "wall_s": 192.361,
+ "exit": 0,
+ "user_s": 357.304007,
+ "sys_s": 1.8259319999999999,
+ "max_rss_kib": 402828
+}

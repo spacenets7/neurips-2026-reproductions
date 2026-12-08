@@ -1,0 +1,36 @@
+{
+  "integrity": {
+    "units_done": 45,
+    "failures_raised": [],
+    "invalid_dense_disconnected_completed": [
+      "Geometric_g12",
+      "Geometric_g20",
+      "Geometric_g21",
+      "Geometric_g22"
+    ],
+    "graphs_analysed": {
+      "SBM": 20,
+      "Geometric": 20
+    },
+    "pairs": 480,
+    "sparsifiers": 240,
+    "nonfinite_gap_values": 0,
+    "max_initial_gap": 0.0,
+    "all_eps_recheck_equal": true,
+    "all_q_match": true,
+    "n_er_fallback_graphs": 0,
+    "n_disconnected_sparsifiers": 0,
+    "n_disconnected_dense": 0,
+    "n_saturated_c_max": 35,
+    "n_saturated_c_min": 0,
+    "n_target_miss_gt_0p05": 85,
+    "unit_seconds_total": 520.9532895088196
+  },
+  "overall": "replicated (all 4 supported)",
+  "verdicts": {
+    "SBM/one-layer": "supported",
+    "SBM/two-layer": "supported",
+    "Geometric/one-layer": "supported",
+    "Geometric/two-layer": "supported"
+  }
+}

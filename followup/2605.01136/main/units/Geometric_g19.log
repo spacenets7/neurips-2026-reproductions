@@ -1,0 +1,17 @@
+[check] Geometric Fig2: starting
+[check] Geometric Fig2: precomputing exact ER probabilities for 6384 edges
+[check] Geometric Fig2: ER probability stats min=8.995e-05, median=1.542e-04, max=2.016e-03
+[check] Geometric Fig2 target=0.18: selected c=7.061, q=13033, eps=0.367
+[check] Geometric Fig2 target=0.26: selected c=8.000, q=14766, eps=0.334
+[check] Geometric Fig2 target=0.36: selected c=7.061, q=13033, eps=0.360
+[check] Geometric Fig2 target=0.48: selected c=4.557, q=8410, eps=0.477
+[check] Geometric Fig2 target=0.60: selected c=4.243, q=7832, eps=0.592
+[check] Geometric Fig2 target=0.72: selected c=2.052, q=3788, eps=0.758
+[check] Geometric Fig2 target=0.18 repeat=0: eps=0.392, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.26 repeat=0: eps=0.366, final_gap_one=0.003, final_gap_two=0.001
+[check] Geometric Fig2 target=0.36 repeat=0: eps=0.408, final_gap_one=0.003, final_gap_two=0.001
+[check] Geometric Fig2 target=0.48 repeat=0: eps=0.471, final_gap_one=0.003, final_gap_two=0.003
+[check] Geometric Fig2 target=0.60 repeat=0: eps=0.467, final_gap_one=0.004, final_gap_two=0.001
+[check] Geometric Fig2 target=0.72 repeat=0: eps=0.790, final_gap_one=0.005, final_gap_two=0.002
+[check] Geometric diag: precomputing exact ER probabilities for 6384 edges
+[check] Geometric diag: ER probability stats min=8.995e-05, median=1.542e-04, max=2.016e-03
