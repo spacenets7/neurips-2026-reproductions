@@ -1,0 +1,13 @@
+{"family": "Geometric", "graph": 20, "status": "done", "seconds_total": 12.434762954711914, "error": null}
+{"family": "Geometric", "graph": 21, "status": "done", "seconds_total": 12.381625413894653, "error": null}
+{"family": "Geometric", "graph": 22, "status": "done", "seconds_total": 12.141837120056152, "error": null}
+{"family": "Geometric", "graph": 23, "status": "done", "seconds_total": 12.141420841217041, "error": null}
+{"family": "Geometric", "graph": 24, "status": "done", "seconds_total": 11.39931321144104, "error": null}
+{"family": "Geometric", "graph": 25, "status": "done", "seconds_total": 11.520942687988281, "error": null}
+{"family": "Geometric", "graph": 26, "status": "failed", "seconds_total": null, "error": "LinAlgError('The leading minor of order 318 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.')"}
+{"family": "Geometric", "graph": 27, "status": "done", "seconds_total": 11.526740312576294, "error": null}
+{"family": "Geometric", "graph": 28, "status": "done", "seconds_total": 11.593812465667725, "error": null}
+{"family": "Geometric", "graph": 29, "status": "done", "seconds_total": 11.55354356765747, "error": null}
+{"family": "Geometric", "graph": 30, "status": "done", "seconds_total": 11.563578128814697, "error": null}
+{"family": "Geometric", "graph": 31, "status": "failed", "seconds_total": null, "error": "LinAlgError('The leading minor of order 318 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.')"}
+{"units": 12, "workers": 2, "wall_seconds": 60.01174187660217, "env": {"python": "3.11.15", "numpy": "2.2.6", "scipy": "1.15.3", "pandas": "2.2.3", "platform": "Linux-7.0.0-1017-gcp-x86_64-with-glibc2.39", "author_commit": "06032f75ce27a69efe48d44fb87df185a781a9a5", "author_sha256": "5b640f27a7d4560b7ff6c4d1e8aac8ede3d0a5898932ae6d568f7863a6c358a9", "blas_threads": {"OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1", "MKL_NUM_THREADS": "1"}}}

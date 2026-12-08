@@ -1,0 +1,10 @@
+{
+ "1": {
+  "glo12_own_valid_n": 77069,
+  "glo12_own_valid_rmse": 0.7933908219831967
+ },
+ "3": {
+  "glo12_own_valid_n": 76146,
+  "glo12_own_valid_rmse": 0.8614268407804782
+ }
+}

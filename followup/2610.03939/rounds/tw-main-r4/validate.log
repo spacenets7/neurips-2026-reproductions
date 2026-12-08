@@ -1,0 +1,161 @@
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker/all-on [predict_group] vs predict (serving): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker/all-on [predict_group] vs predict (batch): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (serving): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (batch): max_abs 0.000e0, 0 mismatches of 8000
+oracle: {"exact_sums":false,"groups":64,"output_vs_predict":{"mismatches":0},"raw_margin":{"bitwise":false,"max_abs":9.769962616701378e-15,"mismatches":0},"rows":256,"status":"pass","tree_sum":{"bitwise":false,"max_abs":9.769962616701378e-15,"mismatches":0}}
+VALIDATE PASS: scenario_credit/lightgbm/whatif-v1-k1-G4 (2000 groups)
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker/all-on [predict_group] vs predict (serving): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker/all-on [predict_group] vs predict (batch): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (serving): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (batch): max_abs 0.000e0, 0 mismatches of 32000
+oracle: {"exact_sums":false,"groups":32,"output_vs_predict":{"mismatches":0},"raw_margin":{"bitwise":false,"max_abs":7.993605777301127e-15,"mismatches":0},"rows":512,"status":"pass","tree_sum":{"bitwise":false,"max_abs":7.993605777301127e-15,"mismatches":0}}
+VALIDATE PASS: scenario_credit/lightgbm/whatif-v1-k1-G16 (2000 groups)
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker/all-on [predict_group] vs predict (serving): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker/all-on [predict_group] vs predict (batch): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (serving): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (batch): max_abs 0.000e0, 0 mismatches of 128000
+oracle: {"exact_sums":false,"groups":8,"output_vs_predict":{"mismatches":0},"raw_margin":{"bitwise":false,"max_abs":6.217248937900877e-15,"mismatches":0},"rows":512,"status":"pass","tree_sum":{"bitwise":false,"max_abs":6.217248937900877e-15,"mismatches":0}}
+VALIDATE PASS: scenario_credit/lightgbm/whatif-v1-k1-G64 (2000 groups)
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker/all-on [predict_group] vs predict (serving): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker/all-on [predict_group] vs predict (batch): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (serving): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (batch): max_abs 0.000e0, 0 mismatches of 256000
+oracle: {"exact_sums":false,"groups":4,"output_vs_predict":{"mismatches":0},"raw_margin":{"bitwise":false,"max_abs":4.440892098500626e-15,"mismatches":0},"rows":512,"status":"pass","tree_sum":{"bitwise":false,"max_abs":4.440892098500626e-15,"mismatches":0}}
+VALIDATE PASS: scenario_credit/lightgbm/whatif-v1-k1-G128 (2000 groups)
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker/all-on [predict_group] vs predict (serving): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker/all-on [predict_group] vs predict (batch): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (serving): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (batch): max_abs 0.000e0, 0 mismatches of 8000
+oracle: {"exact_sums":false,"groups":64,"output_vs_predict":{"mismatches":0},"raw_margin":{"bitwise":false,"max_abs":1.0658141036401504e-14,"mismatches":0},"rows":256,"status":"pass","tree_sum":{"bitwise":false,"max_abs":1.0658141036401504e-14,"mismatches":0}}
+VALIDATE PASS: scenario_credit/lightgbm/whatif-v1-k2-G4 (2000 groups)
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker/all-on [predict_group] vs predict (serving): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker/all-on [predict_group] vs predict (batch): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (serving): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (batch): max_abs 0.000e0, 0 mismatches of 32000
+oracle: {"exact_sums":false,"groups":32,"output_vs_predict":{"mismatches":0},"raw_margin":{"bitwise":false,"max_abs":7.993605777301127e-15,"mismatches":0},"rows":512,"status":"pass","tree_sum":{"bitwise":false,"max_abs":7.993605777301127e-15,"mismatches":0}}
+VALIDATE PASS: scenario_credit/lightgbm/whatif-v1-k2-G16 (2000 groups)
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker/all-on [predict_group] vs predict (serving): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker/all-on [predict_group] vs predict (batch): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (serving): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (batch): max_abs 0.000e0, 0 mismatches of 128000
+oracle: {"exact_sums":false,"groups":8,"output_vs_predict":{"mismatches":0},"raw_margin":{"bitwise":false,"max_abs":6.217248937900877e-15,"mismatches":0},"rows":512,"status":"pass","tree_sum":{"bitwise":false,"max_abs":6.217248937900877e-15,"mismatches":0}}
+VALIDATE PASS: scenario_credit/lightgbm/whatif-v1-k2-G64 (2000 groups)
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker/all-on [predict_group] vs predict (serving): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker/all-on [predict_group] vs predict (batch): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (serving): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (batch): max_abs 0.000e0, 0 mismatches of 256000
+oracle: {"exact_sums":false,"groups":4,"output_vs_predict":{"mismatches":0},"raw_margin":{"bitwise":false,"max_abs":3.552713678800501e-15,"mismatches":0},"rows":512,"status":"pass","tree_sum":{"bitwise":false,"max_abs":3.552713678800501e-15,"mismatches":0}}
+VALIDATE PASS: scenario_credit/lightgbm/whatif-v1-k2-G128 (2000 groups)
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker/all-on [predict_group] vs predict (serving): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker/all-on [predict_group] vs predict (batch): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (serving): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (batch): max_abs 0.000e0, 0 mismatches of 8000
+oracle: {"exact_sums":false,"groups":64,"output_vs_predict":{"mismatches":0},"raw_margin":{"bitwise":false,"max_abs":1.2434497875801752e-14,"mismatches":0},"rows":256,"status":"pass","tree_sum":{"bitwise":false,"max_abs":1.2434497875801752e-14,"mismatches":0}}
+VALIDATE PASS: scenario_credit/lightgbm/whatif-v1-k4-G4 (2000 groups)
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker/all-on [predict_group] vs predict (serving): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker/all-on [predict_group] vs predict (batch): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (serving): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (batch): max_abs 0.000e0, 0 mismatches of 32000
+oracle: {"exact_sums":false,"groups":32,"output_vs_predict":{"mismatches":0},"raw_margin":{"bitwise":false,"max_abs":1.0658141036401504e-14,"mismatches":0},"rows":512,"status":"pass","tree_sum":{"bitwise":false,"max_abs":1.0658141036401504e-14,"mismatches":0}}
+VALIDATE PASS: scenario_credit/lightgbm/whatif-v1-k4-G16 (2000 groups)
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker/all-on [predict_group] vs predict (serving): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker/all-on [predict_group] vs predict (batch): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (serving): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (batch): max_abs 0.000e0, 0 mismatches of 128000
+oracle: {"exact_sums":false,"groups":8,"output_vs_predict":{"mismatches":0},"raw_margin":{"bitwise":false,"max_abs":1.1546319456101628e-14,"mismatches":0},"rows":512,"status":"pass","tree_sum":{"bitwise":false,"max_abs":1.1546319456101628e-14,"mismatches":0}}
+VALIDATE PASS: scenario_credit/lightgbm/whatif-v1-k4-G64 (2000 groups)
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker/all-on [predict_group] vs predict (serving): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker/all-on [predict_group] vs predict (batch): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (serving): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (batch): max_abs 0.000e0, 0 mismatches of 256000
+oracle: {"exact_sums":false,"groups":4,"output_vs_predict":{"mismatches":0},"raw_margin":{"bitwise":false,"max_abs":5.3290705182007506e-15,"mismatches":0},"rows":512,"status":"pass","tree_sum":{"bitwise":false,"max_abs":5.3290705182007506e-15,"mismatches":0}}
+VALIDATE PASS: scenario_credit/lightgbm/whatif-v1-k4-G128 (2000 groups)
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker/all-on [predict_group] vs predict (serving): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker/all-on [predict_group] vs predict (batch): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (serving): max_abs 0.000e0, 0 mismatches of 8000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (batch): max_abs 0.000e0, 0 mismatches of 8000
+oracle: {"exact_sums":false,"groups":64,"output_vs_predict":{"mismatches":0},"raw_margin":{"bitwise":false,"max_abs":1.1546319456101628e-14,"mismatches":0},"rows":256,"status":"pass","tree_sum":{"bitwise":false,"max_abs":1.1546319456101628e-14,"mismatches":0}}
+VALIDATE PASS: scenario_credit/lightgbm/whatif-v1-k8-G4 (2000 groups)
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker/all-on [predict_group] vs predict (serving): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker/all-on [predict_group] vs predict (batch): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (serving): max_abs 0.000e0, 0 mismatches of 32000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (batch): max_abs 0.000e0, 0 mismatches of 32000
+oracle: {"exact_sums":false,"groups":32,"output_vs_predict":{"mismatches":0},"raw_margin":{"bitwise":false,"max_abs":1.0658141036401504e-14,"mismatches":0},"rows":512,"status":"pass","tree_sum":{"bitwise":false,"max_abs":1.0658141036401504e-14,"mismatches":0}}
+VALIDATE PASS: scenario_credit/lightgbm/whatif-v1-k8-G16 (2000 groups)
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker/all-on [predict_group] vs predict (serving): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker/all-on [predict_group] vs predict (batch): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (serving): max_abs 0.000e0, 0 mismatches of 128000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (batch): max_abs 0.000e0, 0 mismatches of 128000
+oracle: {"exact_sums":false,"groups":8,"output_vs_predict":{"mismatches":0},"raw_margin":{"bitwise":false,"max_abs":1.0658141036401504e-14,"mismatches":0},"rows":512,"status":"pass","tree_sum":{"bitwise":false,"max_abs":1.0658141036401504e-14,"mismatches":0}}
+VALIDATE PASS: scenario_credit/lightgbm/whatif-v1-k8-G64 (2000 groups)
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker/all-on [predict_group] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker/all-on [predict_group] vs predict (serving): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker/all-on [predict_group] vs predict (batch): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (serving): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker_fullwalk/- [predict_full_walk] vs full walk exact_sums_off (batch): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (serving): max_abs 0.000e0, 0 mismatches of 256000
+PASS treewalker_fullwalk/- [predict_full_walk] vs predict (batch): max_abs 0.000e0, 0 mismatches of 256000
+oracle: {"exact_sums":false,"groups":4,"output_vs_predict":{"mismatches":0},"raw_margin":{"bitwise":false,"max_abs":4.884981308350689e-15,"mismatches":0},"rows":512,"status":"pass","tree_sum":{"bitwise":false,"max_abs":4.884981308350689e-15,"mismatches":0}}
+VALIDATE PASS: scenario_credit/lightgbm/whatif-v1-k8-G128 (2000 groups)
+validate_failures=0

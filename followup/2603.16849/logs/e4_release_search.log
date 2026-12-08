@@ -1,0 +1,25 @@
+# E4 release search, 2026-12-08T07:32:23Z
+ada446b79680f9739b36faafe64d6f98db4fc545	HEAD
+591cfd0db974f705b4025c9d45514db58e263c1b	refs/heads/dependabot/uv/filelock-4.3.0
+ada446b79680f9739b36faafe64d6f98db4fc545	refs/heads/main
+48cd1d9c1ea5c82040e74245592925cafaabac71	refs/pull/1/head
+591cfd0db974f705b4025c9d45514db58e263c1b	refs/pull/3/head
+034e37b775bfaee7122a5b5f2377700252ea5642	refs/pull/3/merge
+commits searched (all refs incl. refs/pull/*): 11
+[kernel_convergence] 0 hits
+[arc.?cos] 0 hits
+[frobenius] 0 hits
+[exact rows] 0 hits
+[Figure 3] 0 hits
+[fig3] 0 hits
+[relative.{0,10}error] hits (all are DrivAerNet docs):
+034e37b775bfaee7122a5b5f2377700252ea5642:docs/index.html:340:    `Surface pressure on DrivAerNet test car ${header.design_id}, whose relative L2 error, ${(100 *
+591cfd0db974f705b4025c9d45514db58e263c1b:docs/index.html:340:    `Surface pressure on DrivAerNet test car ${header.design_id}, whose relative L2 error, ${(100 *
+ada446b79680f9739b36faafe64d6f98db4fc545:docs/index.html:340:    `Surface pressure on DrivAerNet test car ${header.design_id}, whose relative L2 error, ${(100 *
+ba676f12f95dcf3a0cbb5a7454756cb403b14ad6:docs/index.html:321:    `Surface pressure on DrivAerNet test car ${header.design_id}, whose relative L2 error, ${(100 *
+7817d551afb79c56708263d4f69dead9ee849e8c:docs/index.html:316:    `Surface pressure on DrivAerNet test car ${header.design_id}, whose relative L2 error, ${(100 *
+28554013aa0618caf453987d998a4bf968c05c84:docs/index.html:316:    `Surface pressure on DrivAerNet test car ${header.design_id}, whose relative L2 error, ${(100 *
+e1493bcfdcea24aeec89cbb4aaf586fcd29b6d14:docs/index.html:315:    `Surface pressure on DrivAerNet test car ${header.design_id}, whose relative L2 error, ${(100 *
+8413f84e6daec8ed593999b886d6a7deb01e64b2:docs/index.html:315:    `Surface pressure on DrivAerNet test car ${header.design_id}, whose relative L2 error, ${(100 *
+48cd1d9c1ea5c82040e74245592925cafaabac71:docs/index.html:315:    `Surface pressure on DrivAerNet test car ${header.design_id}, whose relative L2 error, ${(100 *
+57c2cb620476139ebed9c2b3e2111547b1e3a21f:docs/index.html:315:    `Surface pressure on DrivAerNet test car ${header.design_id}, whose relative L2 error, ${(100 *

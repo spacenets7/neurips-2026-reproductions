@@ -1,0 +1,36 @@
+== P1: split 0, three scenarios, TF default threads
+2026-12-08 07:24:11.897905: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1796714651.918184   18123 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1796714651.924038   18123 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-08 07:24:18.352144: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:152] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+ENV {"python": "3.12.3", "platform": "Linux-7.0.0-1017-gcp-x86_64-with-glibc2.39", "cpu_count": 2, "threads_arg": 0, "tf_intra": 0, "tf_gpus": [], "upstream_file": "~/rmogp/experiments/energy_efficiency/energy_efficiency.py", "numpy": "1.26.4", "scipy": "1.17.1", "scikit-learn": "1.9.1", "tensorflow": "2.18.1", "tf-keras": "2.18.0", "tensorflow-probability": "0.25.0", "gpflow": "2.11.3", "pandas": "3.0.6", "openpyxl": "3.1.5"}
+DATA X(768, 8) Y(768, 2) file_sha256=0089fcffc1415e41e2ff63730cca5280efe54fc43d722dfde1b0aaa808e35dc4
+CONFIG scenarios=['none', 'uniform', 'asymmetric'] eps=0.1 maxiter=None repo_tol={'MOGP': 1e-05, 'R-MOGP': 1e-05, 't-MOGP': 1e-05, 'L-MOGP': 1e-06} tols=['repo'] methods=['MOGP', 'R-MOGP'] splits=[0]
+FIT none split=0 MOGP tol=1e-05 rmse=0.12754141052284143 runtime=32.82s cpu=56.54s nfev=34 nit=26 status=0 grad_inf=1.0950822682719117 penalty=0 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+FIT none split=0 R-MOGP tol=1e-05 rmse=0.12509057183147124 runtime=29.76s cpu=52.25s nfev=31 nit=27 status=0 grad_inf=0.9558621483089644 penalty=0 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+FIT uniform split=0 MOGP tol=1e-05 rmse=2.33877905320183 runtime=37.80s cpu=62.77s nfev=38 nit=32 status=0 grad_inf=3.5497422045927416 penalty=0 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+FIT uniform split=0 R-MOGP tol=1e-05 rmse=0.18344509567120532 runtime=22.12s cpu=39.31s nfev=22 nit=20 status=0 grad_inf=0.06799523886937588 penalty=0 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+FIT asymmetric split=0 MOGP tol=1e-05 rmse=2.54327964125003 runtime=21.86s cpu=38.80s nfev=22 nit=18 status=0 grad_inf=4.588063993362382 penalty=0 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+FIT asymmetric split=0 R-MOGP tol=1e-05 rmse=0.19678886993888145 runtime=21.18s cpu=37.54s nfev=21 nit=18 status=0 grad_inf=0.05159694427253409 penalty=0 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+DONE new_fits=6 maxrss_mb=787
+WALL 180.161 s (user 299.182, sys 2.184)
+== P2a: benchmark 1 process x 2 threads, split 1 uniform, MOGP then R-MOGP
+2026-12-08 07:27:12.142512: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1796714832.165578   18431 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1796714832.171946   18431 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-08 07:27:25.487131: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:152] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+ENV {"python": "3.12.3", "platform": "Linux-7.0.0-1017-gcp-x86_64-with-glibc2.39", "cpu_count": 2, "threads_arg": 2, "tf_intra": 2, "tf_gpus": [], "upstream_file": "~/rmogp/experiments/energy_efficiency/energy_efficiency.py", "numpy": "1.26.4", "scipy": "1.17.1", "scikit-learn": "1.9.1", "tensorflow": "2.18.1", "tf-keras": "2.18.0", "tensorflow-probability": "0.25.0", "gpflow": "2.11.3", "pandas": "3.0.6", "openpyxl": "3.1.5"}
+DATA X(768, 8) Y(768, 2) file_sha256=0089fcffc1415e41e2ff63730cca5280efe54fc43d722dfde1b0aaa808e35dc4
+CONFIG scenarios=['uniform'] eps=0.1 maxiter=None repo_tol={'MOGP': 1e-05, 'R-MOGP': 1e-05, 't-MOGP': 1e-05, 'L-MOGP': 1e-06} tols=['repo'] methods=['MOGP', 'R-MOGP'] splits=[1]
+FIT uniform split=1 MOGP tol=1e-05 rmse=2.4477687875145797 runtime=43.13s cpu=74.40s nfev=42 nit=35 status=0 grad_inf=21.602836722498136 penalty=0 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+FIT uniform split=1 R-MOGP tol=1e-05 rmse=0.13956059448432082 runtime=23.30s cpu=40.72s nfev=23 nit=21 status=0 grad_inf=0.21477777463894338 penalty=0 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+DONE new_fits=2 maxrss_mb=772
+WALL 84.266 s (user 125.543, sys 2.131)
+== P2b: benchmark 2 processes x 1 thread, same two fits concurrently
+WALL 95.628 s (user 128.292, sys 4.395)
+FIT uniform split=1 MOGP tol=1e-05 rmse=2.4477687898992446 runtime=72.56s cpu=60.71s nfev=42 nit=35 status=0 grad_inf=21.602834689919497 penalty=0 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+DONE new_fits=1 maxrss_mb=751
+FIT uniform split=1 R-MOGP tol=1e-05 rmse=0.13956059448409228 runtime=53.19s cpu=41.27s nfev=23 nit=21 status=0 grad_inf=0.2147777748351285 penalty=0 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+DONE new_fits=1 maxrss_mb=751

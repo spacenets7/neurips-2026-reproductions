@@ -1,0 +1,72 @@
+    Finished `release` profile [optimized] target(s) in 0.12s
+scenario-v1: ~/campaign/work/2610.03939/repo/experiments/data/runs/tw-main-r2
+[sentinel 0, warm-up] support/nt500_md4_h16/lightgbm/panel
+    (in process 22515)
+    serving: 4 rounds of 12 blocks, stopped by precision (1.4s)
+[sentinel 1, measure] support/nt500_md4_h16/lightgbm/panel
+    (in process 22516)
+    serving: 4 rounds of 12 blocks, stopped by precision (1.4s)
+[1/16] scenario_credit/lightgbm/whatif-v1-k1-G4
+    (in process 22517)
+    serving: 4 rounds of 12 blocks, stopped by precision (1.0s)
+    2 methods timed, 0 excluded, 1.5s
+[2/16] scenario_credit/lightgbm/whatif-v1-k1-G16
+    (in process 22520)
+    serving: 4 rounds of 12 blocks, stopped by precision (2.5s)
+    2 methods timed, 0 excluded, 3.8s
+[3/16] scenario_credit/lightgbm/whatif-v1-k1-G64
+    (in process 22523)
+    serving: 4 rounds of 12 blocks, stopped by precision (4.2s)
+    2 methods timed, 0 excluded, 6.4s
+[4/16] scenario_credit/lightgbm/whatif-v1-k1-G128
+    (in process 22529)
+    serving: 4 rounds of 12 blocks, stopped by precision (3.8s)
+    2 methods timed, 0 excluded, 6.1s
+[5/16] scenario_credit/lightgbm/whatif-v1-k2-G4
+    (in process 22530)
+    serving: 4 rounds of 12 blocks, stopped by precision (1.0s)
+    2 methods timed, 0 excluded, 1.6s
+[6/16] scenario_credit/lightgbm/whatif-v1-k2-G16
+    (in process 22531)
+    serving: 4 rounds of 12 blocks, stopped by precision (2.7s)
+    2 methods timed, 0 excluded, 4.1s
+[7/16] scenario_credit/lightgbm/whatif-v1-k2-G64
+    (in process 22534)
+    serving: 4 rounds of 12 blocks, stopped by precision (4.4s)
+    2 methods timed, 0 excluded, 6.8s
+[8/16] scenario_credit/lightgbm/whatif-v1-k2-G128
+    (in process 22542)
+    serving: 4 rounds of 12 blocks, stopped by precision (3.9s)
+    2 methods timed, 0 excluded, 6.3s
+[9/16] scenario_credit/lightgbm/whatif-v1-k4-G4
+    (in process 22547)
+    serving: 4 rounds of 12 blocks, stopped by precision (1.2s)
+    2 methods timed, 0 excluded, 1.9s
+[10/16] scenario_credit/lightgbm/whatif-v1-k4-G16
+    (in process 22548)
+    serving: 4 rounds of 12 blocks, stopped by precision (3.0s)
+    2 methods timed, 0 excluded, 4.5s
+[11/16] scenario_credit/lightgbm/whatif-v1-k4-G64
+    (in process 22553)
+    serving: 4 rounds of 12 blocks, stopped by precision (4.7s)
+    2 methods timed, 0 excluded, 7.3s
+[12/16] scenario_credit/lightgbm/whatif-v1-k4-G128
+    (in process 22559)
+    serving: 4 rounds of 12 blocks, stopped by precision (4.1s)
+    2 methods timed, 0 excluded, 6.7s
+[13/16] scenario_credit/lightgbm/whatif-v1-k8-G4
+    (in process 22562)
+    serving: 4 rounds of 12 blocks, stopped by precision (1.3s)
+    2 methods timed, 0 excluded, 2.1s
+[14/16] scenario_credit/lightgbm/whatif-v1-k8-G16
+    (in process 22563)
+    serving: 4 rounds of 12 blocks, stopped by precision (3.3s)
+    2 methods timed, 0 excluded, 5.1s
+[15/16] scenario_credit/lightgbm/whatif-v1-k8-G64
+    (in process 22566)
+    serving: 4 rounds of 12 blocks, stopped by precision (5.1s)
+    2 methods timed, 0 excluded, 8.0s
+[16/16] scenario_credit/lightgbm/whatif-v1-k8-G128
+    (in process 22576)
+    serving: 10 rounds of 12 blocks, stopped by block_cap (11.6s)
+    2 methods timed, 0 excluded, 14.4s

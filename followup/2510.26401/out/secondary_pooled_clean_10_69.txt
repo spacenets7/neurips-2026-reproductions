@@ -1,0 +1,5 @@
+../../papers/2510.26401/lor/out/sweep_10_39.csv: n=30 splits 10-39 mean gap=-0.00064
+out/main/main_40_69.csv: n=30 splits 40-69 mean gap=-0.00058
+pooled n=60 mean gap=-0.00061 paired-t 95% CI=[-0.00607, +0.00485]
+pooled n=60 mean gap=-0.00061 paired-t 90% CI=[-0.00517, +0.00395]
+wins MOGP/R-MOGP = 34/26  sd=0.02113

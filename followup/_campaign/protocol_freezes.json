@@ -1,0 +1,78 @@
+{
+ "note": "Freeze commits are in the private campaign history and are not part of this repository. frozen_prefix_* cover each PROTOCOL.md from its first byte through the line \"## Amendments\" as committed at the freeze, after the same path sanitization as the published snapshot. check_followup.py verifies that each published PROTOCOL.md starts with exactly those bytes.",
+ "protocols": [
+  {
+   "arxiv_id": "2603.16849",
+   "paper": "GIST \u00b7 Figure 3",
+   "protocol": "followup/2603.16849/PROTOCOL.md",
+   "freeze_commit": "ca84f91aefe20912ddc1244e55efdf49b51162e0",
+   "freeze_commit_time_utc": "2026-12-08T07:23:41+00:00",
+   "freeze_commit_subject": "2603.16849: frozen follow-up protocol + inputs from prior audit (before E2/E3 run)",
+   "frozen_prefix_bytes": 5802,
+   "frozen_prefix_sha256": "eaa4268c15e5df596d4bd6ac13777ddd17898f81acb05aaa5d67cb709fdf5540",
+   "later_commits_touching_protocol": [
+    {
+     "commit": "c8173dc43d3ae5bf0190ec8f3e6bd2859e788241",
+     "time_utc": "2026-12-08T07:32:59+00:00",
+     "subject": "2603.16849: E1-E3 official-operator diagnostic results, amendment, release search, README"
+    }
+   ]
+  },
+  {
+   "arxiv_id": "2610.03939",
+   "paper": "TreeWalker \u00b7 Table 10",
+   "protocol": "followup/2610.03939/PROTOCOL.md",
+   "freeze_commit": "fa79bd785935341ce427510cbe78508a7d66c31e",
+   "freeze_commit_time_utc": "2026-12-08T07:45:49+00:00",
+   "freeze_commit_subject": "2610.03939: frozen protocol, round driver, analysis script, pilot (before main rounds)",
+   "frozen_prefix_bytes": 4755,
+   "frozen_prefix_sha256": "c67fb034c6e189e4ea864ac6039f93ccd3a18c4a9f9933223a1962de74330b76",
+   "later_commits_touching_protocol": []
+  },
+  {
+   "arxiv_id": "2510.26401",
+   "paper": "R-MOGP \u00b7 Table 2",
+   "protocol": "followup/2510.26401/PROTOCOL.md",
+   "freeze_commit": "38ee17259b5399ee4a11b83dace0a9366087a66e",
+   "freeze_commit_time_utc": "2026-12-08T07:30:58+00:00",
+   "freeze_commit_subject": "2510.26401: freeze follow-up protocol (splits 40-69), runner, pilot",
+   "frozen_prefix_bytes": 7553,
+   "frozen_prefix_sha256": "744efa476be34543655d078f6703f54af908a0dd4c7b1a9a668c14e735b7790d",
+   "later_commits_touching_protocol": []
+  },
+  {
+   "arxiv_id": "2605.01136",
+   "paper": "Spectral sparsification \u00b7 Figure 2",
+   "protocol": "followup/2605.01136/PROTOCOL.md",
+   "freeze_commit": "e45091e7317d2965f0dcca39f161fb0ffb2e344a",
+   "freeze_commit_time_utc": "2026-12-08T07:47:05+00:00",
+   "freeze_commit_subject": "2605.01136: freeze PROTOCOL.md, runner, parity pilot (120/120 published pairs within rtol 1e-9)",
+   "frozen_prefix_bytes": 7551,
+   "frozen_prefix_sha256": "2b4eb276a1f26e00e2d7da2b64ecf6c63ce45d6c0b1bacce57faded9a9221e86",
+   "later_commits_touching_protocol": [
+    {
+     "commit": "abe0f6b58911882dc125a2863a5330bbb68ac73c",
+     "time_utc": "2026-12-08T08:19:52+00:00",
+     "subject": "2605.01136: Amendment 1 (disconnected dense geometric graphs invalid; S1 supplement) before inspecting gap results"
+    }
+   ]
+  },
+  {
+   "arxiv_id": "2605.15470",
+   "paper": "Njord \u00b7 Table 11",
+   "protocol": "followup/2605.15470/PROTOCOL.md",
+   "freeze_commit": "e2b4ba73e13e252cda17ecffca0da855f5879ac3",
+   "freeze_commit_time_utc": "2026-12-08T09:17:43+00:00",
+   "freeze_commit_subject": "2605.15470: overlap-aware scorer, pilot parity, frozen PROTOCOL.md",
+   "frozen_prefix_bytes": 6160,
+   "frozen_prefix_sha256": "31eee010d46e4d060a454983d85b8234231f812c6665a6b1fa251ac22595f66b",
+   "later_commits_touching_protocol": [
+    {
+     "commit": "6dc1052ac685ebd99f67bf312c11ec9568551d06",
+     "time_utc": "2026-12-08T09:53:10+00:00",
+     "subject": "2605.15470: amendment 1 (scheduling), GLO12 pilot check, main_run2"
+    }
+   ]
+  }
+ ]
+}

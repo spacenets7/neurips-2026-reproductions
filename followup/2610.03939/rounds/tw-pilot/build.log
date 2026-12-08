@@ -1,0 +1,7 @@
+ Downloading crates ...
+  Downloaded perf-event-open-sys v6.0.0
+  Downloaded perf-event v0.4.9
+   Compiling perf-event-open-sys v6.0.0
+   Compiling treewalker-bench v0.1.0 (~/campaign/work/2610.03939/repo/experiments/benchmarks)
+   Compiling perf-event v0.4.9
+    Finished `release` profile [optimized] target(s) in 1m 30s

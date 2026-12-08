@@ -1,0 +1,33 @@
+1 models, 16 cells under ~/campaign/work/2610.03939/repo/experiments/artifacts
+[1/1] scenario_credit: 16 cells
+Downloading data from 'https://openml.org/data/v1/download/21854402/default-of-credit-card-clients.arff' to file '~/campaign/work/2610.03939/repo/experiments/data/raw/default-of-credit-card-clients.arff'.
+  credit: 30000 rows, split 24000 train / 6000 test
+  scenario_credit/lightgbm: training on 24,000 rows
+    500 trees, 74,594 nodes (largest tree 325), trained in 5.9s
+    scenario_credit/lightgbm/whatif-v1-k1-G128: ready
+    scenario_credit/lightgbm/whatif-v1-k1-G16: ready
+    scenario_credit/lightgbm/whatif-v1-k1-G4: ready
+    scenario_credit/lightgbm/whatif-v1-k1-G64: ready
+    scenario_credit/lightgbm/whatif-v1-k2-G128: ready
+    scenario_credit/lightgbm/whatif-v1-k2-G16: ready
+    scenario_credit/lightgbm/whatif-v1-k2-G4: ready
+    scenario_credit/lightgbm/whatif-v1-k2-G64: ready
+    scenario_credit/lightgbm/whatif-v1-k4-G128: ready
+    scenario_credit/lightgbm/whatif-v1-k4-G16: ready
+    scenario_credit/lightgbm/whatif-v1-k4-G4: ready
+    scenario_credit/lightgbm/whatif-v1-k4-G64: ready
+    scenario_credit/lightgbm/whatif-v1-k8-G128: ready
+    scenario_credit/lightgbm/whatif-v1-k8-G16: ready
+    scenario_credit/lightgbm/whatif-v1-k8-G4: ready
+    scenario_credit/lightgbm/whatif-v1-k8-G64: ready
+manifest ~/campaign/work/2610.03939/repo/experiments/artifacts/manifests/scenario-v1.json: {'ready': 16}
+prepared 1 models; cells {'ready': 16}
+1 models, 1 cells under ~/campaign/work/2610.03939/repo/experiments/artifacts
+[1/1] support/nt500_md4_h16: 1 cells
+Downloading data from 'https://raw.githubusercontent.com/jaredleekatzman/DeepSurv/master/experiments/data/support/support_train_test.h5' to file '~/campaign/work/2610.03939/repo/experiments/data/raw/support.h5'.
+  support: 8873 patients, split 7099 train / 1774 test
+  support/nt500_md4_h16/lightgbm: training on 75,979 rows
+    500 trees, 13,152 nodes (largest tree 29), trained in 2.9s
+    support/nt500_md4_h16/lightgbm/panel: ready
+manifest ~/campaign/work/2610.03939/repo/experiments/artifacts/manifests/factorial.json: {'missing': 1133, 'ready': 1}
+prepared 1 models; cells {'ready': 1}

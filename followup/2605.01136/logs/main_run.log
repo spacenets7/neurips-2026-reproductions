@@ -1,0 +1,41 @@
+{"family": "SBM", "graph": 0, "status": "done", "seconds_total": 12.873564958572388, "error": null}
+{"family": "Geometric", "graph": 0, "status": "done", "seconds_total": 12.936370849609375, "error": null}
+{"family": "SBM", "graph": 1, "status": "done", "seconds_total": 11.878547191619873, "error": null}
+{"family": "Geometric", "graph": 1, "status": "done", "seconds_total": 11.999839305877686, "error": null}
+{"family": "SBM", "graph": 2, "status": "done", "seconds_total": 11.880298376083374, "error": null}
+{"family": "Geometric", "graph": 2, "status": "done", "seconds_total": 11.829801797866821, "error": null}
+{"family": "SBM", "graph": 3, "status": "done", "seconds_total": 11.876258611679077, "error": null}
+{"family": "Geometric", "graph": 3, "status": "failed", "seconds_total": null, "error": "LinAlgError('The leading minor of order 319 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.')"}
+{"family": "SBM", "graph": 4, "status": "done", "seconds_total": 11.810454607009888, "error": null}
+{"family": "Geometric", "graph": 4, "status": "done", "seconds_total": 11.643744707107544, "error": null}
+{"family": "SBM", "graph": 5, "status": "done", "seconds_total": 11.577485084533691, "error": null}
+{"family": "Geometric", "graph": 5, "status": "done", "seconds_total": 11.610928535461426, "error": null}
+{"family": "SBM", "graph": 6, "status": "done", "seconds_total": 11.463844299316406, "error": null}
+{"family": "Geometric", "graph": 6, "status": "done", "seconds_total": 11.491985559463501, "error": null}
+{"family": "SBM", "graph": 7, "status": "done", "seconds_total": 11.39806842803955, "error": null}
+{"family": "Geometric", "graph": 7, "status": "done", "seconds_total": 11.454728603363037, "error": null}
+{"family": "SBM", "graph": 8, "status": "done", "seconds_total": 11.553182363510132, "error": null}
+{"family": "Geometric", "graph": 8, "status": "failed", "seconds_total": null, "error": "LinAlgError('The leading minor of order 319 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.')"}
+{"family": "SBM", "graph": 9, "status": "done", "seconds_total": 11.486841440200806, "error": null}
+{"family": "Geometric", "graph": 9, "status": "done", "seconds_total": 11.427468061447144, "error": null}
+{"family": "SBM", "graph": 10, "status": "done", "seconds_total": 11.411999940872192, "error": null}
+{"family": "Geometric", "graph": 10, "status": "done", "seconds_total": 11.621269464492798, "error": null}
+{"family": "SBM", "graph": 11, "status": "done", "seconds_total": 11.361802577972412, "error": null}
+{"family": "Geometric", "graph": 11, "status": "done", "seconds_total": 11.549306154251099, "error": null}
+{"family": "SBM", "graph": 12, "status": "done", "seconds_total": 11.327842235565186, "error": null}
+{"family": "Geometric", "graph": 12, "status": "done", "seconds_total": 11.551936149597168, "error": null}
+{"family": "SBM", "graph": 13, "status": "done", "seconds_total": 11.321451902389526, "error": null}
+{"family": "Geometric", "graph": 13, "status": "done", "seconds_total": 11.524724245071411, "error": null}
+{"family": "SBM", "graph": 14, "status": "done", "seconds_total": 11.41273021697998, "error": null}
+{"family": "Geometric", "graph": 14, "status": "failed", "seconds_total": null, "error": "LinAlgError('The leading minor of order 318 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.')"}
+{"family": "SBM", "graph": 15, "status": "done", "seconds_total": 11.442517280578613, "error": null}
+{"family": "Geometric", "graph": 15, "status": "done", "seconds_total": 11.556717872619629, "error": null}
+{"family": "SBM", "graph": 16, "status": "done", "seconds_total": 11.47950553894043, "error": null}
+{"family": "Geometric", "graph": 16, "status": "failed", "seconds_total": null, "error": "LinAlgError('The leading minor of order 319 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.')"}
+{"family": "SBM", "graph": 17, "status": "done", "seconds_total": 11.472085237503052, "error": null}
+{"family": "Geometric", "graph": 17, "status": "done", "seconds_total": 11.53818154335022, "error": null}
+{"family": "SBM", "graph": 18, "status": "done", "seconds_total": 11.390315532684326, "error": null}
+{"family": "Geometric", "graph": 18, "status": "failed", "seconds_total": null, "error": "LinAlgError('The leading minor of order 319 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.')"}
+{"family": "SBM", "graph": 19, "status": "done", "seconds_total": 11.562055110931396, "error": null}
+{"family": "Geometric", "graph": 19, "status": "done", "seconds_total": 6.977859020233154, "error": null}
+{"units": 40, "workers": 2, "wall_seconds": 205.60193800926208, "env": {"python": "3.11.15", "numpy": "2.2.6", "scipy": "1.15.3", "pandas": "2.2.3", "platform": "Linux-7.0.0-1017-gcp-x86_64-with-glibc2.39", "author_commit": "06032f75ce27a69efe48d44fb87df185a781a9a5", "author_sha256": "5b640f27a7d4560b7ff6c4d1e8aac8ede3d0a5898932ae6d568f7863a6c358a9", "blas_threads": {"OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1", "MKL_NUM_THREADS": "1"}}}

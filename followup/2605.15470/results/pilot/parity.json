@@ -1,0 +1,102 @@
+{
+ "tolerance": {
+  "counts": "exact",
+  "squared_error_sum_rtol": 1e-09
+ },
+ "pilot2_passed": true,
+ "full_prefix_passed": true,
+ "pilot2": [
+  {
+   "batch": "20240103-20240106",
+   "cells": 15,
+   "same_cells": true,
+   "counts_equal": true,
+   "max_rel_sse_diff": 0.0,
+   "count_total_pub": 499860,
+   "count_total_mine": 499860,
+   "passed": true
+  },
+  {
+   "batch": "20240107-20240110",
+   "cells": 20,
+   "same_cells": true,
+   "counts_equal": true,
+   "max_rel_sse_diff": 0.0,
+   "count_total_pub": 674502,
+   "count_total_mine": 674502,
+   "passed": true
+  },
+  {
+   "batch": "20240111-20240114",
+   "cells": 20,
+   "same_cells": true,
+   "counts_equal": true,
+   "max_rel_sse_diff": 0.0,
+   "count_total_pub": 648805,
+   "count_total_mine": 648805,
+   "passed": true
+  },
+  {
+   "batch": "20240115-20240118",
+   "cells": 20,
+   "same_cells": true,
+   "counts_equal": true,
+   "max_rel_sse_diff": 0.0,
+   "count_total_pub": 696329,
+   "count_total_mine": 696329,
+   "passed": true
+  },
+  {
+   "batch": "20240119-20240120",
+   "cells": 10,
+   "same_cells": true,
+   "counts_equal": true,
+   "max_rel_sse_diff": 0.0,
+   "count_total_pub": 327785,
+   "count_total_mine": 327785,
+   "passed": true
+  }
+ ],
+ "full_prefix": [
+  {
+   "batch": "20240103-20240106",
+   "cells": 15,
+   "same_cells": true,
+   "counts_equal": true,
+   "max_rel_sse_diff": 0.0,
+   "count_total_pub": 499860,
+   "count_total_mine": 499860,
+   "passed": true
+  },
+  {
+   "batch": "20240107-20240110",
+   "cells": 20,
+   "same_cells": true,
+   "counts_equal": true,
+   "max_rel_sse_diff": 0.0,
+   "count_total_pub": 674502,
+   "count_total_mine": 674502,
+   "passed": true
+  },
+  {
+   "batch": "20240111-20240114",
+   "cells": 20,
+   "same_cells": true,
+   "counts_equal": true,
+   "max_rel_sse_diff": 0.0,
+   "count_total_pub": 648805,
+   "count_total_mine": 648805,
+   "passed": true
+  },
+  {
+   "batch": "20240115-20240118",
+   "cells": 20,
+   "same_cells": true,
+   "counts_equal": true,
+   "max_rel_sse_diff": 0.0,
+   "count_total_pub": 696329,
+   "count_total_mine": 696329,
+   "passed": true
+  }
+ ]
+}

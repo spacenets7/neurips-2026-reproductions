@@ -1,0 +1,36 @@
+20240104: 673,632 obs loaded in 40.3s
+  loaded init 2024-01-03 leads [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] in 2.3s rss_peak=1227MB
+  20240104 <- init 20240103 lead 1: 673,632 selected, 3508 valid 0-5m, 2.9s, rss_peak=1227MB
+20240105: 650,743 obs loaded in 38.9s
+  20240105 <- init 20240103 lead 2: 650,743 selected, 3378 valid 0-5m, 0.5s, rss_peak=1227MB
+20240106: 691,065 obs loaded in 39.1s
+  20240106 <- init 20240103 lead 3: 691,065 selected, 4098 valid 0-5m, 0.5s, rss_peak=1227MB
+20240107: 699,266 obs loaded in 38.6s
+  20240107 <- init 20240103 lead 4: 699,266 selected, 3893 valid 0-5m, 0.5s, rss_peak=1227MB
+20240108: 676,828 obs loaded in 39.6s
+  20240108 <- init 20240103 lead 5: 676,828 selected, 3533 valid 0-5m, 0.6s, rss_peak=1227MB
+20240109: 667,442 obs loaded in 38.1s
+  20240109 <- init 20240103 lead 6: 667,442 selected, 3873 valid 0-5m, 0.6s, rss_peak=1227MB
+20240110: 676,857 obs loaded in 38.7s
+  20240110 <- init 20240103 lead 7: 676,857 selected, 3890 valid 0-5m, 0.6s, rss_peak=1227MB
+20240111: 665,641 obs loaded in 38.7s
+  20240111 <- init 20240103 lead 8: 665,641 selected, 3994 valid 0-5m, 0.6s, rss_peak=1227MB
+20240112: 649,511 obs loaded in 39.1s
+  20240112 <- init 20240103 lead 9: 649,511 selected, 3533 valid 0-5m, 0.6s, rss_peak=1227MB
+20240113: 631,601 obs loaded in 37.1s
+  20240113 <- init 20240103 lead 10: 631,601 selected, 4201 valid 0-5m, 0.6s, rss_peak=1227MB
+20240114: 630,046 obs loaded in 25.3s
+  loaded init 2024-01-10 leads [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] in 2.1s rss_peak=1313MB
+  20240114 <- init 20240110 lead 4: 630,046 selected, 3670 valid 0-5m, 2.6s, rss_peak=1313MB
+20240115: 620,152 obs loaded in 24.5s
+  20240115 <- init 20240110 lead 5: 620,152 selected, 3618 valid 0-5m, 0.5s, rss_peak=1313MB
+20240116: 639,960 obs loaded in 37.6s
+  20240116 <- init 20240110 lead 6: 639,960 selected, 4187 valid 0-5m, 0.5s, rss_peak=1313MB
+20240117: 662,290 obs loaded in 37.1s
+  20240117 <- init 20240110 lead 7: 662,290 selected, 4116 valid 0-5m, 0.5s, rss_peak=1313MB
+20240118: 647,575 obs loaded in 36.4s
+  20240118 <- init 20240110 lead 8: 647,575 selected, 4240 valid 0-5m, 0.5s, rss_peak=1313MB
+20240119: 678,109 obs loaded in 35.7s
+  20240119 <- init 20240110 lead 9: 678,109 selected, 3837 valid 0-5m, 0.5s, rss_peak=1313MB
+20240120: 668,034 obs loaded in 36.1s
+  20240120 <- init 20240110 lead 10: 668,034 selected, 3655 valid 0-5m, 0.5s, rss_peak=1313MB

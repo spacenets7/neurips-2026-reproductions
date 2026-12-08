@@ -1,0 +1,21 @@
+0 ncomp 1 sizes [320] lambda2=2.20e-02
+1 ncomp 1 sizes [320] lambda2=2.48e-02
+2 ncomp 1 sizes [320] lambda2=8.03e-03
+3 ncomp 2 sizes [240, 80] lambda2=5.15e-14
+4 ncomp 1 sizes [320] lambda2=2.36e-02
+5 ncomp 1 sizes [320] lambda2=3.09e-02
+6 ncomp 1 sizes [320] lambda2=6.17e-02
+7 ncomp 1 sizes [320] lambda2=1.55e-02
+8 ncomp 2 sizes [240, 80] lambda2=-4.78e-14
+9 ncomp 1 sizes [320] lambda2=7.24e-03
+10 ncomp 1 sizes [320] lambda2=8.67e-03
+11 ncomp 1 sizes [320] lambda2=4.85e-03
+12 ncomp 2 sizes [240, 80] lambda2=6.21e-15
+13 ncomp 1 sizes [320] lambda2=6.75e-03
+14 ncomp 3 sizes [160, 80, 80] lambda2=-1.35e-14
+15 ncomp 1 sizes [320] lambda2=1.65e-02
+16 ncomp 2 sizes [80, 240] lambda2=1.89e-14
+17 ncomp 1 sizes [320] lambda2=2.15e-02
+18 ncomp 2 sizes [240, 80] lambda2=1.17e-14
+19 ncomp 1 sizes [320] lambda2=1.14e-02
+published 1 7.971e-03

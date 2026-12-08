@@ -1,0 +1,10 @@
+{"family": "SBM", "graph": 0, "status": "done", "seconds_total": 7.315337896347046, "error": null}
+{"family": "Geometric", "graph": 0, "status": "done", "seconds_total": 6.728245735168457, "error": null}
+{"family": "SBM", "graph": 1, "status": "done", "seconds_total": 6.821589231491089, "error": null}
+{"family": "Geometric", "graph": 1, "status": "done", "seconds_total": 6.74652886390686, "error": null}
+{"units": 4, "workers": 1, "wall_seconds": 27.999109745025635, "env": {"python": "3.11.15", "numpy": "2.2.6", "scipy": "1.15.3", "pandas": "2.2.3", "platform": "Linux-7.0.0-1017-gcp-x86_64-with-glibc2.39", "author_commit": "06032f75ce27a69efe48d44fb87df185a781a9a5", "author_sha256": "5b640f27a7d4560b7ff6c4d1e8aac8ede3d0a5898932ae6d568f7863a6c358a9", "blas_threads": {"OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1", "MKL_NUM_THREADS": "1"}}}
+{"family": "SBM", "graph": 0, "status": "done", "seconds_total": 12.816012859344482, "error": null}
+{"family": "Geometric", "graph": 0, "status": "done", "seconds_total": 12.940697193145752, "error": null}
+{"family": "SBM", "graph": 1, "status": "done", "seconds_total": 11.798074722290039, "error": null}
+{"family": "Geometric", "graph": 1, "status": "done", "seconds_total": 11.737745761871338, "error": null}
+{"units": 4, "workers": 2, "wall_seconds": 25.37588882446289, "env": {"python": "3.11.15", "numpy": "2.2.6", "scipy": "1.15.3", "pandas": "2.2.3", "platform": "Linux-7.0.0-1017-gcp-x86_64-with-glibc2.39", "author_commit": "06032f75ce27a69efe48d44fb87df185a781a9a5", "author_sha256": "5b640f27a7d4560b7ff6c4d1e8aac8ede3d0a5898932ae6d568f7863a6c358a9", "blas_threads": {"OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1", "MKL_NUM_THREADS": "1"}}}

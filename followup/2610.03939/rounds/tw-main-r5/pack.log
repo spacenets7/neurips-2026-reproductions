@@ -1,0 +1,10 @@
+tw-main-r5 samples: 16 cells, 177,152 rows, 1.6 -> 0.5 MB (0.30x), verified, 0.5 s
+tw-main-r5 groups: 16 cells, 32,000 rows, 0.3 -> 0.0 MB (0.02x), verified, 0.1 s
+tw-main-r5 counters: 16 cells, 32,000 rows, 0.5 -> 0.3 MB (0.52x), verified, 0.1 s
+tw-main-r5 hw: 16 cells, 1,536 rows, 0.1 -> 0.0 MB (0.06x), verified, 0.1 s
+tw-main-r5 stages: 16 cells, 7,168 rows, 0.2 -> 0.2 MB (0.70x), verified, 0.0 s
+tw-main-r5 sentinel/samples: 2 cells, 28,384 rows, 0.2 -> 0.1 MB (0.29x), verified, 0.0 s
+tw-main-r5 sentinel/groups: 2 cells, 3,548 rows, 0.0 -> 0.0 MB (0.08x), verified, 0.0 s
+tw-main-r5 sentinel/counters: 2 cells, 3,548 rows, 0.0 -> 0.0 MB (0.34x), verified, 0.0 s
+tw-main-r5 sentinel/hw: 2 cells, 192 rows, 0.0 -> 0.0 MB (0.47x), verified, 0.0 s
+tw-main-r5 sentinel/stages: 2 cells, 1,024 rows, 0.0 -> 0.0 MB (0.40x), verified, 0.0 s

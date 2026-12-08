@@ -1,0 +1,32 @@
+== before 2026-12-08T07:49:29Z
+0.64 0.94 1.05 1/312 22395
+cpu  776626 6562 42142 11070125 23599 0 6046 0 0 0
+Mem:            3908        1019         827           1        2352        2888
+    PID %CPU %MEM ELAPSED COMMAND
+    110  0.1  2.4   59691 node-MainThread
+     87  0.0  1.6   59691 node-MainThread
+  15571  0.0  2.3    2398 node-MainThread
+     68  0.0  0.2   59693 unattended-upgr
+  21666  0.0  0.0     484 bash
+     54  0.0  0.0   59693 dbus-daemon
+  19316  0.0  0.0    1079 bash
+~/campaign/locks/QUIET
+QUIET flag present
+cpu MHz		: 2800.202
+cpu MHz		: 2800.202
+== after 2026-12-08T07:52:35Z
+1.00 0.98 1.04 1/312 22636
+cpu  795333 6562 42544 11088246 23614 0 6063 0 0 0
+Mem:            3908        1064         778           1        2357        2843
+    PID %CPU %MEM ELAPSED COMMAND
+    110  0.1  2.4   59878 node-MainThread
+     87  0.0  1.6   59878 node-MainThread
+  15571  0.0  2.3    2584 node-MainThread
+     68  0.0  0.2   59879 unattended-upgr
+  21666  0.0  0.0     671 bash
+     54  0.0  0.0   59880 dbus-daemon
+  22392  0.0  0.0     186 bash
+~/campaign/locks/QUIET
+QUIET flag present
+cpu MHz		: 2800.202
+cpu MHz		: 2800.202
