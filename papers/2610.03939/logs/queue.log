@@ -1,0 +1,5 @@
+[2026-12-07T19:04:36.8201731+05:30] Waiting for TreeWalker benchmark binary and scenario manifest
+[2026-12-07T19:35:11.7570579+05:30] TreeWalker benchmark binary and scenario manifest ready
+[2026-12-07T19:35:11.8404676+05:30] Starting -u reproduce.py --skip-build
+[2026-12-07T19:35:35.9014020+05:30] -u reproduce.py --skip-build exited with code 1
+[2026-12-07T19:35:35.9651361+05:30] Experiment failed. See 09_table10.log

@@ -1,0 +1,25 @@
+WARNING:tensorflow:From <REPRO_ROOT>\04-rmogp-2510.26401\.venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From <REPRO_ROOT>\04-rmogp-2510.26401\.venv\Lib\site-packages\tensorflow_probability\python\internal\backend\numpy\_utils.py:48: The name tf.logging.TaskLevelStatusMessage is deprecated. Please use tf.compat.v1.logging.TaskLevelStatusMessage instead.
+
+WARNING:tensorflow:From <REPRO_ROOT>\04-rmogp-2510.26401\.venv\Lib\site-packages\tensorflow_probability\python\internal\backend\numpy\_utils.py:48: The name tf.control_flow_v2_enabled is deprecated. Please use tf.compat.v1.control_flow_v2_enabled instead.
+
+<REPRO_ROOT>\04-rmogp-2510.26401\.venv\Lib\site-packages\gpflow\versions.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+none, split 0, MOGP
+  RMSE 0.15562
+none, split 0, R-MOGP
+  RMSE 0.20490
+uniform, split 0, MOGP
+  RMSE 0.94222
+uniform, split 0, R-MOGP
+  RMSE 0.15006
+asymmetric, split 0, MOGP
+  RMSE 1.26618
+asymmetric, split 0, R-MOGP
+  RMSE 0.14700
+               RMSE                                    NLPD                            
+        No outliers      Uniform   Asymmetric   No outliers       Uniform    Asymmetric
+method                                                                                 
+MOGP    0.16 � 0.00  0.94 � 0.00  1.27 � 0.00  -0.41 � 0.00   1.34 � 0.00   1.57 � 0.00
+R-MOGP  0.20 � 0.00  0.15 � 0.00  0.15 � 0.00  -0.13 � 0.00  -0.34 � 0.00  -0.34 � 0.00

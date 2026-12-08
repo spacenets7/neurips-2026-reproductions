@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>What changes when a graph is sparsified?</title>
+<style>
+:root {
+  color: #142630; background: #eaf2ef; font: 16px/1.55 system-ui, sans-serif;
+  --ink: #142630; --muted: #4d6069; --line: #ccdcd7; --teal: #005e52; --blue: #244da0;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(1140px, calc(100% - 42px)); margin: 34px auto; }
+header { margin-bottom: 23px; max-width: 820px; }
+h1 { font: 700 clamp(2.3rem, 5.1vw, 4.1rem)/1.02 Georgia, serif; letter-spacing: -.045em; margin: 0 0 13px; }
+h2 { font: 700 1.25rem/1.25 Georgia, serif; margin: 0; }
+p { margin: 0; }
+header p, .description { color: var(--muted); }
+.controls { display: flex; gap: 12px; flex-wrap: wrap; margin: 0 0 14px; }
+label { font-size: .86rem; font-weight: 700; }
+select { font: inherit; background: white; border: 1px solid #829c94; border-radius: 5px; padding: 7px 11px; margin-left: 5px; color: var(--ink); }
+select:focus-visible, a:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.panels { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+article { background: white; border: 1px solid var(--line); border-radius: 12px; padding: 16px 17px 8px; min-width: 0; }
+article p { font-size: .84rem; margin-top: 3px; }
+canvas { display: block; width: 100%; height: 235px; margin-top: 2px; }
+#metrics { font-size: .9rem; font-weight: 650; padding: 9px 11px; background: #dceae4; border-radius: 6px; margin-top: 12px; }
+.explanation { margin-top: 13px; display: grid; gap: 10px; grid-template-columns: 1fr 1fr; }
+.explanation p { border-left: 3px solid #72a795; padding-left: 10px; font-size: .9rem; }
+footer { display: flex; flex-wrap: wrap; gap: 15px; font-size: .85rem; margin-top: 12px; }
+a { color: var(--teal); }
+@media (max-width: 740px) { .panels, .explanation { grid-template-columns: 1fr; } main { margin-top: 22px; width: min(100% - 28px, 620px); } }
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>What changes when a graph is sparsified?</h1>
+<p>Train two GNNs from the same weights, one on the original graph and one on an effective-resistance sparsifier. Follow the gap between their weights over 100 training steps.</p>
+</header>
+<div class="controls">
+<label>Graph <select id="family"><option>SBM</option><option>Geometric</option></select></label>
+<label>Model <select id="model"><option value="one-layer">One layer</option><option value="two-layer">Two layers</option></select></label>
+<label>Sparsifier group <select id="group"></select></label>
+</div>
+<div class="panels">
+<article>
+<h2>Weight gap over training</h2>
+<p class="description">Mean and one standard deviation across five draws</p>
+<canvas id="trajectory" role="img" aria-label="Relative weight gap by training step"></canvas>
+</article>
+<article>
+<h2>Weight gap at step 100</h2>
+<p class="description">Compare groups by their measured spectral distortion</p>
+<canvas id="distortion" role="img" aria-label="Final relative weight gap by measured graph distortion"></canvas>
+</article>
+</div>
+<p id="metrics" aria-live="polite"></p>
+<div class="explanation">
+<p><strong>Graph distortion</strong> measures the largest relative change in Laplacian energy across graph signals. Changing the graph filter changes each weight update, so even identical starting weights can diverge.</p>
+<p><strong>Relative weight gap</strong> divides the distance between the trained weights by the norm of the original-graph weights. Embedding distortion compares the node representations the models compute.</p>
+</div>
+<footer><a href="https://arxiv.org/html/2605.01136#S3.SS3">Paper Figure 2</a><a href="figure2.png">Reproduced figure</a><a href="fig2_summary.csv">Results CSV</a><a href="reproduce.py">Reproduction script</a></footer>
+</main>
+<script src="figure_data.js"></script>
+<script>
+const family = document.querySelector("#family");
+const model = document.querySelector("#model");
+const group = document.querySelector("#group");
+const selected = () => FIGURE_DATA.filter(row => row.family === family.value && row.model === model.value);
+const percent = x => (100 * x).toFixed(2) + "%";
+
+function axis(canvas, xRange, yMax, xLabel, xFormat) {
+  const width = canvas.clientWidth;
+  const height = canvas.clientHeight;
+  const ratio = window.devicePixelRatio || 1;
+  canvas.width = Math.round(width * ratio);
+  canvas.height = Math.round(height * ratio);
+  const ctx = canvas.getContext("2d");
+  ctx.scale(ratio, ratio);
+  const plot = { left: 56, right: width - 14, top: 12, bottom: height - 41 };
+  const x = v => plot.left + (v - xRange[0]) / (xRange[1] - xRange[0]) * (plot.right - plot.left);
+  const y = v => plot.bottom - v / yMax * (plot.bottom - plot.top);
+  ctx.font = "11px system-ui";
+  ctx.fillStyle = "#4d6069";
+  for (let i = 0; i <= 4; i++) {
+    const yv = yMax * i / 4;
+    ctx.strokeStyle = "#dce7e2";
+    ctx.beginPath();
+    ctx.moveTo(plot.left, y(yv));
+    ctx.lineTo(plot.right, y(yv));
+    ctx.stroke();
+    ctx.textAlign = "right";
+    ctx.fillText(percent(yv), plot.left - 7, y(yv) + 4);
+    const xv = xRange[0] + i * (xRange[1] - xRange[0]) / 4;
+    ctx.textAlign = "center";
+    ctx.fillText(xFormat(xv), x(xv), plot.bottom + 16);
+  }
+  ctx.fillStyle = "#142630";
+  ctx.fillText(xLabel, (plot.left + plot.right) / 2, height - 7);
+  return { ctx, x, y };
+}
+function line(ctx, points) {
+  ctx.beginPath();
+  points.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y));
+}
+function draw() {
+  const rows = selected();
+  const row = rows[Number(group.value)];
+  if (!row) return;
+  const yMax = Math.max(...rows.map(r => r.mean.at(-1) + r.std.at(-1))) * 1.12;
+  const left = axis(document.querySelector("#trajectory"), [0, 100], yMax, "Training step", Math.round);
+  const bandTop = row.mean.map((v, i) => [left.x(i), left.y(v + row.std[i])]);
+  const bandBottom = row.mean.map((v, i) => [left.x(i), left.y(Math.max(0, v - row.std[i]))]).reverse();
+  line(left.ctx, bandTop.concat(bandBottom));
+  left.ctx.closePath();
+  left.ctx.fillStyle = "#bee2d4";
+  left.ctx.fill();
+  line(left.ctx, row.mean.map((v, i) => [left.x(i), left.y(v)]));
+  left.ctx.strokeStyle = "#005e52";
+  left.ctx.lineWidth = 2.5;
+  left.ctx.stroke();
+
+  const right = axis(document.querySelector("#distortion"), [0.30, 0.90], yMax, "Measured spectral distortion", x => x.toFixed(2));
+  for (const point of rows) {
+    const x = right.x(point.distortion);
+    const mean = point.mean.at(-1);
+    const std = point.std.at(-1);
+    const color = point === row ? "#005e52" : "#5474ac";
+    line(right.ctx, [[x, right.y(mean - std)], [x, right.y(mean + std)]]);
+    right.ctx.strokeStyle = color;
+    right.ctx.lineWidth = 1.5;
+    right.ctx.stroke();
+    right.ctx.beginPath();
+    right.ctx.arc(x, right.y(mean), point === row ? 5 : 3.5, 0, 2 * Math.PI);
+    right.ctx.fillStyle = color;
+    right.ctx.fill();
+  }
+  const finalGap = percent(row.mean.at(-1));
+  const distortion = row.distortion.toFixed(3);
+  document.querySelector("#metrics").textContent =
+    "Mean measured distortion " + distortion + " · mean relative weight gap at step 100 " + finalGap;
+  document.querySelector("#trajectory").setAttribute("aria-label",
+    "At measured distortion " + distortion + ", the mean relative gap grows from 0% to " + finalGap + ".");
+}
+function refreshGroups() {
+  group.replaceChildren(...selected().map((row, index) => new Option(
+    "Target " + row.target.toFixed(2) + " · measured " + row.distortion.toFixed(3), index
+  )));
+  draw();
+}
+family.addEventListener("change", refreshGroups);
+model.addEventListener("change", refreshGroups);
+group.addEventListener("change", draw);
+window.addEventListener("resize", draw);
+refreshGroups();
+</script>
+</body>
+</html>
+
+

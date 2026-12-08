@@ -1,0 +1,220 @@
+============================================================
+Timestamp : 2026-12-07T18:39:25.5247960+05:30
+Step      : spectral_full
+WorkDir   : <REPRO>\01-spectral-2605.01136
+Command   : .\.venv\Scripts\python.exe -u run_paper1.py
+============================================================
+[check] Starting paper-ready synthetic Fig. 1 / Fig. 2 generation
+[check] {
+  "outdir": "synthetic_paper_ready_fig1_fig2",
+  "n_per_sbm": 80,
+  "n_per_geo": 80,
+  "p_in": 0.2,
+  "p_out": 0.05,
+  "weight_low": 0.8,
+  "weight_high": 1.2,
+  "geo_dim": 20,
+  "geo_k": 30,
+  "feature_dim_sbm": 32,
+  "feature_dim_geo": 20,
+  "feature_noise_std": 0.5,
+  "poly_coeffs": [
+    1.0,
+    -0.6,
+    0.15
+  ],
+  "fig1_hidden_dim_sbm": 48,
+  "fig1_hidden_dim_geo": 32,
+  "fig1_out_dim_sbm": 24,
+  "fig1_out_dim_geo": 16,
+  "fig2_epochs": 100,
+  "one_layer_lr": 0.01,
+  "two_layer_lr": 0.003,
+  "weight_decay": 0.001,
+  "grad_clip": 5.0,
+  "one_layer_out_dim": 16,
+  "two_layer_hidden_dim": 32,
+  "two_layer_out_dim": 16,
+  "target_eps_list_fig1": [
+    0.18,
+    0.26,
+    0.36,
+    0.48,
+    0.6,
+    0.72
+  ],
+  "target_eps_list_fig2": [
+    0.18,
+    0.26,
+    0.36,
+    0.48,
+    0.6,
+    0.72
+  ],
+  "c_grid_min": 0.8,
+  "c_grid_max": 8.0,
+  "c_grid_num": 24,
+  "repeats_per_target": 5,
+  "master_seed": 0
+}
+[check] SBM graph: n=320, m=4481
+[check] Geometric graph: n=320, m=6379
+[check] SBM Fig1: starting
+[check] SBM Fig1: precomputing exact ER probabilities for 4481 edges
+[check] SBM Fig1: ER probability stats min=1.419e-04, median=2.205e-04, max=3.813e-04
+[check] SBM Fig1 target=0.18: selected c=6.435, q=11877, eps=0.363
+[check] SBM Fig1 target=0.26: selected c=8.000, q=14766, eps=0.345
+[check] SBM Fig1 target=0.36: selected c=7.687, q=14189, eps=0.355
+[check] SBM Fig1 target=0.48: selected c=5.496, q=10144, eps=0.487
+[check] SBM Fig1 target=0.60: selected c=3.617, q=6677, eps=0.596
+[check] SBM Fig1 target=0.72: selected c=2.678, q=4943, eps=0.748
+[check] SBM Fig1 target=0.18 repeat=0: eps=0.405, rel_filter=0.113, rep=0.037, gram=0.049
+[check] SBM Fig1 target=0.18 repeat=1: eps=0.421, rel_filter=0.115, rep=0.039, gram=0.052
+[check] SBM Fig1 target=0.18 repeat=2: eps=0.428, rel_filter=0.106, rep=0.038, gram=0.051
+[check] SBM Fig1 target=0.18 repeat=3: eps=0.431, rel_filter=0.104, rep=0.040, gram=0.055
+[check] SBM Fig1 target=0.18 repeat=4: eps=0.460, rel_filter=0.096, rep=0.037, gram=0.050
+[check] SBM Fig1 target=0.26 repeat=0: eps=0.343, rel_filter=0.085, rep=0.035, gram=0.048
+[check] SBM Fig1 target=0.26 repeat=1: eps=0.495, rel_filter=0.107, rep=0.033, gram=0.044
+[check] SBM Fig1 target=0.26 repeat=2: eps=0.452, rel_filter=0.099, rep=0.036, gram=0.049
+[check] SBM Fig1 target=0.26 repeat=3: eps=0.389, rel_filter=0.080, rep=0.033, gram=0.043
+[check] SBM Fig1 target=0.26 repeat=4: eps=0.363, rel_filter=0.086, rep=0.034, gram=0.045
+[check] SBM Fig1 target=0.36 repeat=0: eps=0.395, rel_filter=0.098, rep=0.037, gram=0.050
+[check] SBM Fig1 target=0.36 repeat=1: eps=0.323, rel_filter=0.084, rep=0.035, gram=0.046
+[check] SBM Fig1 target=0.36 repeat=2: eps=0.544, rel_filter=0.121, rep=0.036, gram=0.048
+[check] SBM Fig1 target=0.36 repeat=3: eps=0.384, rel_filter=0.088, rep=0.036, gram=0.048
+[check] SBM Fig1 target=0.36 repeat=4: eps=0.446, rel_filter=0.093, rep=0.036, gram=0.050
+[check] SBM Fig1 target=0.48 repeat=0: eps=0.414, rel_filter=0.126, rep=0.043, gram=0.058
+[check] SBM Fig1 target=0.48 repeat=1: eps=0.432, rel_filter=0.102, rep=0.043, gram=0.059
+[check] SBM Fig1 target=0.48 repeat=2: eps=0.466, rel_filter=0.120, rep=0.041, gram=0.056
+[check] SBM Fig1 target=0.48 repeat=3: eps=0.424, rel_filter=0.122, rep=0.043, gram=0.060
+[check] SBM Fig1 target=0.48 repeat=4: eps=0.413, rel_filter=0.094, rep=0.042, gram=0.056
+[check] SBM Fig1 target=0.60 repeat=0: eps=0.515, rel_filter=0.131, rep=0.051, gram=0.069
+[check] SBM Fig1 target=0.60 repeat=1: eps=0.623, rel_filter=0.136, rep=0.049, gram=0.065
+[check] SBM Fig1 target=0.60 repeat=2: eps=0.570, rel_filter=0.124, rep=0.052, gram=0.069
+[check] SBM Fig1 target=0.60 repeat=3: eps=0.532, rel_filter=0.115, rep=0.050, gram=0.067
+[check] SBM Fig1 target=0.60 repeat=4: eps=0.575, rel_filter=0.130, rep=0.051, gram=0.068
+[check] SBM Fig1 target=0.72 repeat=0: eps=0.632, rel_filter=0.141, rep=0.056, gram=0.074
+[check] SBM Fig1 target=0.72 repeat=1: eps=0.641, rel_filter=0.151, rep=0.058, gram=0.076
+[check] SBM Fig1 target=0.72 repeat=2: eps=0.887, rel_filter=0.159, rep=0.059, gram=0.079
+[check] SBM Fig1 target=0.72 repeat=3: eps=0.652, rel_filter=0.160, rep=0.062, gram=0.087
+[check] SBM Fig1 target=0.72 repeat=4: eps=0.723, rel_filter=0.177, rep=0.058, gram=0.077
+[check] Geometric Fig1: starting
+[check] Geometric Fig1: precomputing exact ER probabilities for 6379 edges
+[check] Geometric Fig1: ER probability stats min=8.926e-05, median=1.542e-04, max=3.135e-03
+[check] Geometric Fig1 target=0.18: selected c=8.000, q=14766, eps=0.363
+[check] Geometric Fig1 target=0.26: selected c=7.374, q=13611, eps=0.352
+[check] Geometric Fig1 target=0.36: selected c=7.374, q=13611, eps=0.358
+[check] Geometric Fig1 target=0.48: selected c=4.243, q=7832, eps=0.502
+[check] Geometric Fig1 target=0.60: selected c=2.678, q=4943, eps=0.600
+[check] Geometric Fig1 target=0.72: selected c=2.991, q=5521, eps=0.760
+[check] Geometric Fig1 target=0.18 repeat=0: eps=0.362, rel_filter=0.091, rep=0.015, gram=0.015
+[check] Geometric Fig1 target=0.18 repeat=1: eps=0.404, rel_filter=0.087, rep=0.015, gram=0.015
+[check] Geometric Fig1 target=0.18 repeat=2: eps=0.383, rel_filter=0.084, rep=0.015, gram=0.016
+[check] Geometric Fig1 target=0.18 repeat=3: eps=0.342, rel_filter=0.075, rep=0.014, gram=0.014
+[check] Geometric Fig1 target=0.18 repeat=4: eps=0.350, rel_filter=0.082, rep=0.015, gram=0.016
+[check] Geometric Fig1 target=0.26 repeat=0: eps=0.446, rel_filter=0.083, rep=0.015, gram=0.015
+[check] Geometric Fig1 target=0.26 repeat=1: eps=0.390, rel_filter=0.091, rep=0.016, gram=0.016
+[check] Geometric Fig1 target=0.26 repeat=2: eps=0.446, rel_filter=0.091, rep=0.016, gram=0.016
+[check] Geometric Fig1 target=0.26 repeat=3: eps=0.348, rel_filter=0.076, rep=0.015, gram=0.016
+[check] Geometric Fig1 target=0.26 repeat=4: eps=0.397, rel_filter=0.091, rep=0.015, gram=0.016
+[check] Geometric Fig1 target=0.36 repeat=0: eps=0.375, rel_filter=0.091, rep=0.015, gram=0.015
+[check] Geometric Fig1 target=0.36 repeat=1: eps=0.407, rel_filter=0.096, rep=0.016, gram=0.017
+[check] Geometric Fig1 target=0.36 repeat=2: eps=0.384, rel_filter=0.094, rep=0.015, gram=0.015
+[check] Geometric Fig1 target=0.36 repeat=3: eps=0.361, rel_filter=0.082, rep=0.015, gram=0.016
+[check] Geometric Fig1 target=0.36 repeat=4: eps=0.381, rel_filter=0.080, rep=0.015, gram=0.016
+[check] Geometric Fig1 target=0.48 repeat=0: eps=0.547, rel_filter=0.120, rep=0.020, gram=0.022
+[check] Geometric Fig1 target=0.48 repeat=1: eps=0.464, rel_filter=0.107, rep=0.019, gram=0.020
+[check] Geometric Fig1 target=0.48 repeat=2: eps=0.580, rel_filter=0.109, rep=0.020, gram=0.021
+[check] Geometric Fig1 target=0.48 repeat=3: eps=0.587, rel_filter=0.117, rep=0.020, gram=0.021
+[check] Geometric Fig1 target=0.48 repeat=4: eps=0.535, rel_filter=0.121, rep=0.019, gram=0.020
+[check] Geometric Fig1 target=0.60 repeat=0: eps=0.768, rel_filter=0.154, rep=0.025, gram=0.025
+[check] Geometric Fig1 target=0.60 repeat=1: eps=0.665, rel_filter=0.159, rep=0.026, gram=0.027
+[check] Geometric Fig1 target=0.60 repeat=2: eps=0.785, rel_filter=0.149, rep=0.025, gram=0.027
+[check] Geometric Fig1 target=0.60 repeat=3: eps=0.866, rel_filter=0.161, rep=0.024, gram=0.025
+[check] Geometric Fig1 target=0.60 repeat=4: eps=0.653, rel_filter=0.126, rep=0.025, gram=0.025
+[check] Geometric Fig1 target=0.72 repeat=0: eps=0.637, rel_filter=0.115, rep=0.022, gram=0.022
+[check] Geometric Fig1 target=0.72 repeat=1: eps=0.582, rel_filter=0.119, rep=0.023, gram=0.025
+[check] Geometric Fig1 target=0.72 repeat=2: eps=0.762, rel_filter=0.126, rep=0.025, gram=0.025
+[check] Geometric Fig1 target=0.72 repeat=3: eps=0.614, rel_filter=0.118, rep=0.023, gram=0.024
+[check] Geometric Fig1 target=0.72 repeat=4: eps=0.697, rel_filter=0.136, rep=0.024, gram=0.025
+[check] SBM Fig2: starting
+[check] SBM Fig2: precomputing exact ER probabilities for 4481 edges
+[check] SBM Fig2: ER probability stats min=1.419e-04, median=2.205e-04, max=3.813e-04
+[check] SBM Fig2 target=0.18: selected c=8.000, q=14766, eps=0.364
+[check] SBM Fig2 target=0.26: selected c=8.000, q=14766, eps=0.362
+[check] SBM Fig2 target=0.36: selected c=7.687, q=14189, eps=0.361
+[check] SBM Fig2 target=0.48: selected c=5.183, q=9566, eps=0.478
+[check] SBM Fig2 target=0.60: selected c=2.991, q=5521, eps=0.578
+[check] SBM Fig2 target=0.72: selected c=2.365, q=4365, eps=0.721
+[check] SBM Fig2 target=0.18 repeat=0: eps=0.385, final_gap_one=0.005, final_gap_two=0.003
+[check] SBM Fig2 target=0.18 repeat=1: eps=0.365, final_gap_one=0.005, final_gap_two=0.003
+[check] SBM Fig2 target=0.18 repeat=2: eps=0.351, final_gap_one=0.005, final_gap_two=0.002
+[check] SBM Fig2 target=0.18 repeat=3: eps=0.394, final_gap_one=0.005, final_gap_two=0.003
+[check] SBM Fig2 target=0.18 repeat=4: eps=0.350, final_gap_one=0.005, final_gap_two=0.003
+[check] SBM Fig2 target=0.26 repeat=0: eps=0.366, final_gap_one=0.005, final_gap_two=0.003
+[check] SBM Fig2 target=0.26 repeat=1: eps=0.441, final_gap_one=0.005, final_gap_two=0.003
+[check] SBM Fig2 target=0.26 repeat=2: eps=0.405, final_gap_one=0.005, final_gap_two=0.004
+[check] SBM Fig2 target=0.26 repeat=3: eps=0.456, final_gap_one=0.004, final_gap_two=0.003
+[check] SBM Fig2 target=0.26 repeat=4: eps=0.377, final_gap_one=0.004, final_gap_two=0.004
+[check] SBM Fig2 target=0.36 repeat=0: eps=0.376, final_gap_one=0.005, final_gap_two=0.003
+[check] SBM Fig2 target=0.36 repeat=1: eps=0.429, final_gap_one=0.005, final_gap_two=0.004
+[check] SBM Fig2 target=0.36 repeat=2: eps=0.342, final_gap_one=0.005, final_gap_two=0.002
+[check] SBM Fig2 target=0.36 repeat=3: eps=0.389, final_gap_one=0.005, final_gap_two=0.003
+[check] SBM Fig2 target=0.36 repeat=4: eps=0.342, final_gap_one=0.005, final_gap_two=0.004
+[check] SBM Fig2 target=0.48 repeat=0: eps=0.534, final_gap_one=0.006, final_gap_two=0.004
+[check] SBM Fig2 target=0.48 repeat=1: eps=0.528, final_gap_one=0.005, final_gap_two=0.004
+[check] SBM Fig2 target=0.48 repeat=2: eps=0.452, final_gap_one=0.006, final_gap_two=0.002
+[check] SBM Fig2 target=0.48 repeat=3: eps=0.428, final_gap_one=0.006, final_gap_two=0.004
+[check] SBM Fig2 target=0.48 repeat=4: eps=0.425, final_gap_one=0.007, final_gap_two=0.004
+[check] SBM Fig2 target=0.60 repeat=0: eps=0.766, final_gap_one=0.008, final_gap_two=0.004
+[check] SBM Fig2 target=0.60 repeat=1: eps=0.676, final_gap_one=0.011, final_gap_two=0.005
+[check] SBM Fig2 target=0.60 repeat=2: eps=0.677, final_gap_one=0.008, final_gap_two=0.004
+[check] SBM Fig2 target=0.60 repeat=3: eps=0.752, final_gap_one=0.007, final_gap_two=0.004
+[check] SBM Fig2 target=0.60 repeat=4: eps=0.671, final_gap_one=0.007, final_gap_two=0.004
+[check] SBM Fig2 target=0.72 repeat=0: eps=0.689, final_gap_one=0.010, final_gap_two=0.006
+[check] SBM Fig2 target=0.72 repeat=1: eps=0.674, final_gap_one=0.011, final_gap_two=0.006
+[check] SBM Fig2 target=0.72 repeat=2: eps=0.689, final_gap_one=0.009, final_gap_two=0.005
+[check] SBM Fig2 target=0.72 repeat=3: eps=0.696, final_gap_one=0.010, final_gap_two=0.005
+[check] SBM Fig2 target=0.72 repeat=4: eps=0.660, final_gap_one=0.010, final_gap_two=0.006
+[check] Geometric Fig2: starting
+[check] Geometric Fig2: precomputing exact ER probabilities for 6379 edges
+[check] Geometric Fig2: ER probability stats min=8.926e-05, median=1.542e-04, max=3.135e-03
+[check] Geometric Fig2 target=0.18: selected c=8.000, q=14766, eps=0.344
+[check] Geometric Fig2 target=0.26: selected c=7.061, q=13033, eps=0.358
+[check] Geometric Fig2 target=0.36: selected c=8.000, q=14766, eps=0.372
+[check] Geometric Fig2 target=0.48: selected c=5.183, q=9566, eps=0.487
+[check] Geometric Fig2 target=0.60: selected c=2.365, q=4365, eps=0.643
+[check] Geometric Fig2 target=0.72: selected c=2.052, q=3788, eps=0.714
+[check] Geometric Fig2 target=0.18 repeat=0: eps=0.350, final_gap_one=0.003, final_gap_two=0.001
+[check] Geometric Fig2 target=0.18 repeat=1: eps=0.395, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.18 repeat=2: eps=0.373, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.18 repeat=3: eps=0.390, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.18 repeat=4: eps=0.377, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.26 repeat=0: eps=0.402, final_gap_one=0.003, final_gap_two=0.001
+[check] Geometric Fig2 target=0.26 repeat=1: eps=0.367, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.26 repeat=2: eps=0.403, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.26 repeat=3: eps=0.366, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.26 repeat=4: eps=0.430, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.36 repeat=0: eps=0.395, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.36 repeat=1: eps=0.325, final_gap_one=0.002, final_gap_two=0.002
+[check] Geometric Fig2 target=0.36 repeat=2: eps=0.425, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.36 repeat=3: eps=0.366, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.36 repeat=4: eps=0.318, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.48 repeat=0: eps=0.455, final_gap_one=0.003, final_gap_two=0.001
+[check] Geometric Fig2 target=0.48 repeat=1: eps=0.397, final_gap_one=0.003, final_gap_two=0.001
+[check] Geometric Fig2 target=0.48 repeat=2: eps=0.475, final_gap_one=0.003, final_gap_two=0.002
+[check] Geometric Fig2 target=0.48 repeat=3: eps=0.475, final_gap_one=0.003, final_gap_two=0.001
+[check] Geometric Fig2 target=0.48 repeat=4: eps=0.500, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.60 repeat=0: eps=0.689, final_gap_one=0.004, final_gap_two=0.002
+[check] Geometric Fig2 target=0.60 repeat=1: eps=0.756, final_gap_one=0.005, final_gap_two=0.002
+[check] Geometric Fig2 target=0.60 repeat=2: eps=0.648, final_gap_one=0.004, final_gap_two=0.002
+[check] Geometric Fig2 target=0.60 repeat=3: eps=0.914, final_gap_one=0.005, final_gap_two=0.002
+[check] Geometric Fig2 target=0.60 repeat=4: eps=1.033, final_gap_one=0.005, final_gap_two=0.002
+[check] Geometric Fig2 target=0.72 repeat=0: eps=1.039, final_gap_one=0.004, final_gap_two=0.002
+[check] Geometric Fig2 target=0.72 repeat=1: eps=0.739, final_gap_one=0.005, final_gap_two=0.002
+[check] Geometric Fig2 target=0.72 repeat=2: eps=0.758, final_gap_one=0.005, final_gap_two=0.003
+[check] Geometric Fig2 target=0.72 repeat=3: eps=0.812, final_gap_one=0.005, final_gap_two=0.003
+[check] Geometric Fig2 target=0.72 repeat=4: eps=0.969, final_gap_one=0.004, final_gap_two=0.003
+[check] Done. Outputs written to: synthetic_paper_ready_fig1_fig2
+
+[EXIT CODE] 0 at 2026-12-07T18:52:39.9461512+05:30

@@ -1,0 +1,41 @@
+OceanBench observations source: https://s3.waw3-1.cloudferro.com/oceanbench-bucket/public/observations2024
+Initialization weeks: 52. Opening OceanBench observations.
+Traceback (most recent call last):
+  File "<REPRO_ROOT>\05-njord-2605.15470\reproduce.py", line 91, in <module>
+    main()
+    ~~~~^^
+  File "<REPRO_ROOT>\05-njord-2605.15470\reproduce.py", line 75, in main
+    table = score(args.store, 1 if args.sample else 52)
+  File "<REPRO_ROOT>\05-njord-2605.15470\reproduce.py", line 54, in score
+    with observations_source.observations(challenger) as obs:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "<REPRO_ROOT>\05-njord-2605.15470\.venv\Lib\site-packages\oceanbench\core\references\observations.py", line 259, in observations
+    return with_remote_http_retries("observation dataset open", open_selected_observations)
+  File "<REPRO_ROOT>\05-njord-2605.15470\.venv\Lib\site-packages\oceanbench\core\remote_http.py", line 75, in with_remote_http_retries
+    return callback()
+  File "<REPRO_ROOT>\05-njord-2605.15470\.venv\Lib\site-packages\oceanbench\core\references\observations.py", line 241, in open_selected_observations
+    return _selected_observations_dataset(
+        observation_days=observation_days,
+    ...<2 lines>...
+        lead_days_count=lead_days_count,
+    )
+  File "<REPRO_ROOT>\05-njord-2605.15470\.venv\Lib\site-packages\oceanbench\core\references\observations.py", line 189, in _selected_observations_dataset
+    observation_datetimes = pandas.to_datetime(observations_dataset[time_key].values)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPRO_ROOT>\05-njord-2605.15470\.venv\Lib\site-packages\xarray\core\dataarray.py", line 814, in values
+    return self.variable.values
+           ^^^^^^^^^^^^^^^^^^^^
+  File "<REPRO_ROOT>\05-njord-2605.15470\.venv\Lib\site-packages\xarray\core\variable.py", line 507, in values
+    return _as_array_or_item(self._data)
+  File "<REPRO_ROOT>\05-njord-2605.15470\.venv\Lib\site-packages\xarray\core\variable.py", line 301, in _as_array_or_item
+    data = np.asarray(data)
+  File "<REPRO_ROOT>\05-njord-2605.15470\.venv\Lib\site-packages\dask\array\core.py", line 1715, in __array__
+    x = self.compute()
+  File "<REPRO_ROOT>\05-njord-2605.15470\.venv\Lib\site-packages\dask\base.py", line 392, in compute
+    (result,) = compute(self, traverse=False, **kwargs)
+                ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPRO_ROOT>\05-njord-2605.15470\.venv\Lib\site-packages\dask\base.py", line 769, in compute
+    results = schedule(expr, keys, **kwargs)
+  File "<REPRO_ROOT>\05-njord-2605.15470\.venv\Lib\site-packages\dask\array\core.py", line 5682, in concatenate3
+    result = np.empty(shape=shape, dtype=dtype(deepfirst(arrays)))
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 16.2 GiB for an array with shape (229348476,) and data type <U19

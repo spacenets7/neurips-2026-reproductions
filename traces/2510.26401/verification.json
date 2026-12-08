@@ -1,0 +1,11 @@
+{
+  "events": 98,
+  "counts": {
+    "message": 10,
+    "tool_call": 44,
+    "tool_result": 44
+  },
+  "matched_pairs": 44,
+  "source_artifact_checksums_verified": true,
+  "trace_sha256": "2dfa1bd78106a2e40a78d0d432066330fdc22686deb0f99c29b1b78fd81f269a"
+}

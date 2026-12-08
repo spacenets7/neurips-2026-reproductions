@@ -1,0 +1,11 @@
+{
+  "lor_original_archive_sha256": "2c43c0a090a1569145fd311b22667349bf2f3c61ad7a5563ce42d3270a2a9146",
+  "lor_original_files_checked": 143,
+  "forecast_metadata_sha256": "0328e4a217df5ea06017b1a664a3cd2cc8fba2415301b9093a003ff39d06a7e1",
+  "lor_vm_validation": {
+    "synthetic": "passed",
+    "one_week_cells": 50,
+    "two_week_cells": 50
+  },
+  "reproduction_files_match_delivered_handoff": true
+}

@@ -1,0 +1,13 @@
+2026-12-07 16:41:38.906948: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1796661698.929393    2676 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1796661698.935486    2676 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-07 16:41:46.237595: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:152] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+ENV {"python": "3.12.3", "platform": "Linux-7.0.0-1017-gcp-x86_64-with-glibc2.39", "cpu_count": 2, "tf_gpus": [], "numpy": "1.26.4", "scipy": "1.17.1", "scikit-learn": "1.9.1", "tensorflow": "2.18.1", "tf-keras": "2.18.0", "tensorflow-probability": "0.25.0", "gpflow": "2.11.3", "pandas": "3.0.6", "openpyxl": "3.1.5"}
+DATA X(768, 8) Y(768, 2) file_sha256=0089fcffc1415e41e2ff63730cca5280efe54fc43d722dfde1b0aaa808e35dc4
+CONFIG scenario=none eps=0.1 maxiter=None repo_tol={'MOGP': 1e-05, 'R-MOGP': 1e-05, 't-MOGP': 1e-05, 'L-MOGP': 1e-06} tols=['repo', '1e-9'] splits=[3]
+FIT split=3 method=MOGP tol=1e-05 rmse=0.10806862724926361 nlpd=-0.9755353890860142 runtime=36.81s nfev=39 nit=32 status=0 grad_inf=0.541 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+FIT split=3 method=R-MOGP tol=1e-05 rmse=0.18225945935730248 nlpd=-0.5229864007764983 runtime=35.45s nfev=38 nit=33 status=0 grad_inf=1.71 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+FIT split=3 method=MOGP tol=1e-09 rmse=0.10806662065742355 nlpd=-0.9754140409166565 runtime=38.18s nfev=41 nit=34 status=0 grad_inf=0.0072 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+FIT split=3 method=R-MOGP tol=1e-09 rmse=0.18155694303677497 nlpd=-0.5282056573779021 runtime=44.04s nfev=47 nit=41 status=0 grad_inf=0.000216 msg='CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH'
+DONE

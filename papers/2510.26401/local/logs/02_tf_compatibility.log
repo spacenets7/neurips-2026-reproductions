@@ -1,0 +1,8 @@
+Resolved 1 package in 1.28s
+Downloading tensorflow-probability (6.6MiB)
+ Downloaded tensorflow-probability
+Prepared 1 package in 57.46s
+Uninstalled 1 package in 4.47s
+Installed 1 package in 6.00s
+ - tensorflow-probability==0.25.0
+ + tensorflow-probability==0.24.0

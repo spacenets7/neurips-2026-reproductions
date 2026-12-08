@@ -1,0 +1,136 @@
+===== preflight.log
+$ python fig3_followup.py preflight --repo ../../repo
+[2026-12-07T15:54:32+0000] pilot module <HOME>/gist/fig3/fig3_kernel_convergence.py sha256=7afc0c7b4ed761d9ee6ee4d09cb0f1efee0b15491d6595a144c633c1e600fd68
+[2026-12-07T15:54:32+0000] PASS  tiny LCC: [0, 1, 2, 3, 4, 5]
+[2026-12-07T15:54:32+0000] PASS  lcc_renorm(rownorm(K)) == rownorm(K[lcc,lcc]): max|diff|=5.6e-17
+[2026-12-07T15:54:32+0000] PASS  tiny REPO embed == pilot repo pipeline (seed 0): max|diff|=3.1e-15
+[2026-12-07T15:54:32+0000] PASS  tiny REPO exact reference == per-pair loop: max|diff|=8.3e-17
+[2026-12-07T15:54:32+0000] PASS  tiny REPO embed == pilot repo pipeline (seed 3): max|diff|=3.2e-15
+[2026-12-07T15:54:32+0000] PASS  tiny REPO exact reference == per-pair loop: max|diff|=8.3e-17
+[2026-12-07T15:54:32+0000] PASS  tiny P0 relu -> exact: errors 4.3e-02, 1.7e-02, 4.4e-03, 1.7e-03; slope -0.48
+[2026-12-07T15:54:32+0000] PASS  tiny P0 arccos -> exact: errors 3.2e-02, 1.2e-02, 4.1e-03, 1.1e-03; slope -0.49
+[2026-12-07T15:54:32+0000] PASS  tiny P0 arccos estimator on exact rows == A: identity
+[2026-12-07T15:54:33+0000] PASS  tiny REPO relu -> exact: errors 4.9e-02, 1.5e-02, 6.4e-03, 1.5e-03; slope -0.49
+[2026-12-07T15:54:33+0000] PASS  tiny REPO arccos -> exact: errors 2.6e-02, 9.0e-03, 2.7e-03, 1.3e-03; slope -0.44
+[2026-12-07T15:54:33+0000] PASS  tiny REPO arccos estimator on exact rows == A: identity
+[2026-12-07T15:54:41+0000] Cora: N=2708, LCC=2485, REPO inactive nodes=123, inactive in LCC=0
+[2026-12-07T15:54:41+0000] PASS  Cora REPO embed == gist.fastrp (seed 0): min cos=0.99999997, max|diff|=1.5e-03, inactive rows repo norm max=0.0e+00
+[2026-12-07T15:54:41+0000] PASS  Cora REPO embed == gist.fastrp (seed 1): min cos=0.99999999, max|diff|=1.1e-03, inactive rows repo norm max=0.0e+00
+[2026-12-07T15:54:41+0000] PREFLIGHT PASSED
+===== run_followup.log
+# frozen follow-up commit f1dc35f4f0f0ea807ebd9c4268548f6e706f8720; python 3.12.3 torch 2.14.1+cpu pyg 2.8.1 scipy 1.18.1 numpy 2.5.4
+$ python fig3_followup.py run --dims 64 256 1024 --seeds 0 1 2 3 4 5 6 7 8 9 --projections gaussian sparse --out errors_followup.csv
+[2026-12-07T15:54:52+0000] pilot module <HOME>/gist/fig3/fig3_kernel_convergence.py sha256=7afc0c7b4ed761d9ee6ee4d09cb0f1efee0b15491d6595a144c633c1e600fd68
+[2026-12-07T15:55:01+0000] Cora N=2708 LCC=2485; filter+references built in 7.4s; P0: active 2708; REPO: active 2585
+[2026-12-07T15:55:03+0000] gaussian r=64 seed=0: P0/relu/full=0.3052 P0/relu/lcc=0.1634 P0/arccos/full=0.1966 P0/arccos/lcc=0.1292 REPO/relu/full=0.2701 REPO/relu/lcc=0.2683 REPO/arccos/full=0.1776 REPO/arccos/lcc=0.1768 (1.8s)
+[2026-12-07T15:55:05+0000] gaussian r=64 seed=1: P0/relu/full=0.2942 P0/relu/lcc=0.1556 P0/arccos/full=0.2278 P0/arccos/lcc=0.1452 REPO/relu/full=0.2872 REPO/relu/lcc=0.2853 REPO/arccos/full=0.1765 REPO/arccos/lcc=0.1750 (1.7s)
+[2026-12-07T15:55:06+0000] gaussian r=64 seed=2: P0/relu/full=0.3193 P0/relu/lcc=0.1985 P0/arccos/full=0.1980 P0/arccos/lcc=0.1277 REPO/relu/full=0.2688 REPO/relu/lcc=0.2659 REPO/arccos/full=0.1705 REPO/arccos/lcc=0.1684 (1.7s)
+[2026-12-07T15:55:08+0000] gaussian r=64 seed=3: P0/relu/full=0.2885 P0/relu/lcc=0.1824 P0/arccos/full=0.1906 P0/arccos/lcc=0.1371 REPO/relu/full=0.2653 REPO/relu/lcc=0.2622 REPO/arccos/full=0.1733 REPO/arccos/lcc=0.1714 (1.7s)
+[2026-12-07T15:55:10+0000] gaussian r=64 seed=4: P0/relu/full=0.2711 P0/relu/lcc=0.1630 P0/arccos/full=0.2086 P0/arccos/lcc=0.1283 REPO/relu/full=0.2707 REPO/relu/lcc=0.2670 REPO/arccos/full=0.1725 REPO/arccos/lcc=0.1710 (1.7s)
+[2026-12-07T15:55:12+0000] gaussian r=64 seed=5: P0/relu/full=0.4060 P0/relu/lcc=0.2605 P0/arccos/full=0.2312 P0/arccos/lcc=0.1492 REPO/relu/full=0.2593 REPO/relu/lcc=0.2557 REPO/arccos/full=0.1775 REPO/arccos/lcc=0.1759 (1.7s)
+[2026-12-07T15:55:13+0000] gaussian r=64 seed=6: P0/relu/full=0.2808 P0/relu/lcc=0.1798 P0/arccos/full=0.2074 P0/arccos/lcc=0.1540 REPO/relu/full=0.2847 REPO/relu/lcc=0.2809 REPO/arccos/full=0.1666 REPO/arccos/lcc=0.1643 (1.7s)
+[2026-12-07T15:55:15+0000] gaussian r=64 seed=7: P0/relu/full=0.3222 P0/relu/lcc=0.1846 P0/arccos/full=0.2049 P0/arccos/lcc=0.1243 REPO/relu/full=0.2767 REPO/relu/lcc=0.2745 REPO/arccos/full=0.1742 REPO/arccos/lcc=0.1723 (1.7s)
+[2026-12-07T15:55:17+0000] gaussian r=64 seed=8: P0/relu/full=0.3233 P0/relu/lcc=0.2661 P0/arccos/full=0.2156 P0/arccos/lcc=0.1655 REPO/relu/full=0.2970 REPO/relu/lcc=0.2952 REPO/arccos/full=0.1709 REPO/arccos/lcc=0.1688 (1.7s)
+[2026-12-07T15:55:18+0000] gaussian r=64 seed=9: P0/relu/full=0.3226 P0/relu/lcc=0.2167 P0/arccos/full=0.1993 P0/arccos/lcc=0.1366 REPO/relu/full=0.2756 REPO/relu/lcc=0.2735 REPO/arccos/full=0.1714 REPO/arccos/lcc=0.1699 (1.7s)
+[2026-12-07T15:55:20+0000] gaussian r=256 seed=0: P0/relu/full=0.1380 P0/relu/lcc=0.1017 P0/arccos/full=0.0969 P0/arccos/lcc=0.0688 REPO/relu/full=0.1343 REPO/relu/lcc=0.1326 REPO/arccos/full=0.0853 REPO/arccos/lcc=0.0845 (1.9s)
+[2026-12-07T15:55:22+0000] gaussian r=256 seed=1: P0/relu/full=0.1845 P0/relu/lcc=0.1378 P0/arccos/full=0.1118 P0/arccos/lcc=0.0703 REPO/relu/full=0.1436 REPO/relu/lcc=0.1417 REPO/arccos/full=0.0850 REPO/arccos/lcc=0.0845 (1.9s)
+[2026-12-07T15:55:24+0000] gaussian r=256 seed=2: P0/relu/full=0.1416 P0/relu/lcc=0.0955 P0/arccos/full=0.1039 P0/arccos/lcc=0.0738 REPO/relu/full=0.1354 REPO/relu/lcc=0.1340 REPO/arccos/full=0.0869 REPO/arccos/lcc=0.0860 (1.9s)
+[2026-12-07T15:55:26+0000] gaussian r=256 seed=3: P0/relu/full=0.1442 P0/relu/lcc=0.0941 P0/arccos/full=0.0982 P0/arccos/lcc=0.0661 REPO/relu/full=0.1513 REPO/relu/lcc=0.1504 REPO/arccos/full=0.0881 REPO/arccos/lcc=0.0873 (1.9s)
+[2026-12-07T15:55:28+0000] gaussian r=256 seed=4: P0/relu/full=0.1491 P0/relu/lcc=0.0825 P0/arccos/full=0.1038 P0/arccos/lcc=0.0673 REPO/relu/full=0.1404 REPO/relu/lcc=0.1386 REPO/arccos/full=0.0831 REPO/arccos/lcc=0.0822 (1.9s)
+[2026-12-07T15:55:30+0000] gaussian r=256 seed=5: P0/relu/full=0.1503 P0/relu/lcc=0.0937 P0/arccos/full=0.0975 P0/arccos/lcc=0.0663 REPO/relu/full=0.1407 REPO/relu/lcc=0.1396 REPO/arccos/full=0.0845 REPO/arccos/lcc=0.0831 (1.9s)
+[2026-12-07T15:55:32+0000] gaussian r=256 seed=6: P0/relu/full=0.1579 P0/relu/lcc=0.0914 P0/arccos/full=0.1014 P0/arccos/lcc=0.0618 REPO/relu/full=0.1429 REPO/relu/lcc=0.1415 REPO/arccos/full=0.0886 REPO/arccos/lcc=0.0879 (1.9s)
+[2026-12-07T15:55:34+0000] gaussian r=256 seed=7: P0/relu/full=0.1571 P0/relu/lcc=0.0943 P0/arccos/full=0.1020 P0/arccos/lcc=0.0564 REPO/relu/full=0.1388 REPO/relu/lcc=0.1379 REPO/arccos/full=0.0878 REPO/arccos/lcc=0.0873 (1.9s)
+[2026-12-07T15:55:36+0000] gaussian r=256 seed=8: P0/relu/full=0.1586 P0/relu/lcc=0.1024 P0/arccos/full=0.1061 P0/arccos/lcc=0.0725 REPO/relu/full=0.1412 REPO/relu/lcc=0.1398 REPO/arccos/full=0.0870 REPO/arccos/lcc=0.0860 (1.9s)
+[2026-12-07T15:55:38+0000] gaussian r=256 seed=9: P0/relu/full=0.1652 P0/relu/lcc=0.1149 P0/arccos/full=0.1104 P0/arccos/lcc=0.0612 REPO/relu/full=0.1538 REPO/relu/lcc=0.1532 REPO/arccos/full=0.0921 REPO/arccos/lcc=0.0918 (1.9s)
+[2026-12-07T15:55:41+0000] gaussian r=1024 seed=0: P0/relu/full=0.0907 P0/relu/lcc=0.0579 P0/arccos/full=0.0568 P0/arccos/lcc=0.0371 REPO/relu/full=0.0691 REPO/relu/lcc=0.0686 REPO/arccos/full=0.0433 REPO/arccos/lcc=0.0428 (3.0s)
+[2026-12-07T15:55:43+0000] gaussian r=1024 seed=1: P0/relu/full=0.0754 P0/relu/lcc=0.0535 P0/arccos/full=0.0479 P0/arccos/lcc=0.0358 REPO/relu/full=0.0690 REPO/relu/lcc=0.0684 REPO/arccos/full=0.0435 REPO/arccos/lcc=0.0432 (2.8s)
+[2026-12-07T15:55:46+0000] gaussian r=1024 seed=2: P0/relu/full=0.0726 P0/relu/lcc=0.0470 P0/arccos/full=0.0511 P0/arccos/lcc=0.0370 REPO/relu/full=0.0688 REPO/relu/lcc=0.0683 REPO/arccos/full=0.0431 REPO/arccos/lcc=0.0426 (2.8s)
+[2026-12-07T15:55:49+0000] gaussian r=1024 seed=3: P0/relu/full=0.0758 P0/relu/lcc=0.0412 P0/arccos/full=0.0511 P0/arccos/lcc=0.0279 REPO/relu/full=0.0677 REPO/relu/lcc=0.0670 REPO/arccos/full=0.0427 REPO/arccos/lcc=0.0422 (2.8s)
+[2026-12-07T15:55:52+0000] gaussian r=1024 seed=4: P0/relu/full=0.0778 P0/relu/lcc=0.0589 P0/arccos/full=0.0524 P0/arccos/lcc=0.0332 REPO/relu/full=0.0783 REPO/relu/lcc=0.0776 REPO/arccos/full=0.0423 REPO/arccos/lcc=0.0419 (2.8s)
+[2026-12-07T15:55:55+0000] gaussian r=1024 seed=5: P0/relu/full=0.0799 P0/relu/lcc=0.0488 P0/arccos/full=0.0530 P0/arccos/lcc=0.0364 REPO/relu/full=0.0699 REPO/relu/lcc=0.0697 REPO/arccos/full=0.0424 REPO/arccos/lcc=0.0419 (2.8s)
+[2026-12-07T15:55:58+0000] gaussian r=1024 seed=6: P0/relu/full=0.0799 P0/relu/lcc=0.0485 P0/arccos/full=0.0486 P0/arccos/lcc=0.0302 REPO/relu/full=0.0749 REPO/relu/lcc=0.0746 REPO/arccos/full=0.0440 REPO/arccos/lcc=0.0437 (2.8s)
+[2026-12-07T15:56:00+0000] gaussian r=1024 seed=7: P0/relu/full=0.0770 P0/relu/lcc=0.0444 P0/arccos/full=0.0503 P0/arccos/lcc=0.0363 REPO/relu/full=0.0690 REPO/relu/lcc=0.0685 REPO/arccos/full=0.0424 REPO/arccos/lcc=0.0420 (2.8s)
+[2026-12-07T15:56:03+0000] gaussian r=1024 seed=8: P0/relu/full=0.0738 P0/relu/lcc=0.0497 P0/arccos/full=0.0476 P0/arccos/lcc=0.0306 REPO/relu/full=0.0692 REPO/relu/lcc=0.0687 REPO/arccos/full=0.0445 REPO/arccos/lcc=0.0443 (2.8s)
+[2026-12-07T15:56:06+0000] gaussian r=1024 seed=9: P0/relu/full=0.0748 P0/relu/lcc=0.0479 P0/arccos/full=0.0469 P0/arccos/lcc=0.0377 REPO/relu/full=0.0671 REPO/relu/lcc=0.0666 REPO/arccos/full=0.0416 REPO/arccos/lcc=0.0412 (2.8s)
+[2026-12-07T15:56:08+0000] sparse r=64 seed=0: P0/relu/full=1.5357 P0/relu/lcc=0.3334 P0/arccos/full=0.3383 P0/arccos/lcc=0.1303 REPO/relu/full=0.5167 REPO/relu/lcc=0.4590 REPO/arccos/full=0.1686 REPO/arccos/lcc=0.1670 (1.7s)
+[2026-12-07T15:56:09+0000] sparse r=64 seed=1: P0/relu/full=1.4037 P0/relu/lcc=0.3417 P0/arccos/full=0.4316 P0/arccos/lcc=0.1978 REPO/relu/full=0.5511 REPO/relu/lcc=0.4835 REPO/arccos/full=0.1799 REPO/arccos/lcc=0.1792 (1.7s)
+[2026-12-07T15:56:11+0000] sparse r=64 seed=2: P0/relu/full=1.5357 P0/relu/lcc=0.3124 P0/arccos/full=0.3211 P0/arccos/lcc=0.1337 REPO/relu/full=0.5498 REPO/relu/lcc=0.4855 REPO/arccos/full=0.1693 REPO/arccos/lcc=0.1665 (1.7s)
+[2026-12-07T15:56:13+0000] sparse r=64 seed=3: P0/relu/full=1.5384 P0/relu/lcc=0.3212 P0/arccos/full=0.3645 P0/arccos/lcc=0.1481 REPO/relu/full=0.5155 REPO/relu/lcc=0.4460 REPO/arccos/full=0.1768 REPO/arccos/lcc=0.1760 (1.7s)
+[2026-12-07T15:56:15+0000] sparse r=64 seed=4: P0/relu/full=1.3667 P0/relu/lcc=0.2512 P0/arccos/full=0.3978 P0/arccos/lcc=0.1575 REPO/relu/full=0.5041 REPO/relu/lcc=0.4359 REPO/arccos/full=0.1730 REPO/arccos/lcc=0.1718 (1.7s)
+[2026-12-07T15:56:16+0000] sparse r=64 seed=5: P0/relu/full=1.5696 P0/relu/lcc=0.2965 P0/arccos/full=0.4476 P0/arccos/lcc=0.1960 REPO/relu/full=0.5063 REPO/relu/lcc=0.4436 REPO/arccos/full=0.1799 REPO/arccos/lcc=0.1793 (1.7s)
+[2026-12-07T15:56:18+0000] sparse r=64 seed=6: P0/relu/full=1.2913 P0/relu/lcc=0.2764 P0/arccos/full=0.4306 P0/arccos/lcc=0.1400 REPO/relu/full=0.5172 REPO/relu/lcc=0.4470 REPO/arccos/full=0.1829 REPO/arccos/lcc=0.1822 (1.7s)
+[2026-12-07T15:56:20+0000] sparse r=64 seed=7: P0/relu/full=1.4160 P0/relu/lcc=0.2604 P0/arccos/full=0.3640 P0/arccos/lcc=0.1539 REPO/relu/full=0.5133 REPO/relu/lcc=0.4389 REPO/arccos/full=0.1713 REPO/arccos/lcc=0.1701 (1.7s)
+[2026-12-07T15:56:22+0000] sparse r=64 seed=8: P0/relu/full=1.5962 P0/relu/lcc=0.3895 P0/arccos/full=0.4293 P0/arccos/lcc=0.1642 REPO/relu/full=0.5194 REPO/relu/lcc=0.4617 REPO/arccos/full=0.1821 REPO/arccos/lcc=0.1752 (1.7s)
+[2026-12-07T15:56:23+0000] sparse r=64 seed=9: P0/relu/full=1.6393 P0/relu/lcc=0.2821 P0/arccos/full=0.3674 P0/arccos/lcc=0.1751 REPO/relu/full=0.5384 REPO/relu/lcc=0.4655 REPO/arccos/full=0.1751 REPO/arccos/lcc=0.1733 (1.7s)
+[2026-12-07T15:56:25+0000] sparse r=256 seed=0: P0/relu/full=1.1064 P0/relu/lcc=0.1879 P0/arccos/full=0.1666 P0/arccos/lcc=0.0715 REPO/relu/full=0.3282 REPO/relu/lcc=0.2895 REPO/arccos/full=0.0874 REPO/arccos/lcc=0.0868 (1.9s)
+[2026-12-07T15:56:27+0000] sparse r=256 seed=1: P0/relu/full=1.0428 P0/relu/lcc=0.2015 P0/arccos/full=0.1758 P0/arccos/lcc=0.0883 REPO/relu/full=0.3193 REPO/relu/lcc=0.2776 REPO/arccos/full=0.0854 REPO/arccos/lcc=0.0842 (1.9s)
+[2026-12-07T15:56:29+0000] sparse r=256 seed=2: P0/relu/full=1.0948 P0/relu/lcc=0.1872 P0/arccos/full=0.1725 P0/arccos/lcc=0.0838 REPO/relu/full=0.3131 REPO/relu/lcc=0.2730 REPO/arccos/full=0.0875 REPO/arccos/lcc=0.0870 (1.9s)
+[2026-12-07T15:56:31+0000] sparse r=256 seed=3: P0/relu/full=1.0118 P0/relu/lcc=0.1666 P0/arccos/full=0.1668 P0/arccos/lcc=0.0925 REPO/relu/full=0.3298 REPO/relu/lcc=0.2842 REPO/arccos/full=0.0859 REPO/arccos/lcc=0.0851 (1.9s)
+[2026-12-07T15:56:33+0000] sparse r=256 seed=4: P0/relu/full=1.0507 P0/relu/lcc=0.2121 P0/arccos/full=0.1791 P0/arccos/lcc=0.0973 REPO/relu/full=0.3135 REPO/relu/lcc=0.2703 REPO/arccos/full=0.0868 REPO/arccos/lcc=0.0859 (1.9s)
+[2026-12-07T15:56:35+0000] sparse r=256 seed=5: P0/relu/full=1.0405 P0/relu/lcc=0.1793 P0/arccos/full=0.1665 P0/arccos/lcc=0.0924 REPO/relu/full=0.3190 REPO/relu/lcc=0.2795 REPO/arccos/full=0.0890 REPO/arccos/lcc=0.0883 (2.0s)
+[2026-12-07T15:56:37+0000] sparse r=256 seed=6: P0/relu/full=1.1068 P0/relu/lcc=0.2083 P0/arccos/full=0.1783 P0/arccos/lcc=0.0930 REPO/relu/full=0.3134 REPO/relu/lcc=0.2678 REPO/arccos/full=0.0881 REPO/arccos/lcc=0.0873 (1.9s)
+[2026-12-07T15:56:39+0000] sparse r=256 seed=7: P0/relu/full=0.9829 P0/relu/lcc=0.2148 P0/arccos/full=0.2004 P0/arccos/lcc=0.1164 REPO/relu/full=0.3315 REPO/relu/lcc=0.2850 REPO/arccos/full=0.0857 REPO/arccos/lcc=0.0847 (1.9s)
+[2026-12-07T15:56:41+0000] sparse r=256 seed=8: P0/relu/full=1.1410 P0/relu/lcc=0.2126 P0/arccos/full=0.1722 P0/arccos/lcc=0.0716 REPO/relu/full=0.3245 REPO/relu/lcc=0.2852 REPO/arccos/full=0.0852 REPO/arccos/lcc=0.0846 (2.0s)
+[2026-12-07T15:56:43+0000] sparse r=256 seed=9: P0/relu/full=1.0626 P0/relu/lcc=0.1732 P0/arccos/full=0.1908 P0/arccos/lcc=0.0913 REPO/relu/full=0.3218 REPO/relu/lcc=0.2738 REPO/arccos/full=0.0895 REPO/arccos/lcc=0.0889 (2.0s)
+[2026-12-07T15:56:45+0000] sparse r=1024 seed=0: P0/relu/full=0.8507 P0/relu/lcc=0.1378 P0/arccos/full=0.0914 P0/arccos/lcc=0.0636 REPO/relu/full=0.2382 REPO/relu/lcc=0.2060 REPO/arccos/full=0.0419 REPO/arccos/lcc=0.0414 (2.8s)
+[2026-12-07T15:56:48+0000] sparse r=1024 seed=1: P0/relu/full=0.8471 P0/relu/lcc=0.1443 P0/arccos/full=0.0914 P0/arccos/lcc=0.0379 REPO/relu/full=0.2436 REPO/relu/lcc=0.2100 REPO/arccos/full=0.0445 REPO/arccos/lcc=0.0443 (2.8s)
+[2026-12-07T15:56:51+0000] sparse r=1024 seed=2: P0/relu/full=0.8748 P0/relu/lcc=0.1517 P0/arccos/full=0.0910 P0/arccos/lcc=0.0456 REPO/relu/full=0.2446 REPO/relu/lcc=0.2111 REPO/arccos/full=0.0433 REPO/arccos/lcc=0.0429 (2.9s)
+[2026-12-07T15:56:54+0000] sparse r=1024 seed=3: P0/relu/full=0.8651 P0/relu/lcc=0.1646 P0/arccos/full=0.0975 P0/arccos/lcc=0.0736 REPO/relu/full=0.2440 REPO/relu/lcc=0.2102 REPO/arccos/full=0.0438 REPO/arccos/lcc=0.0435 (2.8s)
+[2026-12-07T15:56:57+0000] sparse r=1024 seed=4: P0/relu/full=0.8643 P0/relu/lcc=0.1547 P0/arccos/full=0.0749 P0/arccos/lcc=0.0474 REPO/relu/full=0.2396 REPO/relu/lcc=0.2058 REPO/arccos/full=0.0442 REPO/arccos/lcc=0.0439 (2.8s)
+[2026-12-07T15:57:00+0000] sparse r=1024 seed=5: P0/relu/full=0.8798 P0/relu/lcc=0.1899 P0/arccos/full=0.0827 P0/arccos/lcc=0.0503 REPO/relu/full=0.2434 REPO/relu/lcc=0.2110 REPO/arccos/full=0.0423 REPO/arccos/lcc=0.0420 (2.8s)
+[2026-12-07T15:57:02+0000] sparse r=1024 seed=6: P0/relu/full=0.8531 P0/relu/lcc=0.1742 P0/arccos/full=0.0795 P0/arccos/lcc=0.0533 REPO/relu/full=0.2518 REPO/relu/lcc=0.2198 REPO/arccos/full=0.0451 REPO/arccos/lcc=0.0446 (2.8s)
+[2026-12-07T15:57:05+0000] sparse r=1024 seed=7: P0/relu/full=0.8752 P0/relu/lcc=0.1528 P0/arccos/full=0.0864 P0/arccos/lcc=0.0449 REPO/relu/full=0.2438 REPO/relu/lcc=0.2109 REPO/arccos/full=0.0433 REPO/arccos/lcc=0.0427 (2.8s)
+[2026-12-07T15:57:08+0000] sparse r=1024 seed=8: P0/relu/full=0.8430 P0/relu/lcc=0.1489 P0/arccos/full=0.0923 P0/arccos/lcc=0.0490 REPO/relu/full=0.2464 REPO/relu/lcc=0.2133 REPO/arccos/full=0.0454 REPO/arccos/lcc=0.0450 (2.8s)
+[2026-12-07T15:57:11+0000] sparse r=1024 seed=9: P0/relu/full=0.8863 P0/relu/lcc=0.1558 P0/arccos/full=0.0835 P0/arccos/lcc=0.0504 REPO/relu/full=0.2454 REPO/relu/lcc=0.2116 REPO/arccos/full=0.0471 REPO/arccos/lcc=0.0469 (2.8s)
+# exit=0 wall_seconds=141
+===== summarize.log
+$ python fig3_followup.py summarize --csv errors_followup.csv --out summary_followup.md
+[2026-12-07T15:57:18+0000] pilot module <HOME>/gist/fig3/fig3_kernel_convergence.py sha256=7afc0c7b4ed761d9ee6ee4d09cb0f1efee0b15491d6595a144c633c1e600fd68
+# rows=480 seeds=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9] dims=[64, 256, 1024]
+## Conditions: mean ± sd (ddof=1) at r=256; OLS slope of log(mean) vs log r; per-seed slopes mean ± sd; pilot rule verdict
+| pipeline | projection | estimator | scope | r=64 mean | r=256 mean ± sd | r=1024 mean | slope(log mean) | per-seed slope | verdict@256 |
+|---|---|---|---|---|---|---|---|---|---|
+| P0 | gaussian | relu | full (primary) | 31.33% | 15.46 ± 1.35% | 7.78% | -0.503 | -0.501 ± 0.047 | not near |
+| P0 | gaussian | relu | lcc (diagnostic) | 19.71% | 10.08 ± 1.55% | 4.98% | -0.496 | -0.492 ± 0.090 | not near |
+| P0 | gaussian | arccos | full | 20.80% | 10.32 ± 0.51% | 5.06% | -0.510 | -0.510 ± 0.034 | not near |
+| P0 | gaussian | arccos | lcc (diagnostic) | 13.97% | 6.65 ± 0.54% | 3.42% | -0.507 | -0.508 ± 0.062 | not near |
+| P0 | sparse | relu | full (primary) | 148.93% | 106.40 ± 4.83% | 86.39% | -0.196 | -0.195 ± 0.026 | not near |
+| P0 | sparse | relu | lcc (diagnostic) | 30.65% | 19.43 ± 1.78% | 15.75% | -0.240 | -0.239 ± 0.068 | not near |
+| P0 | sparse | arccos | full | 38.92% | 17.69 ± 1.11% | 8.71% | -0.540 | -0.539 ± 0.058 | not near |
+| P0 | sparse | arccos | lcc (diagnostic) | 15.97% | 8.98 ± 1.29% | 5.16% | -0.407 | -0.410 ± 0.104 | not near |
+| REPO | gaussian | relu | full | 27.56% | 14.22 ± 0.62% | 7.03% | -0.493 | -0.493 ± 0.022 | not near |
+| REPO | gaussian | relu | lcc (diagnostic) | 27.29% | 14.09 ± 0.65% | 6.98% | -0.492 | -0.492 ± 0.023 | not near |
+| REPO | gaussian | arccos | full | 17.31% | 8.68 ± 0.25% | 4.30% | -0.503 | -0.503 ± 0.012 | not near |
+| REPO | gaussian | arccos | lcc (diagnostic) | 17.14% | 8.61 ± 0.27% | 4.26% | -0.502 | -0.502 ± 0.013 | not near |
+| REPO | sparse | relu | full | 52.32% | 32.14 ± 0.69% | 24.41% | -0.275 | -0.275 ± 0.012 | not near |
+| REPO | sparse | relu | lcc (diagnostic) | 45.67% | 27.86 ± 0.73% | 21.10% | -0.279 | -0.278 ± 0.015 | not near |
+| REPO | sparse | arccos | full | 17.59% | 8.70 ± 0.15% | 4.41% | -0.499 | -0.499 ± 0.012 | not near |
+| REPO | sparse | arccos | lcc (diagnostic) | 17.41% | 8.63 ± 0.16% | 4.37% | -0.498 | -0.498 ± 0.014 | not near |
+
+## Paired differences at r=256 (percentage points; mean ± sd over seeds), one factor changed
+| factor | held fixed | difference |
+|---|---|---|
+| estimator: arccos − relu | P0, gaussian, full | -5.14 ± 0.98 |
+| estimator: arccos − relu | P0, gaussian, lcc | -3.44 ± 1.54 |
+| estimator: arccos − relu | P0, sparse, full | -88.71 ± 5.39 |
+| estimator: arccos − relu | P0, sparse, lcc | -10.45 ± 1.99 |
+| estimator: arccos − relu | REPO, gaussian, full | -5.54 ± 0.50 |
+| estimator: arccos − relu | REPO, gaussian, lcc | -5.49 ± 0.51 |
+| estimator: arccos − relu | REPO, sparse, full | -23.44 ± 0.77 |
+| estimator: arccos − relu | REPO, sparse, lcc | -19.23 ± 0.81 |
+| preprocessing: REPO − P0 | gaussian, relu, full | -1.24 ± 1.25 |
+| preprocessing: REPO − P0 | gaussian, relu, lcc | +4.01 ± 1.52 |
+| preprocessing: REPO − P0 | gaussian, arccos, full | -1.63 ± 0.50 |
+| preprocessing: REPO − P0 | gaussian, arccos, lcc | +1.96 ± 0.71 |
+| preprocessing: REPO − P0 | sparse, relu, full | -74.26 ± 5.13 |
+| preprocessing: REPO − P0 | sparse, relu, lcc | +8.43 ± 2.01 |
+| preprocessing: REPO − P0 | sparse, arccos, full | -8.99 ± 1.12 |
+| preprocessing: REPO − P0 | sparse, arccos, lcc | -0.35 ± 1.32 |
+| scope: lcc − full | P0, gaussian, relu | -5.38 ± 0.98 |
+| scope: lcc − full | P0, gaussian, arccos | -3.67 ± 0.70 |
+| scope: lcc − full | P0, sparse, relu | -86.97 ± 4.86 |
+| scope: lcc − full | P0, sparse, arccos | -8.71 ± 0.93 |
+| scope: lcc − full | REPO, gaussian, relu | -0.13 ± 0.04 |
+| scope: lcc − full | REPO, gaussian, arccos | -0.08 ± 0.03 |
+| scope: lcc − full | REPO, sparse, relu | -4.28 ± 0.34 |
+| scope: lcc − full | REPO, sparse, arccos | -0.08 ± 0.02 |

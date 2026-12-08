@@ -1,0 +1,20 @@
+{
+  "paper": "https://arxiv.org/html/2610.03939",
+  "table": 10,
+  "verdict": "verified (qualitative local timing)",
+  "local_windows_cpu": "Intel Core i3-1115G4",
+  "upstream_commit": "e7fdd9c6c422b91c80c64fdb4d02f1ed04abdb83",
+  "grouped_prediction_validation_passes": 16,
+  "cases_faster_than_full_walk": 16,
+  "speedup_increases_with_group_size_for_all_k": true,
+  "measured_local_speedup_range": [
+    1.1670610313315928,
+    62.99252218169942
+  ],
+  "paper_intel_speedup_range": [
+    1.08,
+    15.15
+  ],
+  "started_local": "2026-12-07T19:42:17+05:30",
+  "timing_conditions": "Local x86_64 Windows release build, no CPU pinning recorded. Other reproduction workloads were active during the run."
+}

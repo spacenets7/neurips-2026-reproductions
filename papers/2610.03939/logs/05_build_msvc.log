@@ -1,0 +1,12 @@
+'vswhere.exe' is not recognized as an internal or external command,
+operable program or batch file.
+The system cannot find the file specified.
+   Compiling proc-macro2 v1.0.107
+error: linking with `link.exe` failed: exit code: 1181
+  |
+  = note: "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe" "/NOLOGO" "<REPRO>\\03-treewalker-2610.03939\\repo\\target\\release\\build\\proc-macro2-bb77a098723e088f\\rustcxhaHeY\\symbols.o" "<2 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpanic_unwind-*,libcfg_if-*,libwindows_link-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:<REPRO>\\03-treewalker-2610.03939\\repo\\target\\release\\build\\proc-macro2-bb77a098723e088f\\build_script_build-bb77a098723e088f.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: LINK : fatal error LNK1181: cannot open input file 'kernel32.lib'
+          
+
+error: could not compile `proc-macro2` (build script) due to 1 previous error

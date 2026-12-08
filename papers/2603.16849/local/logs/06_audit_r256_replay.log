@@ -1,0 +1,13 @@
+Current runner versus saved r=256 results, seeds 0 and 1.
+repo-centered: max absolute error difference on four matched r=256 projection/seed cells = 5.00899632883e-09
+Cora: 2708 nodes, 10556 directed edges, 128 FastRP steps (repo-centered)
+gaussian  r= 256: 0.08667 +/- 0.00055
+sparse    r= 256: 0.08766 +/- 0.00196
+paper: max absolute error difference on four matched r=256 projection/seed cells = 6.09472974866e-09
+Cora: 2708 nodes, 10556 directed edges, 128 FastRP steps (paper)
+gaussian  r= 256: 0.10590 +/- 0.00045
+sparse    r= 256: 0.17330 +/- 0.00333
+paper-unit: max absolute error difference on four matched r=256 projection/seed cells = 2.19604740642e-09
+Cora: 2708 nodes, 10556 directed edges, 128 FastRP steps (paper-unit)
+gaussian  r= 256: 0.05087 +/- 0.00113
+sparse    r= 256: 0.05308 +/- 0.00256

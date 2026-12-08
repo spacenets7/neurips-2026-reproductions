@@ -1,0 +1,431 @@
+{
+  "ablations": {},
+  "cell": {
+    "baselines": {},
+    "content_key": "22f1191b3cbb6c97a1082bf5e9fb7104b7022bf6fd11bd248b10b68d194a18f4",
+    "contracts": {
+      "missing_in_monotonic": {},
+      "ok": true,
+      "violations": []
+    },
+    "data_sha256": {
+      "entities": "551322de316625ec7282eef8b421201dc1989fc4f29c1cd976b568b8c9f5d29e",
+      "group_offsets": "695686bec52f6ca1ab82bc979a9248726908c90a0673aa70495d7afc0642eb09",
+      "test_data": "79d4a7744b4ef0d7ece1c300c998be8638c5e712b922749b1b0f691271f866ef",
+      "walker_config": "65118d9765d3e7433fcdeee6dd7640b98c57caf894bd3ced79ae31d19de8fac0"
+    },
+    "dataset": "credit",
+    "feature_order": [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7",
+      "x8",
+      "x9",
+      "x10",
+      "x11",
+      "x12",
+      "x13",
+      "x14",
+      "x15",
+      "x16",
+      "x17",
+      "x18",
+      "x19",
+      "x20",
+      "x21",
+      "x22",
+      "x23"
+    ],
+    "features": {
+      "mono_dec": [],
+      "mono_inc": [],
+      "realized_varying": [
+        "x12",
+        "x19"
+      ],
+      "varying": [
+        "x12",
+        "x19"
+      ]
+    },
+    "files": {
+      "entities": {
+        "path": "entities.npy",
+        "sha256": "551322de316625ec7282eef8b421201dc1989fc4f29c1cd976b568b8c9f5d29e"
+      },
+      "group_offsets": {
+        "path": "group_offsets.bin",
+        "sha256": "695686bec52f6ca1ab82bc979a9248726908c90a0673aa70495d7afc0642eb09"
+      },
+      "model_native": {
+        "path": "..\\..\\lightgbm\\model_native.txt",
+        "sha256": "031409909fd4ecaa318e22a3a86a20bb4661e83149f6fe1d32c6a281c5086110"
+      },
+      "model_treelite_bin": {
+        "path": "..\\..\\lightgbm\\model_treelite.bin",
+        "sha256": "9c227fab5f635197974ecff73f645236ca3c31d2b1ace0c8c3b01f92b2f12626"
+      },
+      "oracle": {
+        "path": "oracle.bin",
+        "sha256": "77cd6ad1fce2822c4ffac3f164dd7a9524e88382ba95e7699e1253584094040f"
+      },
+      "predictions": {
+        "path": "predictions.npy",
+        "sha256": "d5943c5468f2c2170000411ace351bf2968c7dc7bd635701b1a19c43cc1548af"
+      },
+      "reference": {
+        "path": "reference.bin",
+        "sha256": "e34c4fdd8fb5662fa7d07ee4a58790c2f9124246221125568be0167b7484c7f7"
+      },
+      "test_data": {
+        "path": "test_data.bin",
+        "sha256": "79d4a7744b4ef0d7ece1c300c998be8638c5e712b922749b1b0f691271f866ef"
+      },
+      "walker_config": {
+        "path": "walker_config.json",
+        "sha256": "65118d9765d3e7433fcdeee6dd7640b98c57caf894bd3ced79ae31d19de8fac0"
+      }
+    },
+    "framework": "lightgbm",
+    "generator": "whatif-v1",
+    "grouping": {
+      "G": 64,
+      "kind": "whatif",
+      "n_groups": 2000,
+      "rows": 128000,
+      "size_max": 64,
+      "size_mean": 64.0,
+      "size_min": 64
+    },
+    "horizon": null,
+    "id": "scenario_credit/lightgbm/whatif-v1-k2-G64",
+    "k": {
+      "realized_varying_columns": 2,
+      "requested": 2,
+      "selected": 2
+    },
+    "key": "005ddb4d247ec12cec9334cf4be5a2ef3d57698212b8ded60752dc1ec414cad5",
+    "libraries": {
+      "lightgbm": "4.7.0",
+      "numpy": "2.5.3",
+      "polars": "1.44.2",
+      "treelite": "4.7.2"
+    },
+    "limits": [],
+    "max_depth": 8,
+    "model": {
+      "dir": "..\\..\\lightgbm",
+      "key": "881ecfec1b7455580eeac5a9f718c5d4d9452a72dd8ef3530a02b1fd3e567ca9",
+      "structure": {
+        "max_tree_nodes": 325,
+        "total_nodes": 74594,
+        "trees": 500
+      },
+      "varying_predicates_upper_bound": 505
+    },
+    "model_key": "881ecfec1b7455580eeac5a9f718c5d4d9452a72dd8ef3530a02b1fd3e567ca9",
+    "n_trees": 500,
+    "oracle": {
+      "base_score": 0.0,
+      "divisor": 1.0,
+      "groups": [
+        190,
+        232,
+        411,
+        584,
+        694,
+        1033,
+        1185,
+        1716
+      ],
+      "postprocessor": "sigmoid",
+      "sigmoid_alpha": 1.0,
+      "source": "math.fsum of Treelite GTIL 4.7.2 predict_per_tree"
+    },
+    "params": {
+      "G": 64,
+      "k": 2
+    },
+    "perturbation": {
+      "any_zero_group_fraction": 0.1815,
+      "feature_names": [
+        "x12",
+        "x19"
+      ],
+      "features": [
+        11,
+        18
+      ],
+      "pool": [
+        "x1",
+        "x12",
+        "x13",
+        "x14",
+        "x15",
+        "x16",
+        "x17",
+        "x18",
+        "x19",
+        "x20",
+        "x21",
+        "x22",
+        "x23"
+      ],
+      "ranking": "LightGBM gain importance",
+      "shock": "multiplicative 2**Uniform(-1, 1)"
+    },
+    "prep_policy": 3,
+    "schema_version": 1,
+    "seeds": {
+      "generator": 42,
+      "split": 42
+    },
+    "split": {
+      "seed": 42,
+      "test_frac": 0.2,
+      "unit": "row"
+    },
+    "status": "ready",
+    "train": {
+      "num_boost_round": 500,
+      "params": {
+        "learning_rate": 0.05,
+        "max_depth": 8,
+        "metric": "binary_logloss",
+        "num_leaves": 255,
+        "objective": "binary",
+        "seed": 42,
+        "verbose": -1
+      }
+    },
+    "warnings": [],
+    "workload": "whatif-v1"
+  },
+  "exact_sums": {
+    "forests": {
+      "exact_sums_off": {
+        "exact_sums": false,
+        "load": [],
+        "max_group_width": 64
+      }
+    },
+    "setting": false
+  },
+  "excluded": [],
+  "groups": 2000,
+  "id": "scenario_credit/lightgbm/whatif-v1-k2-G64",
+  "load_seconds": {
+    "exact_sums_off": 0.0202834
+  },
+  "methods": [
+    {
+      "candidates": [
+        "predict_group"
+      ],
+      "interface_one_row": "predict_group",
+      "interfaces": {
+        "serving": "predict_group"
+      },
+      "method": "treewalker",
+      "precision": "F64",
+      "settings": null,
+      "tolerance": 1e-13,
+      "validated": [
+        "predict_group"
+      ],
+      "variant": "all-on"
+    },
+    {
+      "candidates": [
+        "predict_full_walk"
+      ],
+      "interface_one_row": "predict_full_walk",
+      "interfaces": {
+        "serving": "predict_full_walk"
+      },
+      "method": "treewalker_fullwalk",
+      "precision": "F64",
+      "settings": null,
+      "tolerance": 1e-13,
+      "validated": [
+        "predict_full_walk"
+      ],
+      "variant": "-"
+    }
+  ],
+  "model": {
+    "bitset_bytes": 0,
+    "exact_sums": false,
+    "nodes": 74594,
+    "threshold_type": "F64",
+    "trees": 500
+  },
+  "model_bytes": 6211337,
+  "required_methods": [
+    "treewalker",
+    "treewalker_fullwalk"
+  ],
+  "resume_key": "89dd9979fe9540d8cc13e66823a881706ea112d117f60092120c9e6371fb1d80",
+  "rows": 128000,
+  "run": {
+    "batch_rows": 1024,
+    "exact_sums": false,
+    "fresh_process": true,
+    "hardware_counters": true,
+    "max_rounds": 10,
+    "max_rows_per_round": 65536,
+    "min_groups_per_round": 200,
+    "min_rounds": 4,
+    "mode_budget_secs": 120.0,
+    "precision_pct": 1.0,
+    "seed": 42,
+    "sentinel_cell": "support/nt500_md4_h16/lightgbm/panel",
+    "sentinel_drift_pct": 2.0,
+    "sentinel_every": 25,
+    "target_batches": 12,
+    "xgboost_process_arches": [
+      "x86_64"
+    ],
+    "xgboost_processes": 6
+  },
+  "sample": {
+    "cap": 65536,
+    "expected_rows": 65536.0,
+    "fraction": 0.512,
+    "groups_sha256": "080dc98cdc9f024f24d86becf99b2200431ee1f8c7ddc6b47a5ddd57aceb4b65",
+    "min_groups": 200,
+    "overshoot": 0.0,
+    "pool_groups": 2000,
+    "pool_rows": 128000,
+    "rows": 65536,
+    "seed": 3974096058320918445,
+    "strata": [
+      {
+        "max_size": 127,
+        "min_size": 64,
+        "pool": 2000,
+        "pool_rows": 128000,
+        "sampled": 1024,
+        "sampled_rows": 65536,
+        "weight": 1.953125
+      }
+    ]
+  },
+  "seconds": 75.7465712,
+  "stop": {
+    "serving": {
+      "blocks": 120,
+      "blocks_per_round": 12,
+      "conversion": [],
+      "cycle": 2,
+      "failures": [],
+      "incomplete_reads": 0,
+      "probes": [],
+      "reason": "block_cap",
+      "rounds": 10,
+      "rse_pct": {
+        "treewalker/all-on": 13.588099221887934,
+        "treewalker_fullwalk/-": 9.787306874735755
+      },
+      "seconds": 60.9699358,
+      "totals": {
+        "treewalker/all-on": [
+          15709701888,
+          655360
+        ],
+        "treewalker_fullwalk/-": [
+          146609493155,
+          655360
+        ]
+      }
+    }
+  },
+  "suite": "scenario-v1",
+  "timed_groups": 1024,
+  "validation": {
+    "checks": [
+      {
+        "against": "full walk exact_sums_off",
+        "bitwise": true,
+        "interface": "predict_group",
+        "max_abs": 0.0,
+        "method": "treewalker",
+        "mismatches": 0,
+        "mode": "serving",
+        "passed": true,
+        "rows": 65536,
+        "tolerance": 0.0,
+        "variant": "all-on"
+      },
+      {
+        "against": "predict",
+        "bitwise": false,
+        "interface": "predict_group",
+        "max_abs": 0.0,
+        "method": "treewalker",
+        "mismatches": 0,
+        "mode": "serving",
+        "passed": true,
+        "rows": 65536,
+        "tolerance": 5.583486128153889e-12,
+        "variant": "all-on"
+      },
+      {
+        "against": "full walk exact_sums_off",
+        "bitwise": true,
+        "interface": "predict_full_walk",
+        "max_abs": 0.0,
+        "method": "treewalker_fullwalk",
+        "mismatches": 0,
+        "mode": "serving",
+        "passed": true,
+        "rows": 65536,
+        "tolerance": 0.0,
+        "variant": "-"
+      },
+      {
+        "against": "predict",
+        "bitwise": false,
+        "interface": "predict_full_walk",
+        "max_abs": 0.0,
+        "method": "treewalker_fullwalk",
+        "mismatches": 0,
+        "mode": "serving",
+        "passed": true,
+        "rows": 65536,
+        "tolerance": 5.583486128153889e-12,
+        "variant": "-"
+      }
+    ],
+    "groups": 1024,
+    "oracle": {
+      "exact_sums": false,
+      "groups": 8,
+      "output_vs_predict": {
+        "mismatches": 0
+      },
+      "raw_margin": {
+        "bitwise": false,
+        "max_abs": 6.217248937900877e-15,
+        "mismatches": 0
+      },
+      "rows": 512,
+      "status": "pass",
+      "tree_sum": {
+        "bitwise": false,
+        "max_abs": 6.217248937900877e-15,
+        "mismatches": 0
+      }
+    },
+    "reference": {
+      "max_abs_vs_predict": 1.1102230246251565e-15,
+      "note": "prepare's reference: GTIL for LightGBM, native XGBoost; informational",
+      "rows": 65536
+    }
+  },
+  "xgboost_processes": null
+}

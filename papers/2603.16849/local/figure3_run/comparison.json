@@ -1,0 +1,23 @@
+{
+  "figure": "https://arxiv.org/html/2603.16849#A3.SS3",
+  "method": "Independent reconstruction using per-component-centered FastRP and unit embedding rows.",
+  "paper": {
+    "log_log_slope": -0.5,
+    "relative_error_at_256_approx_range": [
+      0.02,
+      0.03
+    ]
+  },
+  "measured": {
+    "gaussian": {
+      "log_log_slope": -0.4957,
+      "mean_relative_error_at_256": 0.08842036940431716
+    },
+    "sparse": {
+      "log_log_slope": -0.5031,
+      "mean_relative_error_at_256": 0.08675642397701734
+    }
+  },
+  "verdict": "inconclusive",
+  "reason": "Both slopes match the reported convergence rate. Both mean errors at dimension 256 exceed the published range. The exact authors' Figure 3 recipe was unavailable in the pinned repository."
+}

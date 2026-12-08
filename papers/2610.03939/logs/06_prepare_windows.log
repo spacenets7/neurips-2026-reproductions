@@ -1,0 +1,97 @@
+1 models, 16 cells under <REPRO>\03-treewalker-2610.03939\repo\experiments\artifacts
+[1/1] scenario_credit: 16 cells
+Downloading data from 'https://openml.org/data/v1/download/21854402/default-of-credit-card-clients.arff' to file '<REPRO>\03-treewalker-2610.03939\repo\experiments\data\raw\default-of-credit-card-clients.arff'.
+  credit: 30000 rows, split 24000 train / 6000 test
+  scenario_credit/lightgbm: training on 24,000 rows
+    500 trees, 74,594 nodes (largest tree 325), trained in 232.1s
+    scenario_credit/lightgbm/whatif-v1-k1-G128: ready
+    scenario_credit/lightgbm/whatif-v1-k1-G16: ready
+    scenario_credit/lightgbm/whatif-v1-k1-G4: ready
+    scenario_credit/lightgbm/whatif-v1-k1-G64: ready
+    scenario_credit/lightgbm/whatif-v1-k2-G128: ready
+    scenario_credit/lightgbm/whatif-v1-k2-G16: ready
+    scenario_credit/lightgbm/whatif-v1-k2-G4: ready
+    scenario_credit/lightgbm/whatif-v1-k2-G64: ready
+    scenario_credit/lightgbm/whatif-v1-k4-G128: ready
+    scenario_credit/lightgbm/whatif-v1-k4-G16: ready
+    scenario_credit/lightgbm/whatif-v1-k4-G4: ready
+    scenario_credit/lightgbm/whatif-v1-k4-G64: ready
+    scenario_credit/lightgbm/whatif-v1-k8-G128: ready
+    scenario_credit/lightgbm/whatif-v1-k8-G16: ready
+    scenario_credit/lightgbm/whatif-v1-k8-G4: ready
+    scenario_credit/lightgbm/whatif-v1-k8-G64: ready
+Traceback (most recent call last):
+  File "<REPRO>\03-treewalker-2610.03939\reproduce.py", line 108, in <module>
+    repo = args.repo.resolve()
+    ^^^^^^
+  File "<REPRO>\03-treewalker-2610.03939\reproduce.py", line 81, in main
+    }
+  File "<REPRO>\03-treewalker-2610.03939\reproduce.py", line 51, in prepare
+    from treewalker_exp.cli import app
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        ["prepare", "--suite", "scenario-v1", "--framework", "lightgbm"],
+    
+  File "<REPRO>\03-treewalker-2610.03939\repo\.venv\Lib\site-packages\typer\main.py", line 1154, in __call__
+    raise e
+  File "<REPRO>\03-treewalker-2610.03939\repo\.venv\Lib\site-packages\typer\main.py", line 1137, in __call__
+    return get_command(self)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "<REPRO>\03-treewalker-2610.03939\repo\.venv\Lib\site-packages\typer\_click\core.py", line 801, in __call__
+    return self.main(*args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "<REPRO>\03-treewalker-2610.03939\repo\.venv\Lib\site-packages\typer\core.py", line 1197, in main
+    return _main(
+        self,
+    ...<6 lines>...
+        **extra,
+    )
+  File "<REPRO>\03-treewalker-2610.03939\repo\.venv\Lib\site-packages\typer\core.py", line 187, in _main
+    rv = self.invoke(ctx)
+  File "<REPRO>\03-treewalker-2610.03939\repo\.venv\Lib\site-packages\typer\core.py", line 1119, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "<REPRO>\03-treewalker-2610.03939\repo\.venv\Lib\site-packages\typer\_click\core.py", line 740, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPRO>\03-treewalker-2610.03939\repo\.venv\Lib\site-packages\typer\_click\core.py", line 483, in invoke
+    return callback(*args, **kwargs)
+  File "<REPRO>\03-treewalker-2610.03939\repo\.venv\Lib\site-packages\typer\main.py", line 1524, in wrapper
+    return callback(**use_params)
+  File "<REPRO>\03-treewalker-2610.03939\repo\experiments\treewalker_exp\cli.py", line 169, in prepare
+    out, m = mf.write(paths, grids.suite(doc, name))
+             ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPRO>\03-treewalker-2610.03939\repo\experiments\treewalker_exp\manifest.py", line 210, in write
+    doc = build(paths, suite, run_overrides=run_overrides)
+  File "<REPRO>\03-treewalker-2610.03939\repo\experiments\treewalker_exp\manifest.py", line 194, in build
+    "source": git_source(paths.repo),
+              ~~~~~~~~~~^^^^^^^^^^^^
+  File "<REPRO>\03-treewalker-2610.03939\repo\experiments\treewalker_exp\manifest.py", line 38, in git_source
+    "commit": git("rev-parse", "HEAD") or None,
+              ~~~^^^^^^^^^^^^^^^^^^^^^
+  File "<REPRO>\03-treewalker-2610.03939\repo\experiments\treewalker_exp\manifest.py", line 34, in git
+    r = subprocess.run(["git", *args], cwd=repo, capture_output=True, text=True, check=False)
+  File "C:\Python314\Lib\subprocess.py", line 555, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\subprocess.py", line 1039, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\subprocess.py", line 1553, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified

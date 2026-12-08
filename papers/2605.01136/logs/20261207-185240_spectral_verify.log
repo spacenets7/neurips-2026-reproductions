@@ -1,0 +1,48 @@
+============================================================
+Timestamp : 2026-12-07T18:52:40.4602864+05:30
+Step      : spectral_verify
+WorkDir   : <REPRO>\01-spectral-2605.01136
+Command   : .\.venv\Scripts\python.exe -u verify_weight_gaps.py
+============================================================
+=== Independent Weight-Gap Verification ===
+{
+  "n_one_layer_trajectories": 60,
+  "n_two_layer_trajectories": 60,
+  "max_init_gap_one_layer": 0.0,
+  "max_init_gap_two_layer": 0.0,
+  "max_abs_diff_vs_reported_one_layer": 3.469446951953614e-18,
+  "max_abs_diff_vs_reported_two_layer": 1.734723475976807e-18,
+  "max_abs_diff_vs_csv_one_layer": 9.80118763926896e-17,
+  "max_abs_diff_vs_csv_two_layer": 9.71445146547012e-17,
+  "final_gap_min": 0.0008251990880781,
+  "final_gap_max": 0.011210845038586
+}
+
+=== Mean Final Relative Gap by Family / Model / Target Eps ===
+   family     model  target_eps  eps_emp_mean  final_gap_mean  final_gap_std
+Geometric one-layer        0.18      0.377227        0.002234       0.000192
+Geometric one-layer        0.26      0.393383        0.002281       0.000234
+Geometric one-layer        0.36      0.365504        0.002302       0.000117
+Geometric one-layer        0.48      0.460416        0.002801       0.000318
+Geometric one-layer        0.60      0.808018        0.004405       0.000383
+Geometric one-layer        0.72      0.863304        0.004669       0.000424
+Geometric two-layer        0.18      0.377227        0.001151       0.000254
+Geometric two-layer        0.26      0.393383        0.001070       0.000194
+Geometric two-layer        0.36      0.365504        0.001226       0.000440
+Geometric two-layer        0.48      0.460416        0.001371       0.000216
+Geometric two-layer        0.60      0.808018        0.001866       0.000180
+Geometric two-layer        0.72      0.863304        0.002604       0.000261
+      SBM one-layer        0.18      0.369349        0.004767       0.000230
+      SBM one-layer        0.26      0.409185        0.004759       0.000480
+      SBM one-layer        0.36      0.375567        0.004837       0.000198
+      SBM one-layer        0.48      0.473472        0.006108       0.000654
+      SBM one-layer        0.60      0.708617        0.008002       0.001559
+      SBM one-layer        0.72      0.681666        0.009901       0.000855
+      SBM two-layer        0.18      0.369349        0.002726       0.000337
+      SBM two-layer        0.26      0.409185        0.003311       0.000355
+      SBM two-layer        0.36      0.375567        0.003178       0.000830
+      SBM two-layer        0.48      0.473472        0.003668       0.000743
+      SBM two-layer        0.60      0.708617        0.004035       0.000387
+      SBM two-layer        0.72      0.681666        0.005478       0.000684
+
+[EXIT CODE] 0 at 2026-12-07T18:53:26.5957098+05:30

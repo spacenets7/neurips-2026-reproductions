@@ -1,0 +1,316 @@
+Mon Dec  7 17:52:01 UTC 2026
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       929Mi       689Mi       1.9Mi       2.5Gi       2.9Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        29G   16G   13G  56% <LOR_HOME>/ussiddheshwar
+Verifying the pinned OceanBench source archive.
+oceanbench-db2b572049502766a422abc5ea3c20c56563bce4.zip: OK
+Downloading cpython-3.13.14-linux-x86_64-gnu (download) (33.2MiB)
+ Downloaded cpython-3.13.14-linux-x86_64-gnu (download)
+Using CPython 3.13.14
+Creating virtual environment at: .venv
+Activate with: source .venv/bin/activate
+Resolved 185 packages in 2.03s
+   Building oceanbench @ file://<LOR_HOME>/njord/oceanbench-db2b572049502766a422abc5ea3c20c56563bce4.zip
+Downloading pillow (6.8MiB)
+Downloading babel (10.5MiB)
+Downloading hf-xet (4.1MiB)
+Downloading jupyterlab (16.5MiB)
+Downloading fonttools (6.4MiB)
+Downloading matplotlib (9.4MiB)
+Downloading netcdf4 (10.1MiB)
+Downloading pandas (11.4MiB)
+Downloading numpy (15.0MiB)
+Downloading jedi (4.7MiB)
+Downloading scipy (33.7MiB)
+Downloading kiwisolver (1.4MiB)
+Downloading dask (1.4MiB)
+Downloading debugpy (3.8MiB)
+Downloading aiohttp (1.8MiB)
+Downloading numcodecs (8.4MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading cftime (1.6MiB)
+Downloading botocore (16.7MiB)
+Downloading widgetsnbextension (2.1MiB)
+Downloading xarray (1.2MiB)
+Downloading gsw (2.3MiB)
+Downloading lxml (5.0MiB)
+Downloading notebook (5.4MiB)
+   Building cgen==2025.1
+ Downloaded xarray
+ Downloaded dask
+ Downloaded kiwisolver
+ Downloaded cftime
+ Downloaded aiohttp
+ Downloaded pydantic-core
+ Downloaded widgetsnbextension
+ Downloaded gsw
+ Downloaded debugpy
+ Downloaded hf-xet
+ Downloaded jedi
+ Downloaded lxml
+ Downloaded notebook
+ Downloaded fonttools
+ Downloaded pillow
+ Downloaded numcodecs
+ Downloaded matplotlib
+ Downloaded netcdf4
+ Downloaded babel
+ Downloaded pandas
+ Downloaded numpy
+ Downloaded botocore
+ Downloaded jupyterlab
+ Downloaded scipy
+      Built cgen==2025.1
+      Built oceanbench @ file://<LOR_HOME>/njord/oceanbench-db2b572049502766a422abc5ea3c20c56563bce4.zip
+Prepared 168 packages in 5.39s
+Installed 185 packages in 728ms
+ + aiohappyeyeballs==2.7.1
+ + aiohttp==3.14.5
+ + aiosignal==1.4.0
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + argon2-cffi==25.1.0
+ + argon2-cffi-bindings==26.2.0
+ + arrow==1.4.0
+ + asciitree==1.0.0
+ + asttokens==3.0.2
+ + async-lru==2.4.0
+ + attrs==26.1.0
+ + babel==2.19.0
+ + beautifulsoup4==4.15.0
+ + bleach==6.4.0
+ + boto3==1.44.19
+ + botocore==1.44.19
+ + certifi==2026.11.20
+ + cffi==2.1.1
+ + cftime==1.6.6.1
+ + cgen==2025.1
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + cloudpickle==3.1.3
+ + comm==0.2.3
+ + constantdict==2025.3
+ + contourpy==1.4.0
+ + copernicusmarine==2.0.1
+ + cycler==0.12.1
+ + dask==2026.11.0
+ + debugpy==1.8.22
+ + defusedxml==0.7.1
+ + deprecated==3.0.1
+ + entrypoints==0.4.2
+ + executing==2.3.0
+ + fasteners==0.20
+ + fastjsonschema==2.22.3
+ + filelock==4.3.3
+ + fonttools==4.69.1
+ + fqdn==1.6.0
+ + frozenlist==1.8.0
+ + fsspec==2026.9.0
+ + gsw==3.6.23
+ + h11==0.16.0
+ + h5netcdf==1.8.3
+ + hf-xet==1.8.0
+ + httpcore==1.0.9
+ + httpx==0.29.0
+ + huggingface-hub==1.27.0
+ + idna==3.21
+ + iniconfig==2.3.1
+ + ipykernel==7.4.0
+ + ipython==9.19.1
+ + ipython-pygments-lexers==1.2.0
+ + ipywidgets==8.1.9
+ + isoduration==20.11.0
+ + jedi==0.20.1
+ + jinja2==3.1.6
+ + jmespath==1.1.0
+ + json5==0.17.3
+ + jsonpointer==3.12
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + jupyter==1.1.1
+ + jupyter-builder==1.3.1
+ + jupyter-client==8.10.0
+ + jupyter-console==6.6.3
+ + jupyter-core==5.9.1
+ + jupyter-events==0.12.1
+ + jupyter-lsp==2.3.1
+ + jupyter-server==2.21.1
+ + jupyter-server-terminals==0.5.4
+ + jupyterlab==4.6.7
+ + jupyterlab-pygments==0.3.0
+ + jupyterlab-server==2.28.1
+ + jupyterlab-widgets==3.0.17
+ + kiwisolver==1.5.1
+ + lark==1.3.1
+ + locket==1.0.0
+ + lxml==6.2.1
+ + markupsafe==3.0.4
+ + matplotlib==3.11.2
+ + matplotlib-inline==0.2.2
+ + mistune==3.4.0
+ + multidict==7.2.1
+ + nbclient==0.11.0
+ + nbconvert==7.17.2
+ + nbformat==5.11.1
+ + nest-asyncio2==1.7.4
+ + netcdf4==1.7.5.1.post1
+ + notebook==7.6.6
+ + notebook-shim==0.2.4
+ + numcodecs==0.15.1
+ + numpy==2.5.5
+ + oceanbench==0.0.3 (from file://<LOR_HOME>/njord/oceanbench-db2b572049502766a422abc5ea3c20c56563bce4.zip)
+ + packaging==26.4
+ + pandas==3.1.2
+ + pandocfilters==1.5.1
+ + papermill==2.7.0
+ + parcels==3.1.4
+ + parso==0.8.7
+ + partd==1.4.2
+ + pexpect==4.9.0
+ + pillow==13.0.0
+ + platformdirs==4.14.9
+ + pluggy==1.7.0
+ + prometheus-client==0.26.0
+ + prompt-toolkit==3.0.53
+ + propcache==0.5.4
+ + psutil==7.2.2
+ + ptyprocess==0.7.0
+ + pure-eval==0.2.4
+ + pycparser==3.12
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pygments==2.21.0
+ + pymbolic==2025.1
+ + pyparsing==3.3.3
+ + pystac==1.16.1
+ + pystac-core==1.16.1
+ + pystac-ext-classification==2.0.2
+ + pystac-ext-datacube==2.2.2
+ + pystac-ext-eo==1.1.2
+ + pystac-ext-file==2.1.2
+ + pystac-ext-grid==1.1.2
+ + pystac-ext-item-assets==1.0.2
+ + pystac-ext-label==1.0.3
+ + pystac-ext-mgrs==1.0.2
+ + pystac-ext-mlm==1.4.2
+ + pystac-ext-pointcloud==1.0.2
+ + pystac-ext-projection==2.0.2
+ + pystac-ext-raster==1.1.2
+ + pystac-ext-render==2.0.1
+ + pystac-ext-sar==1.0.2
+ + pystac-ext-sat==1.0.2
+ + pystac-ext-scientific==1.0.2
+ + pystac-ext-storage==2.0.2
+ + pystac-ext-table==1.2.2
+ + pystac-ext-timestamps==1.1.2
+ + pystac-ext-version==1.2.2
+ + pystac-ext-view==1.0.2
+ + pystac-ext-xarray-assets==1.0.2
+ + pytest==9.2.0
+ + python-dateutil==2.9.0.post0
+ + python-json-logger==4.2.0
+ + pytools==2026.1.1
+ + pyyaml==6.0.4
+ + pyzmq==27.3.0
+ + referencing==0.37.0
+ + requests==2.34.2
+ + rfc3339-validator==0.1.4
+ + rfc3986-validator==0.1.1
+ + rfc3987-syntax==1.1.0
+ + rpds-py==2026.9.1
+ + s3transfer==0.19.3
+ + scipy==1.18.1
+ + seaborn==0.13.2
+ + semver==3.2.1
+ + send2trash==2.2.0
+ + setuptools==84.2.1
+ + siphash24==1.9
+ + six==1.17.0
+ + soupsieve==4.1.4
+ + stack-data==0.6.3
+ + tenacity==9.2.1
+ + terminado==0.18.1
+ + tinycss2==1.5.1
+ + toolz==1.2.0
+ + tornado==6.6.2
+ + tqdm==4.70.1
+ + traitlets==5.16.1
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + uri-template==1.3.0
+ + urllib3==2.8.0
+ + wcwidth==0.9.6
+ + webcolors==25.10.0
+ + webencodings==0.6.1
+ + websocket-client==1.9.2
+ + widgetsnbextension==4.0.16
+ + wrapt==2.5.2
+ + xarray==2025.1.2
+ + yarl==1.25.1
+ + zarr==2.18.4
+Checked 185 packages in 4ms
+All installed packages are compatible
+Python 3.13.14
+20240103-20240106: reading and scoring
+20240103-20240106: saved 33 matched observations
+20240107-20240110: reading and scoring
+20240107-20240110: saved 44 matched observations
+20240111-20240114: reading and scoring
+20240111-20240114: saved 44 matched observations
+20240115-20240118: reading and scoring
+20240115-20240118: saved 44 matched observations
+20240119-20240120: reading and scoring
+20240119-20240120: saved 22 matched observations
+Parity passed for 50 OceanBench temperature results (including empty bins).
+20240103-20240106: resumed
+20240107-20240110: resumed
+20240111-20240114: resumed
+20240115-20240118: resumed
+20240119-20240120: resumed
+20240103-20240109: reading and scoring
+20240103-20240109: saved 66 matched observations
+20240110-20240116: reading and scoring
+20240110-20240116: saved 77 matched observations
+20240117-20240120: reading and scoring
+20240117-20240120: saved 44 matched observations
+Parity passed for 50 OceanBench temperature results (including empty bins).
+20240103-20240109: resumed
+20240110-20240116: resumed
+20240117-20240120: resumed
+Passed overlapping windows, batch sizes 4 and 7, exact counts, and checkpoint replay.
+[90mHint: A new version of huggingface_hub (2.6.0) is available! You are using version 1.27.0.[0m
+[90mHint: The `hf-cli` skill is not installed. Run `hf skills add -g --claude` to teach your AI agents how to use the `hf` CLI.[0m
+Fetching 32 files:   0%|          | 0/32 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 32 files:   3%|▎         | 1/32 [00:00<00:06,  4.79it/s]Fetching 32 files:   9%|▉         | 3/32 [00:00<00:02, 10.82it/s]Fetching 32 files:  19%|█▉        | 6/32 [00:00<00:01, 14.49it/s]Fetching 32 files:  28%|██▊       | 9/32 [00:00<00:01, 18.01it/s]Fetching 32 files:  38%|███▊      | 12/32 [00:00<00:00, 21.42it/s]Fetching 32 files:  47%|████▋     | 15/32 [00:00<00:00, 20.61it/s]Fetching 32 files:  56%|█████▋    | 18/32 [00:00<00:00, 21.17it/s]Fetching 32 files:  66%|██████▌   | 21/32 [00:02<00:02,  5.06it/s]Fetching 32 files:  72%|███████▏  | 23/32 [00:03<00:02,  3.48it/s]Fetching 32 files:  78%|███████▊  | 25/32 [00:04<00:01,  3.69it/s]Fetching 32 files:  81%|████████▏ | 26/32 [00:05<00:02,  2.60it/s]Fetching 32 files:  84%|████████▍ | 27/32 [00:05<00:01,  2.83it/s]Fetching 32 files:  88%|████████▊ | 28/32 [00:05<00:01,  2.98it/s]Fetching 32 files:  94%|█████████▍| 30/32 [00:06<00:00,  2.69it/s]Fetching 32 files:  97%|█████████▋| 31/32 [00:07<00:00,  2.01it/s]Fetching 32 files: 100%|██████████| 32/32 [00:07<00:00,  2.44it/s]Fetching 32 files: 100%|██████████| 32/32 [00:07<00:00,  4.24it/s]
+[32m✓ Downloaded[0m
+  path: <LOR_HOME>/njord/data
+Scoring 1 initialization weeks in batches of 4 days from https://s3.waw3-1.cloudferro.com/oceanbench-bucket/public/observations2024
+20240103-20240106: reading and scoring
+20240103-20240106: saved 499,860 matched observations
+20240107-20240110: reading and scoring
+20240107-20240110: saved 674,502 matched observations
+20240111-20240113: reading and scoring
+20240111-20240113: saved 481,873 matched observations
+Parity passed for 50 OceanBench temperature results (including empty bins).
+ lead_day  reproduced_njord_c  valid_observations
+        1            0.469916                3508
+        3            0.519422                4098
+        5            0.548136                3533
+        7            0.642331                3890
+       10            0.600600                4201
+Scoring 2 initialization weeks in batches of 4 days from https://s3.waw3-1.cloudferro.com/oceanbench-bucket/public/observations2024
+20240103-20240106: reading and scoring
+20240103-20240106: saved 499,860 matched observations
+20240107-20240110: reading and scoring
+20240107-20240110: saved 674,502 matched observations
+20240111-20240114: reading and scoring
+20240111-20240114: saved 648,805 matched observations
+20240115-20240118: reading and scoring
+20240115-20240118: saved 696,329 matched observations
+20240119-20240120: reading and scoring
+20240119-20240120: saved 327,785 matched observations
+Initialization weeks: 2. Opening OceanBench observations.
+run_lor.sh: line 48:  4008 Killed                  .venv/bin/python -B -u run_class4_batched.py --weeks 2 --output outputs/pilot-2 --check-reference

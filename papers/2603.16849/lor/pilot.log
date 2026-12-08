@@ -1,0 +1,180 @@
+===== validate.log
+$ python fig3_kernel_convergence.py validate --repo ../repo
+[2026-12-07T15:21:31+0000] PASS  adjacency: symmetric, binary, no self-loops
+[2026-12-07T15:21:31+0000] PASS  filter[rw] iterate==matrix_power: max|diff|=4.44e-16
+[2026-12-07T15:21:31+0000] PASS  f(D^-1A) D^-1/2 == D^-1/2 f(D^-1/2AD^-1/2): identity holds
+[2026-12-07T15:21:31+0000] PASS  filter[sym] iterate==matrix_power: max|diff|=4.44e-16
+[2026-12-07T15:21:31+0000] PASS  filter[sym] == U f(Λ) U^T: max|diff|=2.66e-15
+[2026-12-07T15:21:31+0000] PASS  k1 vectorized == per-pair loop: max|diff|=1.78e-15
+[2026-12-07T15:21:31+0000] PASS  k1 == 2·E[ReLU·ReLU] quadrature (0,3) rho=+0.956: quad=6.79149631 closed=6.79149631
+[2026-12-07T15:21:31+0000] PASS  k1 == 2·E[ReLU·ReLU] quadrature (0,7) rho=+0.000: quad=3.188838334 closed=3.188838334
+[2026-12-07T15:21:31+0000] PASS  rows sum to 1: max|rowsum-1|=2.2e-16
+[2026-12-07T15:21:31+0000] PASS  Â invariant to scaling R: max|diff|=1.2e-16
+[2026-12-07T15:21:31+0000] PASS  A invariant to scaling rows globally: ok
+[2026-12-07T15:21:33+0000] tiny-graph Gaussian MC rel. Frobenius error: r=1000: 3.77e-02, r=10000: 1.01e-02, r=100000: 3.94e-03, r=1000000: 1.56e-03
+[2026-12-07T15:21:33+0000] PASS  MC error -> 0 at rate ~ r^-1/2: slope=-0.455
+[2026-12-07T15:21:33+0000] PASS  repo sparse R: 52 nonzeros/column, values ±2708^(1/4): nnz/col=[np.int64(52), np.int64(52), np.int64(52), np.int64(52)]
+[2026-12-07T15:21:34+0000] PASS  tiny: our A2+A3+A4 pipeline == gist.fastrp.fastrp (seed 0, r=64): max|diff| non-degenerate rows=1.78e-06; degenerate rows [6, 7, 8, 9, 10] (repo row norms [0.0, 8.0, 0.0, 0.0, 0.0])
+[2026-12-07T15:21:34+0000] PASS  tiny: our A2+A3+A4 pipeline == gist.fastrp.fastrp (seed 5, r=64): max|diff| non-degenerate rows=2.24e-06; degenerate rows [6, 7, 8, 9, 10] (repo row norms [0.0, 8.0, 0.0, 0.0, 0.0])
+[2026-12-07T15:21:34+0000] VALIDATION PASSED
+===== repo_check.log
+# tolerance amended after first attempt (abs 1e-3 failed at 1.49e-3 with min row cosine 0.99999997, float32 vs float64); see README
+$ python fig3_kernel_convergence.py repo-check --repo ../repo --r 64 --k 128
+[2026-12-07T15:22:12+0000] PASS  Cora r=64 k=128 seed=0: max|ours-repo|=1.49e-03, min row cosine=0.99999997, degenerate rows excluded=123 (repo norms of those: [0.0]) (5.6s)
+[2026-12-07T15:22:17+0000] PASS  Cora r=64 k=128 seed=1: max|ours-repo|=1.14e-03, min row cosine=0.99999999, degenerate rows excluded=123 (repo norms of those: [0.0]) (5.6s)
+===== run.log
+# frozen commit 1f88faa3847a5dd86bf5a38481b7d4cc27258e1c; host 2 CPU, 3 GB RAM; python 3.12.3 torch 2.14.1+cpu pyg 2.8.1 scipy 1.17.1 numpy 2.4.6
+$ python fig3_kernel_convergence.py run --variants P0 A1-P_sym A2-R_degscale A3-center A4-rownorm A5-sparse_li --dims 64 256 1024 --seeds 0 1 --out errors.csv --print-errors
+[2026-12-07T15:22:43+0000] Cora: N=2708, directed edges=10556, components=78
+[2026-12-07T15:22:49+0000] P0: exact weights built in 6.2s; active nodes 2708/2708
+[2026-12-07T15:22:49+0000] P0 gaussian r=64 seed=0: 0.305240
+[2026-12-07T15:22:50+0000] P0 gaussian r=64 seed=1: 0.294156
+[2026-12-07T15:22:50+0000] P0 gaussian r=256 seed=0: 0.137960
+[2026-12-07T15:22:50+0000] P0 gaussian r=256 seed=1: 0.184507
+[2026-12-07T15:22:51+0000] P0 gaussian r=1024 seed=0: 0.090719
+[2026-12-07T15:22:51+0000] P0 gaussian r=1024 seed=1: 0.075403
+[2026-12-07T15:22:52+0000] P0 sparse r=64 seed=0: 1.535729
+[2026-12-07T15:22:52+0000] P0 sparse r=64 seed=1: 1.403735
+[2026-12-07T15:22:52+0000] P0 sparse r=256 seed=0: 1.106447
+[2026-12-07T15:22:52+0000] P0 sparse r=256 seed=1: 1.042849
+[2026-12-07T15:22:53+0000] P0 sparse r=1024 seed=0: 0.850698
+[2026-12-07T15:22:53+0000] P0 sparse r=1024 seed=1: 0.847109
+[2026-12-07T15:23:00+0000] A1-P_sym: exact weights built in 6.1s; active nodes 2708/2708
+[2026-12-07T15:23:00+0000] A1-P_sym gaussian r=64 seed=0: 0.313239
+[2026-12-07T15:23:00+0000] A1-P_sym gaussian r=64 seed=1: 0.325875
+[2026-12-07T15:23:00+0000] A1-P_sym gaussian r=256 seed=0: 0.146561
+[2026-12-07T15:23:00+0000] A1-P_sym gaussian r=256 seed=1: 0.183685
+[2026-12-07T15:23:01+0000] A1-P_sym gaussian r=1024 seed=0: 0.076873
+[2026-12-07T15:23:02+0000] A1-P_sym gaussian r=1024 seed=1: 0.074795
+[2026-12-07T15:23:02+0000] A1-P_sym sparse r=64 seed=0: 1.344361
+[2026-12-07T15:23:02+0000] A1-P_sym sparse r=64 seed=1: 1.308676
+[2026-12-07T15:23:02+0000] A1-P_sym sparse r=256 seed=0: 1.013243
+[2026-12-07T15:23:03+0000] A1-P_sym sparse r=256 seed=1: 0.987167
+[2026-12-07T15:23:03+0000] A1-P_sym sparse r=1024 seed=0: 0.840809
+[2026-12-07T15:23:04+0000] A1-P_sym sparse r=1024 seed=1: 0.821539
+[2026-12-07T15:23:05+0000] A2-R_degscale: exact weights built in 0.8s; active nodes 2708/2708
+[2026-12-07T15:23:05+0000] A2-R_degscale gaussian r=64 seed=0: 0.322853
+[2026-12-07T15:23:05+0000] A2-R_degscale gaussian r=64 seed=1: 0.333240
+[2026-12-07T15:23:05+0000] A2-R_degscale gaussian r=256 seed=0: 0.147998
+[2026-12-07T15:23:05+0000] A2-R_degscale gaussian r=256 seed=1: 0.178595
+[2026-12-07T15:23:06+0000] A2-R_degscale gaussian r=1024 seed=0: 0.079261
+[2026-12-07T15:23:07+0000] A2-R_degscale gaussian r=1024 seed=1: 0.075625
+[2026-12-07T15:23:07+0000] A2-R_degscale sparse r=64 seed=0: 1.353746
+[2026-12-07T15:23:07+0000] A2-R_degscale sparse r=64 seed=1: 1.366128
+[2026-12-07T15:23:07+0000] A2-R_degscale sparse r=256 seed=0: 1.040166
+[2026-12-07T15:23:08+0000] A2-R_degscale sparse r=256 seed=1: 1.029772
+[2026-12-07T15:23:08+0000] A2-R_degscale sparse r=1024 seed=0: 0.874472
+[2026-12-07T15:23:09+0000] A2-R_degscale sparse r=1024 seed=1: 0.851173
+[2026-12-07T15:23:10+0000] A3-center: exact weights built in 0.8s; active nodes 2585/2708
+[2026-12-07T15:23:10+0000] A3-center gaussian r=64 seed=0: 0.311427
+[2026-12-07T15:23:10+0000] A3-center gaussian r=64 seed=1: 0.267292
+[2026-12-07T15:23:10+0000] A3-center gaussian r=256 seed=0: 0.142165
+[2026-12-07T15:23:10+0000] A3-center gaussian r=256 seed=1: 0.161763
+[2026-12-07T15:23:11+0000] A3-center gaussian r=1024 seed=0: 0.071468
+[2026-12-07T15:23:12+0000] A3-center gaussian r=1024 seed=1: 0.076183
+[2026-12-07T15:23:12+0000] A3-center sparse r=64 seed=0: 0.559787
+[2026-12-07T15:23:12+0000] A3-center sparse r=64 seed=1: 0.582042
+[2026-12-07T15:23:12+0000] A3-center sparse r=256 seed=0: 0.418076
+[2026-12-07T15:23:13+0000] A3-center sparse r=256 seed=1: 0.393520
+[2026-12-07T15:23:13+0000] A3-center sparse r=1024 seed=0: 0.313565
+[2026-12-07T15:23:14+0000] A3-center sparse r=1024 seed=1: 0.310035
+[2026-12-07T15:23:15+0000] A4-rownorm: exact weights built in 0.8s; active nodes 2708/2708
+[2026-12-07T15:23:15+0000] A4-rownorm gaussian r=64 seed=0: 0.134496
+[2026-12-07T15:23:15+0000] A4-rownorm gaussian r=64 seed=1: 0.128491
+[2026-12-07T15:23:15+0000] A4-rownorm gaussian r=256 seed=0: 0.067760
+[2026-12-07T15:23:16+0000] A4-rownorm gaussian r=256 seed=1: 0.095775
+[2026-12-07T15:23:16+0000] A4-rownorm gaussian r=1024 seed=0: 0.041829
+[2026-12-07T15:23:17+0000] A4-rownorm gaussian r=1024 seed=1: 0.037711
+[2026-12-07T15:23:17+0000] A4-rownorm sparse r=64 seed=0: 0.796781
+[2026-12-07T15:23:17+0000] A4-rownorm sparse r=64 seed=1: 0.597203
+[2026-12-07T15:23:17+0000] A4-rownorm sparse r=256 seed=0: 0.430450
+[2026-12-07T15:23:18+0000] A4-rownorm sparse r=256 seed=1: 0.317339
+[2026-12-07T15:23:18+0000] A4-rownorm sparse r=1024 seed=0: 0.187904
+[2026-12-07T15:23:19+0000] A4-rownorm sparse r=1024 seed=1: 0.191614
+[2026-12-07T15:23:20+0000] A5-sparse_li: exact weights built in 0.7s; active nodes 2708/2708
+[2026-12-07T15:23:20+0000] A5-sparse_li sparse r=64 seed=0: 1.358359
+[2026-12-07T15:23:20+0000] A5-sparse_li sparse r=64 seed=1: 1.446059
+[2026-12-07T15:23:20+0000] A5-sparse_li sparse r=256 seed=0: 1.031332
+[2026-12-07T15:23:21+0000] A5-sparse_li sparse r=256 seed=1: 1.047608
+[2026-12-07T15:23:21+0000] A5-sparse_li sparse r=1024 seed=0: 0.855685
+[2026-12-07T15:23:22+0000] A5-sparse_li sparse r=1024 seed=1: 0.861451
+# exit=0 wall_seconds=42
+===== run_lockenv.log
+# rerun under uv.lock py3.12 versions; frozen commit 1f88faa3847a5dd86bf5a38481b7d4cc27258e1c; python 3.12.3 torch 2.14.1+cpu pyg 2.8.1 scipy 1.18.1 numpy 2.5.4
+[2026-12-07T15:25:56+0000] VALIDATION PASSED
+[2026-12-07T15:26:06+0000] PASS  Cora r=64 k=128 seed=0: max|ours-repo|=1.49e-03, min row cosine=0.99999997, degenerate rows excluded=123 (repo norms of those: [0.0]) (5.7s)
+[2026-12-07T15:26:11+0000] PASS  Cora r=64 k=128 seed=1: max|ours-repo|=1.14e-03, min row cosine=0.99999999, degenerate rows excluded=123 (repo norms of those: [0.0]) (5.7s)
+[2026-12-07T15:26:15+0000] Cora: N=2708, directed edges=10556, components=78
+[2026-12-07T15:26:21+0000] P0: exact weights built in 6.3s; active nodes 2708/2708
+[2026-12-07T15:26:21+0000] P0 gaussian r=64 seed=0: 0.305240
+[2026-12-07T15:26:22+0000] P0 gaussian r=64 seed=1: 0.294156
+[2026-12-07T15:26:22+0000] P0 gaussian r=256 seed=0: 0.137960
+[2026-12-07T15:26:22+0000] P0 gaussian r=256 seed=1: 0.184507
+[2026-12-07T15:26:23+0000] P0 gaussian r=1024 seed=0: 0.090719
+[2026-12-07T15:26:24+0000] P0 gaussian r=1024 seed=1: 0.075403
+[2026-12-07T15:26:24+0000] P0 sparse r=64 seed=0: 1.535729
+[2026-12-07T15:26:24+0000] P0 sparse r=64 seed=1: 1.403735
+[2026-12-07T15:26:24+0000] P0 sparse r=256 seed=0: 1.106447
+[2026-12-07T15:26:24+0000] P0 sparse r=256 seed=1: 1.042849
+[2026-12-07T15:26:25+0000] P0 sparse r=1024 seed=0: 0.850698
+[2026-12-07T15:26:26+0000] P0 sparse r=1024 seed=1: 0.847109
+[2026-12-07T15:26:32+0000] A1-P_sym: exact weights built in 6.3s; active nodes 2708/2708
+[2026-12-07T15:26:32+0000] A1-P_sym gaussian r=64 seed=0: 0.313239
+[2026-12-07T15:26:32+0000] A1-P_sym gaussian r=64 seed=1: 0.325875
+[2026-12-07T15:26:33+0000] A1-P_sym gaussian r=256 seed=0: 0.146561
+[2026-12-07T15:26:33+0000] A1-P_sym gaussian r=256 seed=1: 0.183685
+[2026-12-07T15:26:34+0000] A1-P_sym gaussian r=1024 seed=0: 0.076873
+[2026-12-07T15:26:34+0000] A1-P_sym gaussian r=1024 seed=1: 0.074795
+[2026-12-07T15:26:34+0000] A1-P_sym sparse r=64 seed=0: 1.344361
+[2026-12-07T15:26:35+0000] A1-P_sym sparse r=64 seed=1: 1.308676
+[2026-12-07T15:26:35+0000] A1-P_sym sparse r=256 seed=0: 1.013243
+[2026-12-07T15:26:35+0000] A1-P_sym sparse r=256 seed=1: 0.987167
+[2026-12-07T15:26:36+0000] A1-P_sym sparse r=1024 seed=0: 0.840809
+[2026-12-07T15:26:36+0000] A1-P_sym sparse r=1024 seed=1: 0.821539
+[2026-12-07T15:26:37+0000] A2-R_degscale: exact weights built in 0.8s; active nodes 2708/2708
+[2026-12-07T15:26:37+0000] A2-R_degscale gaussian r=64 seed=0: 0.322853
+[2026-12-07T15:26:37+0000] A2-R_degscale gaussian r=64 seed=1: 0.333240
+[2026-12-07T15:26:38+0000] A2-R_degscale gaussian r=256 seed=0: 0.147998
+[2026-12-07T15:26:38+0000] A2-R_degscale gaussian r=256 seed=1: 0.178595
+[2026-12-07T15:26:39+0000] A2-R_degscale gaussian r=1024 seed=0: 0.079261
+[2026-12-07T15:26:39+0000] A2-R_degscale gaussian r=1024 seed=1: 0.075625
+[2026-12-07T15:26:40+0000] A2-R_degscale sparse r=64 seed=0: 1.353746
+[2026-12-07T15:26:40+0000] A2-R_degscale sparse r=64 seed=1: 1.366128
+[2026-12-07T15:26:40+0000] A2-R_degscale sparse r=256 seed=0: 1.040166
+[2026-12-07T15:26:40+0000] A2-R_degscale sparse r=256 seed=1: 1.029772
+[2026-12-07T15:26:41+0000] A2-R_degscale sparse r=1024 seed=0: 0.874472
+[2026-12-07T15:26:41+0000] A2-R_degscale sparse r=1024 seed=1: 0.851173
+[2026-12-07T15:26:42+0000] A3-center: exact weights built in 0.9s; active nodes 2585/2708
+[2026-12-07T15:26:43+0000] A3-center gaussian r=64 seed=0: 0.311427
+[2026-12-07T15:26:43+0000] A3-center gaussian r=64 seed=1: 0.267292
+[2026-12-07T15:26:43+0000] A3-center gaussian r=256 seed=0: 0.142165
+[2026-12-07T15:26:43+0000] A3-center gaussian r=256 seed=1: 0.161763
+[2026-12-07T15:26:44+0000] A3-center gaussian r=1024 seed=0: 0.071468
+[2026-12-07T15:26:45+0000] A3-center gaussian r=1024 seed=1: 0.076183
+[2026-12-07T15:26:45+0000] A3-center sparse r=64 seed=0: 0.559787
+[2026-12-07T15:26:45+0000] A3-center sparse r=64 seed=1: 0.582042
+[2026-12-07T15:26:45+0000] A3-center sparse r=256 seed=0: 0.418076
+[2026-12-07T15:26:46+0000] A3-center sparse r=256 seed=1: 0.393520
+[2026-12-07T15:26:46+0000] A3-center sparse r=1024 seed=0: 0.313565
+[2026-12-07T15:26:47+0000] A3-center sparse r=1024 seed=1: 0.310035
+[2026-12-07T15:26:48+0000] A4-rownorm: exact weights built in 0.8s; active nodes 2708/2708
+[2026-12-07T15:26:48+0000] A4-rownorm gaussian r=64 seed=0: 0.134496
+[2026-12-07T15:26:48+0000] A4-rownorm gaussian r=64 seed=1: 0.128491
+[2026-12-07T15:26:48+0000] A4-rownorm gaussian r=256 seed=0: 0.067760
+[2026-12-07T15:26:48+0000] A4-rownorm gaussian r=256 seed=1: 0.095775
+[2026-12-07T15:26:49+0000] A4-rownorm gaussian r=1024 seed=0: 0.041829
+[2026-12-07T15:26:50+0000] A4-rownorm gaussian r=1024 seed=1: 0.037711
+[2026-12-07T15:26:50+0000] A4-rownorm sparse r=64 seed=0: 0.796781
+[2026-12-07T15:26:50+0000] A4-rownorm sparse r=64 seed=1: 0.597203
+[2026-12-07T15:26:50+0000] A4-rownorm sparse r=256 seed=0: 0.430450
+[2026-12-07T15:26:51+0000] A4-rownorm sparse r=256 seed=1: 0.317339
+[2026-12-07T15:26:51+0000] A4-rownorm sparse r=1024 seed=0: 0.187904
+[2026-12-07T15:26:52+0000] A4-rownorm sparse r=1024 seed=1: 0.191614
+[2026-12-07T15:26:53+0000] A5-sparse_li: exact weights built in 0.8s; active nodes 2708/2708
+[2026-12-07T15:26:53+0000] A5-sparse_li sparse r=64 seed=0: 1.358359
+[2026-12-07T15:26:53+0000] A5-sparse_li sparse r=64 seed=1: 1.446059
+[2026-12-07T15:26:53+0000] A5-sparse_li sparse r=256 seed=0: 1.031332
+[2026-12-07T15:26:54+0000] A5-sparse_li sparse r=256 seed=1: 1.047608
+[2026-12-07T15:26:54+0000] A5-sparse_li sparse r=1024 seed=0: 0.855685
+[2026-12-07T15:26:55+0000] A5-sparse_li sparse r=1024 seed=1: 0.861451
+# exit=0 wall_seconds=44

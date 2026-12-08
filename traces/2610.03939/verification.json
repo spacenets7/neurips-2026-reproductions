@@ -1,0 +1,11 @@
+{
+  "events": 29,
+  "counts": {
+    "command completion": 3,
+    "message": 8,
+    "command": 16,
+    "web search": 2
+  },
+  "source": "User-visible Codex activity history",
+  "trace_sha256": "25c7390edf8c07c43d8c383b434f55cc75e25237b31a909fd54343b25d2dac4c"
+}

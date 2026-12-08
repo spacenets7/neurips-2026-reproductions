@@ -1,0 +1,183 @@
+{
+  "binary_sha256": "a42f06494f0fad785b3ca22b83f4b7f2d48f547f24b48dae3dd1d69a2cc3f063",
+  "events": {
+    "reason": "no event table for this CPU (mapped: Emerald Rapids, Granite Rapids, Neoverse V2)",
+    "table": null
+  },
+  "hardware_counters": "no event table for this CPU (mapped: Emerald Rapids, Granite Rapids, Neoverse V2)",
+  "host": {
+    "arch": "x86_64",
+    "aslr": null,
+    "cpu": "",
+    "cpu_id": {
+      "cpu_family": null,
+      "cpu_implementer": null,
+      "cpu_part": null,
+      "model": null,
+      "stepping": null,
+      "vendor_id": null
+    },
+    "features": [
+      "external-bench",
+      "quickscorer-bench"
+    ],
+    "governor": null,
+    "kernel": null,
+    "kernel_version": null,
+    "logical_cpus": 4,
+    "os": "windows",
+    "perf_event_paranoid": null,
+    "pinned_cpus": null,
+    "profile": "release",
+    "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+    "rustflags": "-C target-cpu=native",
+    "smt_active": null
+  },
+  "invocations": [
+    {
+      "cells_done": [
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k1-G4",
+          "seconds": 7.7867778
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k1-G16",
+          "seconds": 31.5683719
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k1-G64",
+          "seconds": 46.0995831
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k1-G128",
+          "seconds": 38.1691106
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k2-G4",
+          "seconds": 9.3949606
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k2-G16",
+          "seconds": 64.1477736
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k2-G64",
+          "seconds": 75.7655956
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k2-G128",
+          "seconds": 83.9457818
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k4-G4",
+          "seconds": 18.9700875
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k4-G16",
+          "seconds": 52.0542938
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k4-G64",
+          "seconds": 83.071086
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k4-G128",
+          "seconds": 115.2594164
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k8-G4",
+          "seconds": 52.6713964
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k8-G16",
+          "seconds": 134.1838462
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k8-G64",
+          "seconds": 103.0963428
+        },
+        {
+          "id": "scenario_credit/lightgbm/whatif-v1-k8-G128",
+          "seconds": 97.2995773
+        }
+      ],
+      "cells_failed": [],
+      "cells_skipped": [],
+      "finished": 1796653757,
+      "peak_rss_bytes": 0,
+      "started": 1796652737
+    }
+  ],
+  "manifest": {
+    "artifacts_dir": "<REPRO>\\03-treewalker-2610.03939\\repo\\experiments\\artifacts",
+    "cells": 16,
+    "grids_sha256": "d5f1cc2eefc45ad6d373262d7fce9527afdfe4bdb88dab521a9d65db59fcb3a4",
+    "source": {
+      "commit": "e7fdd9c6c422b91c80c64fdb4d02f1ed04abdb83",
+      "dirty": false,
+      "from": "git"
+    },
+    "suite": "scenario-v1"
+  },
+  "natives": {
+    "lightgbm": null,
+    "xgboost": null
+  },
+  "output_schema": 6,
+  "run": {
+    "batch_rows": 1024,
+    "exact_sums": false,
+    "fresh_process": true,
+    "hardware_counters": true,
+    "max_rounds": 10,
+    "max_rows_per_round": 65536,
+    "min_groups_per_round": 200,
+    "min_rounds": 4,
+    "mode_budget_secs": 120.0,
+    "precision_pct": 1.0,
+    "seed": 42,
+    "sentinel_cell": "support/nt500_md4_h16/lightgbm/panel",
+    "sentinel_drift_pct": 2.0,
+    "sentinel_every": 25,
+    "target_batches": 12,
+    "xgboost_process_arches": [
+      "x86_64"
+    ],
+    "xgboost_processes": 6
+  },
+  "sentinel": {
+    "skipped": "support/nt500_md4_h16/lightgbm/panel: not prepared under <REPRO>\\03-treewalker-2610.03939\\repo\\experiments\\artifacts"
+  },
+  "source": null,
+  "started": 1796652737,
+  "suite": "scenario-v1",
+  "system_info": null,
+  "timer": {
+    "amortized_check": {
+      "amortized_mean": 390.2408,
+      "calls": 20000,
+      "difference": 313.016,
+      "overhead_p50": 48,
+      "per_call_mean": 703.2568
+    },
+    "calibration": {
+      "check_ms": 200,
+      "counter": "rdtsc",
+      "hz": 2995159583.5979886,
+      "measured_hz": 2995159583.5979886,
+      "overhead": {
+        "max": 168788,
+        "mean": 50.1102,
+        "min": 34,
+        "n": 100000,
+        "p50": 48,
+        "p90": 54,
+        "p99": 64
+      },
+      "relative_difference": 0.0,
+      "resolution_ticks": 38,
+      "source": "measured"
+    }
+  },
+  "tl2cgen_runtime": null
+}

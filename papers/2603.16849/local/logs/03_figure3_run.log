@@ -1,0 +1,23 @@
+Cora: 2708 nodes, 10556 directed edges, 128 FastRP steps
+gaussian  r=  16: 0.33961 +/- 0.00947
+gaussian  r=  32: 0.24215 +/- 0.00357
+gaussian  r=  64: 0.17271 +/- 0.00403
+gaussian  r= 128: 0.12288 +/- 0.00271
+gaussian  r= 256: 0.08842 +/- 0.00283
+gaussian  r= 512: 0.06165 +/- 0.00111
+gaussian  r=1024: 0.04341 +/- 0.00090
+gaussian  r=2048: 0.03144 +/- 0.00076
+gaussian  r=4096: 0.02197 +/- 0.00054
+gaussian  r=8192: 0.01531 +/- 0.00041
+sparse    r=  16: 0.36557 +/- 0.01436
+sparse    r=  32: 0.25144 +/- 0.00642
+sparse    r=  64: 0.17457 +/- 0.00614
+sparse    r= 128: 0.12273 +/- 0.00331
+sparse    r= 256: 0.08676 +/- 0.00113
+sparse    r= 512: 0.06187 +/- 0.00099
+sparse    r=1024: 0.04399 +/- 0.00132
+sparse    r=2048: 0.03074 +/- 0.00025
+sparse    r=4096: 0.02200 +/- 0.00058
+sparse    r=8192: 0.01561 +/- 0.00036
+gaussian log-log slope: -0.4957
+sparse log-log slope: -0.5031

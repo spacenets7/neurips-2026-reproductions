@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Njord ocean temperature forecasts</title>
+<style>
+:root{color-scheme:light;--bg:#f3f4ef;--paper:#fff;--ink:#172727;--muted:#526664;--accent:#117969;--line:#d9e4df}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+main{width:min(980px,calc(100% - 2rem));margin:clamp(2rem,6vw,5rem) auto}h1,h2,p{margin:0}h1{font-size:clamp(2.3rem,6vw,4.1rem);line-height:1.02;letter-spacing:-.055em;max-width:18ch}
+h2{font-size:1.35rem;letter-spacing:-.025em}header p{margin-top:1rem;color:var(--muted);max-width:66ch}
+.label{margin:0 0 .7rem;color:var(--accent);font-weight:700}.panel{margin:2rem 0 1rem;background:var(--paper);border:1px solid var(--line);border-radius:1rem;padding:clamp(1rem,3vw,2rem)}
+.toolbar{display:flex;flex-wrap:wrap;gap:1rem;align-items:end;justify-content:space-between}.toolbar div{display:grid;gap:.44rem}label{font-size:.88rem;color:var(--muted);font-weight:600}
+select,button{min-height:44px;font:inherit;border:1px solid var(--line);border-radius:.5rem;padding:.5rem .75rem;background:#fff;color:var(--ink)}button{font-weight:650;color:var(--accent);cursor:pointer}button:hover{background:#e8f4ee}
+.table-wrap{overflow:auto;margin-top:1.1rem}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{padding:.68rem .55rem;border-bottom:1px solid var(--line);text-align:left}thead th{font-size:.82rem;color:var(--muted)}tbody th{font-weight:650}
+.metric{min-width:6.6rem}.bar{display:block;width:var(--width);max-width:100%;height:4px;margin-top:.26rem;background:#59a790;border-radius:4px}
+.note{margin-top:.9rem;max-width:75ch;color:var(--muted);font-size:.92rem}nav{display:flex;flex-wrap:wrap;gap:.5rem 1.35rem}
+a{color:var(--accent);font-weight:650;text-underline-offset:.19em}a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #148b76;outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="label">Table 11 · Verified under the pinned observation selector</p>
+    <h1>Njord ocean temperature forecasts</h1>
+    <p>Compare the reproduced Njord surface-temperature errors with published values. Leads 1 and 3 use only the first initialization.</p>
+  </header>
+  <section class="panel" aria-labelledby="comparison">
+    <div class="toolbar">
+      <div>
+        <h2 id="comparison">Results comparison</h2>
+        <label for="view">View</label>
+        <select id="view"></select>
+      </div>
+      <button id="download" type="button">Download comparison CSV</button>
+    </div>
+    <div class="table-wrap" tabindex="0" aria-label="Scrollable comparison table">
+      <table aria-label="Results comparison"><thead id="head"></thead><tbody id="rows"></tbody></table>
+    </div>
+    <p class="note" id="note" aria-live="polite"></p>
+    <noscript>Enable JavaScript to explore the tables, or open the reproduction notes below for the original results.</noscript>
+  </section>
+  <nav aria-label="Paper and evidence">
+    <a href="https://huggingface.co/spaces/spacenets/2605.15470/blob/main/README.md">Reproduction notes and files</a>
+    <a href="https://arxiv.org/abs/2605.15470">Read the paper</a>
+    <a href="https://huggingface.co/datasets/spacenets/2605.15470-repro-trace">Agent trace</a>
+  </nav>
+</main>
+<script id="evidence" type="application/json">{"paper": "2605.15470", "views": [{"label": "All Table 11 leads", "columns": ["Lead (days)", "Recomputed Njord (°C)", "Paper Njord (°C)", "Paper GLO12 (°C)", "Valid observations"], "rows": [[1, 0.46992, 0.47, 0.491, 3508], [3, 0.51942, 0.519, 0.57, 4098], [5, 0.84443, 0.844, 0.865, 77334], [7, 0.83637, 0.836, 0.881, 78530], [10, 0.91193, 0.912, 0.961, 72461]], "bars": [1, 2, 3], "note": "The full evaluation processed 52 initializations. Leads 1 and 3 get observations only from January 3."}, {"label": "First initialization only", "columns": ["Lead (days)", "Recomputed Njord (°C)", "Paper Njord (°C)", "Paper GLO12 (°C)", "Valid observations"], "rows": [[1, 0.46992, 0.47, 0.491, 3508], [3, 0.51942, 0.519, 0.57, 4098]], "bars": [1, 2, 3], "note": "Overlapping dates go to the earliest eligible forecast."}, {"label": "52-initialization evaluation", "columns": ["Lead (days)", "Recomputed Njord (°C)", "Paper Njord (°C)", "Paper GLO12 (°C)", "Valid observations"], "rows": [[5, 0.84443, 0.844, 0.865, 77334], [7, 0.83637, 0.836, 0.881, 78530], [10, 0.91193, 0.912, 0.961, 72461]], "bars": [1, 2, 3], "note": "These leads use observations throughout the evaluation, at roughly one assigned day per lead per week."}]}</script>
+<script>
+"use strict";
+const data = JSON.parse(document.getElementById("evidence").textContent);
+const byId = id => document.getElementById(id);
+const picker = byId("view");
+data.views.forEach((view, index) => {
+  const option = document.createElement("option");
+  option.value = String(index);
+  option.textContent = view.label;
+  picker.append(option);
+});
+function active() {
+  return data.views[Number(picker.value)];
+}
+function render() {
+  const view = active();
+  const heading = document.createElement("tr");
+  for (const name of view.columns) {
+    const th = document.createElement("th");
+    th.scope = "col";
+    th.textContent = name;
+    heading.append(th);
+  }
+  byId("head").replaceChildren(heading);
+  const scale = Math.max(1e-10, ...view.rows.flatMap(row => view.bars.map(index => Number(row[index]) || 0)));
+  byId("rows").replaceChildren(...view.rows.map(row => {
+    const tr = document.createElement("tr");
+    row.forEach((value, index) => {
+      const cell = document.createElement(index === 0 ? "th" : "td");
+      if (index === 0) cell.scope = "row";
+      cell.textContent = String(value);
+      if (view.bars.includes(index) && typeof value === "number") {
+        cell.className = "metric";
+        const bar = document.createElement("span");
+        bar.className = "bar";
+        bar.setAttribute("aria-hidden", "true");
+        bar.style.setProperty("--width", (100 * Math.max(0, value) / scale) + "%");
+        cell.append(bar);
+      }
+      tr.append(cell);
+    });
+    return tr;
+  }));
+  byId("note").textContent = view.note;
+}
+picker.addEventListener("change", render);
+byId("download").addEventListener("click", () => {
+  const view = active();
+  const quote = value => '"' + String(value).replaceAll('"', '""') + '"';
+  const csv = [view.columns, ...view.rows].map(row => row.map(quote).join(",")).join("\r\n") + "\r\n";
+  const url = URL.createObjectURL(new Blob([csv], {type: "text/csv;charset=utf-8"}));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = data.paper + "-" + view.label.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + ".csv";
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+render();
+</script>
+</body>
+</html>

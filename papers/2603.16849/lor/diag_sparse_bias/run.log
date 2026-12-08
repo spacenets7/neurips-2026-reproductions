@@ -1,0 +1,58 @@
+===== validate_diag.log
+$ python fig3_sparse_bias_diag.py validate
+[2026-12-07T16:14:25+0000] pilot module sha256=7afc0c7b4ed761d9ee6ee4d09cb0f1efee0b15491d6595a144c633c1e600fd68
+[2026-12-07T16:14:25+0000] PASS  batched accumulation == Gram of concatenated R: max|diff|=2.3e-13
+[2026-12-07T16:14:25+0000] PASS  blocks partition all pairs exactly once: LCC size 6; block sizes [36, 72, 13]
+[2026-12-07T16:14:25+0000] PASS  block squared errors sum to total squared rel. error: sum=3.659134e-02 total=3.659134e-02
+[2026-12-07T16:14:25+0000] PASS  stream seeds disjoint from each other and from 0..9: S0 10000000.., S1 20000000..
+[2026-12-07T16:14:25+0000] VALIDATION PASSED
+===== run_diag.log
+# frozen diagnostic commit a6a0d9e96259ee3bde5e070503909b91ba95ebe3; python 3.12.3 torch 2.14.1+cpu pyg 2.8.1 scipy 1.18.1 numpy 2.5.4
+$ python fig3_sparse_bias_diag.py run --batch 512 --snapshots 1024 4096 8192 --out diag_sparse_bias.csv
+[2026-12-07T16:14:35+0000] pilot module sha256=7afc0c7b4ed761d9ee6ee4d09cb0f1efee0b15491d6595a144c633c1e600fd68
+[2026-12-07T16:14:43+0000] Cora N=2708, LCC=2485; filter + reference built in 6.3s; batch=512, snapshots=[1024, 4096, 8192]
+[2026-12-07T16:14:44+0000] batch 1/16 (r=512) accumulated in 0.6s
+[2026-12-07T16:14:44+0000] batch 2/16 (r=1024) accumulated in 0.6s
+[2026-12-07T16:14:45+0000] snapshot r=1024: err S0=0.8889 S1=0.8973 d01=0.3747 mean2=0.8732 bias~0.8529 (share 0.912)
+[2026-12-07T16:14:45+0000] batch 3/16 (r=1536) accumulated in 0.6s
+[2026-12-07T16:14:46+0000] batch 4/16 (r=2048) accumulated in 0.6s
+[2026-12-07T16:14:47+0000] batch 5/16 (r=2560) accumulated in 0.6s
+[2026-12-07T16:14:47+0000] batch 6/16 (r=3072) accumulated in 0.6s
+[2026-12-07T16:14:48+0000] batch 7/16 (r=3584) accumulated in 0.6s
+[2026-12-07T16:14:48+0000] batch 8/16 (r=4096) accumulated in 0.6s
+[2026-12-07T16:14:49+0000] snapshot r=4096: err S0=0.8357 S1=0.8375 d01=0.1869 mean2=0.8314 bias~0.8261 (share 0.975)
+[2026-12-07T16:14:49+0000] batch 9/16 (r=4608) accumulated in 0.6s
+[2026-12-07T16:14:50+0000] batch 10/16 (r=5120) accumulated in 0.6s
+[2026-12-07T16:14:50+0000] batch 11/16 (r=5632) accumulated in 0.6s
+[2026-12-07T16:14:51+0000] batch 12/16 (r=6144) accumulated in 0.6s
+[2026-12-07T16:14:52+0000] batch 13/16 (r=6656) accumulated in 0.6s
+[2026-12-07T16:14:52+0000] batch 14/16 (r=7168) accumulated in 0.6s
+[2026-12-07T16:14:53+0000] batch 15/16 (r=7680) accumulated in 0.6s
+[2026-12-07T16:14:53+0000] batch 16/16 (r=8192) accumulated in 0.6s
+[2026-12-07T16:14:54+0000] snapshot r=8192: err S0=0.8259 S1=0.8324 d01=0.1336 mean2=0.8265 bias~0.8238 (share 0.987)
+[2026-12-07T16:14:54+0000] decision: (a) d01 ratio 0.357 ≤ 0.5: True; (b) err ratios S0 0.929, S1 0.928 ≥ 0.75: True; (c) bias share 0.987 ≥ 0.5: True → persistent bias supported
+# exit=0 wall_seconds=20
+===== summary_diag.md
+## Relative Frobenius (÷‖A‖_F), full-Cora normalization
+| r | err S0 | err S1 | d(S0,S1) | err of 2-stream mean | bias est. | bias² share of mean err² |
+|---|---|---|---|---|---|---|
+| 1024 | 0.8889 | 0.8973 | 0.3747 | 0.8732 | 0.8529 | 0.912 |
+| 4096 | 0.8357 | 0.8375 | 0.1869 | 0.8314 | 0.8261 | 0.975 |
+| 8192 | 0.8259 | 0.8324 | 0.1336 | 0.8265 | 0.8238 | 0.987 |
+
+## Block partition: ‖R_block‖²/‖A‖²_F (share of the row's ‖R‖² in parentheses)
+| r | residual | within_lcc | cross_component | outside_component |
+|---|---|---|---|---|
+| - | reference mass ‖A_block‖² | 0.1996 | 0.7853 | 0.0151 |
+| 1024 | S0_vs_ref | 0.0327 (4.1%) | 0.3880 (49.1%) | 0.3695 (46.8%) |
+| 1024 | S1_vs_ref | 0.0335 (4.2%) | 0.3889 (48.3%) | 0.3827 (47.5%) |
+| 1024 | S0_vs_S1 | 0.0022 (1.6%) | 0.1119 (79.7%) | 0.0263 (18.8%) |
+| 1024 | bias_estimate | 0.0320 (4.4%) | 0.3325 (45.7%) | 0.3629 (49.9%) |
+| 4096 | S0_vs_ref | 0.0289 (4.1%) | 0.3354 (48.0%) | 0.3341 (47.8%) |
+| 4096 | S1_vs_ref | 0.0296 (4.2%) | 0.3384 (48.2%) | 0.3334 (47.5%) |
+| 4096 | S0_vs_S1 | 0.0008 (2.4%) | 0.0268 (76.7%) | 0.0073 (20.8%) |
+| 4096 | bias_estimate | 0.0289 (4.2%) | 0.3235 (47.4%) | 0.3301 (48.4%) |
+| 8192 | S0_vs_ref | 0.0296 (4.3%) | 0.3246 (47.6%) | 0.3280 (48.1%) |
+| 8192 | S1_vs_ref | 0.0303 (4.4%) | 0.3350 (48.3%) | 0.3276 (47.3%) |
+| 8192 | S0_vs_S1 | 0.0004 (2.3%) | 0.0136 (76.3%) | 0.0038 (21.4%) |
+| 8192 | bias_estimate | 0.0297 (4.4%) | 0.3230 (47.6%) | 0.3259 (48.0%) |

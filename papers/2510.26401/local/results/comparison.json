@@ -1,0 +1,83 @@
+{
+  "paper": "https://arxiv.org/html/2510.26401",
+  "claim_card": "https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers#2510.26401",
+  "table": 2,
+  "validated_fits": 60,
+  "outlier_fraction": 0.1,
+  "paper_rmse": {
+    "none": {
+      "MOGP": {
+        "mean": 0.12,
+        "std": 0.01
+      },
+      "R-MOGP": {
+        "mean": 0.12,
+        "std": 0.01
+      }
+    },
+    "uniform": {
+      "MOGP": {
+        "mean": 2.27,
+        "std": 0.29
+      },
+      "R-MOGP": {
+        "mean": 0.17,
+        "std": 0.02
+      }
+    },
+    "asymmetric": {
+      "MOGP": {
+        "mean": 2.18,
+        "std": 0.18
+      },
+      "R-MOGP": {
+        "mean": 0.16,
+        "std": 0.02
+      }
+    }
+  },
+  "local_rmse": {
+    "none": {
+      "MOGP": {
+        "mean": 0.12172370338486321,
+        "std": 0.013971447640620568
+      },
+      "R-MOGP": {
+        "mean": 0.1324513653375434,
+        "std": 0.020264480326546732
+      }
+    },
+    "uniform": {
+      "MOGP": {
+        "mean": 2.2268892761094836,
+        "std": 0.25539974560026835
+      },
+      "R-MOGP": {
+        "mean": 0.15240694002644767,
+        "std": 0.019196635087168085
+      }
+    },
+    "asymmetric": {
+      "MOGP": {
+        "mean": 2.255779383810455,
+        "std": 0.18068469339570772
+      },
+      "R-MOGP": {
+        "mean": 0.15348870565635436,
+        "std": 0.020220724896007333
+      }
+    }
+  },
+  "baseline_to_robust_rmse_ratio": {
+    "uniform": 14.611468977220095,
+    "asymmetric": 14.696712531154677
+  },
+  "clean_rmse_gap": 0.010727661952680184,
+  "scope": "The claim-card comparison covers MOGP and R-MOGP under the clean, uniform and asymmetric settings.",
+  "clean_paired_gap_95_percent_t_interval": [
+    -0.008232551417344431,
+    0.02968787532270482
+  ],
+  "verdict": "inconclusive for the combined claim",
+  "reason": "The outlier advantage reproduced in both scenarios. Clean R-MOGP RMSE was 0.13245, slightly above the paper's approximate one-standard-deviation upper reference of 0.13. The paired clean gap is reported separately as an exploratory comparison."
+}

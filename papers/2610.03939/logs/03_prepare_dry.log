@@ -1,0 +1,17 @@
+1 models, 16 cells under <REPRO>\03-treewalker-2610.03939\repo\experiments\artifacts
+scenario_credit/lightgbm/whatif-v1-k1-G128
+scenario_credit/lightgbm/whatif-v1-k1-G16
+scenario_credit/lightgbm/whatif-v1-k1-G4
+scenario_credit/lightgbm/whatif-v1-k1-G64
+scenario_credit/lightgbm/whatif-v1-k2-G128
+scenario_credit/lightgbm/whatif-v1-k2-G16
+scenario_credit/lightgbm/whatif-v1-k2-G4
+scenario_credit/lightgbm/whatif-v1-k2-G64
+scenario_credit/lightgbm/whatif-v1-k4-G128
+scenario_credit/lightgbm/whatif-v1-k4-G16
+scenario_credit/lightgbm/whatif-v1-k4-G4
+scenario_credit/lightgbm/whatif-v1-k4-G64
+scenario_credit/lightgbm/whatif-v1-k8-G128
+scenario_credit/lightgbm/whatif-v1-k8-G16
+scenario_credit/lightgbm/whatif-v1-k8-G4
+scenario_credit/lightgbm/whatif-v1-k8-G64

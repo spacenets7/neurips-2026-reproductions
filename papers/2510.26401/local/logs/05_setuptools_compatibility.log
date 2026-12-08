@@ -1,0 +1,8 @@
+Resolved 1 package in 650ms
+Downloading setuptools (1.1MiB)
+ Downloaded setuptools
+Prepared 1 package in 5.85s
+Uninstalled 1 package in 1.39s
+Installed 1 package in 609ms
+ - setuptools==84.2.1
+ + setuptools==80.9.0

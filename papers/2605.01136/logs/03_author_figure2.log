@@ -1,0 +1,122 @@
+Source 06032f75ce27a69efe48d44fb87df185a781a9a5, SHA-256 5b640f27a7d4560b7ff6c4d1e8aac8ede3d0a5898932ae6d568f7863a6c358a9, Python 3.11.15
+[check] SBM Fig2: starting
+[check] SBM Fig2: precomputing exact ER probabilities for 4481 edges
+[check] SBM Fig2: ER probability stats min=1.419e-04, median=2.205e-04, max=3.813e-04
+[check] SBM Fig2 target=0.18: selected c=8.000, q=14766, eps=0.364
+[check] SBM Fig2 target=0.26: selected c=8.000, q=14766, eps=0.362
+[check] SBM Fig2 target=0.36: selected c=7.687, q=14189, eps=0.361
+[check] SBM Fig2 target=0.48: selected c=5.183, q=9566, eps=0.478
+[check] SBM Fig2 target=0.60: selected c=2.991, q=5521, eps=0.578
+[check] SBM Fig2 target=0.72: selected c=2.365, q=4365, eps=0.721
+[check] SBM Fig2 target=0.18 repeat=0: eps=0.385, final_gap_one=0.005, final_gap_two=0.003
+[check] SBM Fig2 target=0.18 repeat=1: eps=0.365, final_gap_one=0.005, final_gap_two=0.003
+[check] SBM Fig2 target=0.18 repeat=2: eps=0.351, final_gap_one=0.005, final_gap_two=0.002
+[check] SBM Fig2 target=0.18 repeat=3: eps=0.394, final_gap_one=0.005, final_gap_two=0.003
+[check] SBM Fig2 target=0.18 repeat=4: eps=0.350, final_gap_one=0.005, final_gap_two=0.003
+[check] SBM Fig2 target=0.26 repeat=0: eps=0.366, final_gap_one=0.005, final_gap_two=0.003
+[check] SBM Fig2 target=0.26 repeat=1: eps=0.441, final_gap_one=0.005, final_gap_two=0.003
+[check] SBM Fig2 target=0.26 repeat=2: eps=0.405, final_gap_one=0.005, final_gap_two=0.004
+[check] SBM Fig2 target=0.26 repeat=3: eps=0.456, final_gap_one=0.004, final_gap_two=0.003
+[check] SBM Fig2 target=0.26 repeat=4: eps=0.377, final_gap_one=0.004, final_gap_two=0.004
+[check] SBM Fig2 target=0.36 repeat=0: eps=0.376, final_gap_one=0.005, final_gap_two=0.003
+[check] SBM Fig2 target=0.36 repeat=1: eps=0.429, final_gap_one=0.005, final_gap_two=0.004
+[check] SBM Fig2 target=0.36 repeat=2: eps=0.342, final_gap_one=0.005, final_gap_two=0.002
+[check] SBM Fig2 target=0.36 repeat=3: eps=0.389, final_gap_one=0.005, final_gap_two=0.003
+[check] SBM Fig2 target=0.36 repeat=4: eps=0.342, final_gap_one=0.005, final_gap_two=0.004
+[check] SBM Fig2 target=0.48 repeat=0: eps=0.534, final_gap_one=0.006, final_gap_two=0.004
+[check] SBM Fig2 target=0.48 repeat=1: eps=0.528, final_gap_one=0.005, final_gap_two=0.004
+[check] SBM Fig2 target=0.48 repeat=2: eps=0.452, final_gap_one=0.006, final_gap_two=0.002
+[check] SBM Fig2 target=0.48 repeat=3: eps=0.428, final_gap_one=0.006, final_gap_two=0.004
+[check] SBM Fig2 target=0.48 repeat=4: eps=0.425, final_gap_one=0.007, final_gap_two=0.004
+[check] SBM Fig2 target=0.60 repeat=0: eps=0.766, final_gap_one=0.008, final_gap_two=0.004
+[check] SBM Fig2 target=0.60 repeat=1: eps=0.676, final_gap_one=0.011, final_gap_two=0.005
+[check] SBM Fig2 target=0.60 repeat=2: eps=0.677, final_gap_one=0.008, final_gap_two=0.004
+[check] SBM Fig2 target=0.60 repeat=3: eps=0.752, final_gap_one=0.007, final_gap_two=0.004
+[check] SBM Fig2 target=0.60 repeat=4: eps=0.671, final_gap_one=0.007, final_gap_two=0.004
+[check] SBM Fig2 target=0.72 repeat=0: eps=0.689, final_gap_one=0.010, final_gap_two=0.006
+[check] SBM Fig2 target=0.72 repeat=1: eps=0.674, final_gap_one=0.011, final_gap_two=0.006
+[check] SBM Fig2 target=0.72 repeat=2: eps=0.689, final_gap_one=0.009, final_gap_two=0.005
+[check] SBM Fig2 target=0.72 repeat=3: eps=0.696, final_gap_one=0.010, final_gap_two=0.005
+[check] SBM Fig2 target=0.72 repeat=4: eps=0.660, final_gap_one=0.010, final_gap_two=0.006
+[check] Geometric Fig2: starting
+[check] Geometric Fig2: precomputing exact ER probabilities for 6379 edges
+[check] Geometric Fig2: ER probability stats min=8.926e-05, median=1.542e-04, max=3.135e-03
+[check] Geometric Fig2 target=0.18: selected c=8.000, q=14766, eps=0.344
+[check] Geometric Fig2 target=0.26: selected c=7.061, q=13033, eps=0.358
+[check] Geometric Fig2 target=0.36: selected c=8.000, q=14766, eps=0.372
+[check] Geometric Fig2 target=0.48: selected c=5.183, q=9566, eps=0.487
+[check] Geometric Fig2 target=0.60: selected c=2.365, q=4365, eps=0.643
+[check] Geometric Fig2 target=0.72: selected c=2.052, q=3788, eps=0.714
+[check] Geometric Fig2 target=0.18 repeat=0: eps=0.350, final_gap_one=0.003, final_gap_two=0.001
+[check] Geometric Fig2 target=0.18 repeat=1: eps=0.395, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.18 repeat=2: eps=0.373, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.18 repeat=3: eps=0.390, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.18 repeat=4: eps=0.377, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.26 repeat=0: eps=0.402, final_gap_one=0.003, final_gap_two=0.001
+[check] Geometric Fig2 target=0.26 repeat=1: eps=0.367, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.26 repeat=2: eps=0.403, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.26 repeat=3: eps=0.366, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.26 repeat=4: eps=0.430, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.36 repeat=0: eps=0.395, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.36 repeat=1: eps=0.325, final_gap_one=0.002, final_gap_two=0.002
+[check] Geometric Fig2 target=0.36 repeat=2: eps=0.425, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.36 repeat=3: eps=0.366, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.36 repeat=4: eps=0.318, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.48 repeat=0: eps=0.455, final_gap_one=0.003, final_gap_two=0.001
+[check] Geometric Fig2 target=0.48 repeat=1: eps=0.397, final_gap_one=0.003, final_gap_two=0.001
+[check] Geometric Fig2 target=0.48 repeat=2: eps=0.475, final_gap_one=0.003, final_gap_two=0.002
+[check] Geometric Fig2 target=0.48 repeat=3: eps=0.475, final_gap_one=0.003, final_gap_two=0.001
+[check] Geometric Fig2 target=0.48 repeat=4: eps=0.500, final_gap_one=0.002, final_gap_two=0.001
+[check] Geometric Fig2 target=0.60 repeat=0: eps=0.689, final_gap_one=0.004, final_gap_two=0.002
+[check] Geometric Fig2 target=0.60 repeat=1: eps=0.756, final_gap_one=0.005, final_gap_two=0.002
+[check] Geometric Fig2 target=0.60 repeat=2: eps=0.648, final_gap_one=0.004, final_gap_two=0.002
+[check] Geometric Fig2 target=0.60 repeat=3: eps=0.914, final_gap_one=0.005, final_gap_two=0.002
+[check] Geometric Fig2 target=0.60 repeat=4: eps=1.033, final_gap_one=0.005, final_gap_two=0.002
+[check] Geometric Fig2 target=0.72 repeat=0: eps=1.039, final_gap_one=0.004, final_gap_two=0.002
+[check] Geometric Fig2 target=0.72 repeat=1: eps=0.739, final_gap_one=0.005, final_gap_two=0.002
+[check] Geometric Fig2 target=0.72 repeat=2: eps=0.758, final_gap_one=0.005, final_gap_two=0.003
+[check] Geometric Fig2 target=0.72 repeat=3: eps=0.812, final_gap_one=0.005, final_gap_two=0.003
+[check] Geometric Fig2 target=0.72 repeat=4: eps=0.969, final_gap_one=0.004, final_gap_two=0.003
+{
+  "one-layer": {
+    "trajectories": 60,
+    "epochs": 100,
+    "max_initial_gap": 0.0,
+    "final_gap_min": 0.002057091614993311,
+    "final_gap_max": 0.011210845038589443,
+    "max_abs_delta_from_author_trajectory": 3.443426099813962e-15
+  },
+  "two-layer": {
+    "trajectories": 60,
+    "epochs": 100,
+    "max_initial_gap": 0.0,
+    "final_gap_min": 0.0008251990880781658,
+    "final_gap_max": 0.006308281952080799,
+    "max_abs_delta_from_author_trajectory": 2.411265631607762e-16
+  }
+}
+   family     model  target_eps  eps_emp_mean  final_gap_mean  final_gap_std  repeats
+Geometric one-layer        0.18      0.377227        0.002234       0.000192        5
+Geometric one-layer        0.26      0.393383        0.002281       0.000234        5
+Geometric one-layer        0.36      0.365504        0.002302       0.000117        5
+Geometric one-layer        0.48      0.460416        0.002801       0.000318        5
+Geometric one-layer        0.60      0.808018        0.004405       0.000383        5
+Geometric one-layer        0.72      0.863304        0.004669       0.000424        5
+Geometric two-layer        0.18      0.377227        0.001151       0.000254        5
+Geometric two-layer        0.26      0.393383        0.001070       0.000194        5
+Geometric two-layer        0.36      0.365504        0.001226       0.000440        5
+Geometric two-layer        0.48      0.460416        0.001371       0.000216        5
+Geometric two-layer        0.60      0.808018        0.001866       0.000180        5
+Geometric two-layer        0.72      0.863304        0.002604       0.000261        5
+      SBM one-layer        0.18      0.369349        0.004767       0.000230        5
+      SBM one-layer        0.26      0.409185        0.004759       0.000480        5
+      SBM one-layer        0.36      0.375567        0.004837       0.000198        5
+      SBM one-layer        0.48      0.473472        0.006108       0.000654        5
+      SBM one-layer        0.60      0.708617        0.008002       0.001559        5
+      SBM one-layer        0.72      0.681666        0.009901       0.000855        5
+      SBM two-layer        0.18      0.369349        0.002726       0.000337        5
+      SBM two-layer        0.26      0.409185        0.003311       0.000355        5
+      SBM two-layer        0.36      0.375567        0.003178       0.000830        5
+      SBM two-layer        0.48      0.473472        0.003668       0.000743        5
+      SBM two-layer        0.60      0.708617        0.004035       0.000387        5
+      SBM two-layer        0.72      0.681666        0.005478       0.000684        5

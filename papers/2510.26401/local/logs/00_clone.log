@@ -1,0 +1,31 @@
+git : Cloning into '<REPRO_ROOT>\04-rmogp-2510.26401\repo'...
+At line:14 char:5
++     git clone $r.url $repoDir 2>&1 | Tee-Object -FilePath (Join-Path  ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Cloning into 'D....26401\repo'...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+git : Note: switching to '4d5c871ed31410c3261a771c14284fe67905fcc5'.
+At line:17 char:3
++   git checkout $r.commit 2>&1 | Tee-Object -FilePath (Join-Path $logD ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Note: switching...84fe67905fcc5'.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 4d5c871 Initial public release

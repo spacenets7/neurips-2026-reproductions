@@ -1,0 +1,18 @@
+{
+  "one-layer": {
+    "trajectories": 60,
+    "epochs": 100,
+    "max_initial_gap": 0.0,
+    "final_gap_min": 0.002057091614993311,
+    "final_gap_max": 0.011210845038589443,
+    "max_abs_delta_from_author_trajectory": 3.443426099813962e-15
+  },
+  "two-layer": {
+    "trajectories": 60,
+    "epochs": 100,
+    "max_initial_gap": 0.0,
+    "final_gap_min": 0.0008251990880781658,
+    "final_gap_max": 0.006308281952080799,
+    "max_abs_delta_from_author_trajectory": 2.411265631607762e-16
+  }
+}

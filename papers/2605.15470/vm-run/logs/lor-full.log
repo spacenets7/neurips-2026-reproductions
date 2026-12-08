@@ -1,0 +1,206 @@
+Mon Dec  7 18:39:16 UTC 2026
+               total        used        free      shared  buff/cache   available
+Mem:            16Gi       1.0Gi        14Gi       620Ki       259Mi        14Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+none             35G  1.7G   33G   5% /root
+Verifying the pinned OceanBench source archive.
+oceanbench-db2b572049502766a422abc5ea3c20c56563bce4.zip: OK
+Checked 11 packages in 57ms
+Checked 185 packages in 21ms
+All installed packages are compatible
+Python 3.13.14
+Fetching 332 files:   0%|          | 0/332 [00:00<?, ?it/s]Fetching 332 files:  10%|▉         | 33/332 [00:01<00:13, 22.92it/s]Fetching 332 files:  11%|█         | 36/332 [00:01<00:12, 22.99it/s]Fetching 332 files:  12%|█▏        | 39/332 [00:02<00:27, 10.62it/s]Fetching 332 files:  12%|█▏        | 41/332 [00:03<00:43,  6.69it/s]Fetching 332 files:  13%|█▎        | 43/332 [00:04<00:41,  6.98it/s]Fetching 332 files:  14%|█▎        | 45/332 [00:05<00:56,  5.12it/s]Fetching 332 files:  14%|█▍        | 46/332 [00:05<00:57,  5.02it/s]Fetching 332 files:  15%|█▍        | 49/332 [00:06<01:06,  4.23it/s]Fetching 332 files:  15%|█▌        | 50/332 [00:06<01:10,  3.99it/s]Fetching 332 files:  16%|█▌        | 52/332 [00:06<00:55,  5.03it/s]Fetching 332 files:  16%|█▌        | 53/332 [00:07<01:14,  3.74it/s]Fetching 332 files:  16%|█▋        | 54/332 [00:07<01:22,  3.35it/s]Fetching 332 files:  17%|█▋        | 55/332 [00:07<01:15,  3.67it/s]Fetching 332 files:  17%|█▋        | 57/332 [00:08<01:15,  3.67it/s]Fetching 332 files:  17%|█▋        | 58/332 [00:08<01:16,  3.58it/s]Fetching 332 files:  18%|█▊        | 59/332 [00:09<01:21,  3.33it/s]Fetching 332 files:  18%|█▊        | 61/332 [00:09<01:14,  3.62it/s]Fetching 332 files:  19%|█▊        | 62/332 [00:10<01:28,  3.05it/s]Fetching 332 files:  19%|█▉        | 63/332 [00:10<01:17,  3.47it/s]Fetching 332 files:  20%|█▉        | 65/332 [00:10<01:15,  3.53it/s]Fetching 332 files:  20%|█▉        | 66/332 [00:11<01:19,  3.36it/s]Fetching 332 files:  20%|██        | 68/332 [00:11<01:10,  3.76it/s]Fetching 332 files:  21%|██        | 69/332 [00:11<01:14,  3.55it/s]Fetching 332 files:  21%|██        | 70/332 [00:12<01:19,  3.31it/s]Fetching 332 files:  21%|██▏       | 71/332 [00:12<01:26,  3.00it/s]Fetching 332 files:  22%|██▏       | 72/332 [00:13<01:24,  3.10it/s]Fetching 332 files:  22%|██▏       | 73/332 [00:13<01:26,  3.00it/s]Fetching 332 files:  22%|██▏       | 74/332 [00:13<01:44,  2.46it/s]Fetching 332 files:  23%|██▎       | 76/332 [00:14<01:27,  2.94it/s]Fetching 332 files:  23%|██▎       | 77/332 [00:15<01:51,  2.29it/s]Fetching 332 files:  23%|██▎       | 78/332 [00:15<01:32,  2.73it/s]Fetching 332 files:  24%|██▍       | 79/332 [00:15<01:21,  3.09it/s]Fetching 332 files:  24%|██▍       | 80/332 [00:16<01:53,  2.22it/s]Fetching 332 files:  24%|██▍       | 81/332 [00:16<01:37,  2.58it/s]Fetching 332 files:  25%|██▍       | 82/332 [00:17<01:45,  2.37it/s]Fetching 332 files:  25%|██▌       | 83/332 [00:17<01:37,  2.55it/s]Fetching 332 files:  25%|██▌       | 84/332 [00:18<01:55,  2.14it/s]Fetching 332 files:  26%|██▌       | 86/332 [00:18<01:54,  2.15it/s]Fetching 332 files:  26%|██▌       | 87/332 [00:19<01:37,  2.51it/s]Fetching 332 files:  27%|██▋       | 88/332 [00:19<01:19,  3.08it/s]Fetching 332 files:  27%|██▋       | 89/332 [00:20<01:51,  2.18it/s]Fetching 332 files:  27%|██▋       | 90/332 [00:20<01:47,  2.25it/s]Fetching 332 files:  27%|██▋       | 91/332 [00:20<01:31,  2.63it/s]Fetching 332 files:  28%|██▊       | 92/332 [00:21<01:37,  2.46it/s]Fetching 332 files:  28%|██▊       | 93/332 [00:21<01:51,  2.15it/s]Fetching 332 files:  28%|██▊       | 94/332 [00:21<01:27,  2.73it/s]Fetching 332 files:  29%|██▊       | 95/332 [00:22<01:36,  2.46it/s]Fetching 332 files:  29%|██▉       | 96/332 [00:22<01:29,  2.65it/s]Fetching 332 files:  29%|██▉       | 97/332 [00:23<01:24,  2.80it/s]Fetching 332 files:  30%|██▉       | 98/332 [00:23<01:40,  2.34it/s]Fetching 332 files:  30%|██▉       | 99/332 [00:23<01:25,  2.74it/s]Fetching 332 files:  30%|███       | 100/332 [00:24<01:22,  2.80it/s]Fetching 332 files:  30%|███       | 101/332 [00:24<01:33,  2.46it/s]Fetching 332 files:  31%|███       | 102/332 [00:25<01:32,  2.48it/s]Fetching 332 files:  31%|███       | 103/332 [00:25<01:54,  2.01it/s]Fetching 332 files:  31%|███▏      | 104/332 [00:26<01:49,  2.08it/s]Fetching 332 files:  32%|███▏      | 106/332 [00:26<01:31,  2.46it/s]Fetching 332 files:  32%|███▏      | 107/332 [00:27<01:39,  2.27it/s]Fetching 332 files:  33%|███▎      | 109/332 [00:27<01:20,  2.78it/s]Fetching 332 files:  33%|███▎      | 110/332 [00:28<01:31,  2.44it/s]Fetching 332 files:  34%|███▎      | 112/332 [00:29<01:30,  2.42it/s]Fetching 332 files:  34%|███▍      | 113/332 [00:29<01:27,  2.51it/s]Fetching 332 files:  34%|███▍      | 114/332 [00:29<01:14,  2.92it/s]Fetching 332 files:  35%|███▍      | 115/332 [00:30<01:32,  2.35it/s]Fetching 332 files:  35%|███▍      | 116/332 [00:30<01:29,  2.42it/s]Fetching 332 files:  36%|███▌      | 118/332 [00:32<01:40,  2.13it/s]Fetching 332 files:  36%|███▌      | 120/332 [00:32<01:06,  3.18it/s]Fetching 332 files:  36%|███▋      | 121/332 [00:33<01:41,  2.07it/s]Fetching 332 files:  37%|███▋      | 123/332 [00:33<01:28,  2.36it/s]Fetching 332 files:  37%|███▋      | 124/332 [00:34<01:29,  2.32it/s]Fetching 332 files:  38%|███▊      | 126/332 [00:35<01:19,  2.58it/s]Fetching 332 files:  38%|███▊      | 127/332 [00:35<01:17,  2.64it/s]Fetching 332 files:  39%|███▊      | 128/332 [00:35<01:06,  3.08it/s]Fetching 332 files:  39%|███▉      | 129/332 [00:36<01:19,  2.54it/s]Fetching 332 files:  39%|███▉      | 130/332 [00:36<01:22,  2.43it/s]Fetching 332 files:  40%|███▉      | 132/332 [00:37<01:22,  2.44it/s]Fetching 332 files:  40%|████      | 133/332 [00:37<01:23,  2.38it/s]Fetching 332 files:  41%|████      | 135/332 [00:38<01:16,  2.57it/s]Fetching 332 files:  41%|████▏     | 137/332 [00:38<01:01,  3.18it/s]Fetching 332 files:  42%|████▏     | 139/332 [00:39<01:02,  3.07it/s]Fetching 332 files:  42%|████▏     | 140/332 [00:39<00:55,  3.44it/s]Fetching 332 files:  42%|████▏     | 141/332 [00:39<00:51,  3.71it/s]Fetching 332 files:  43%|████▎     | 142/332 [00:40<00:46,  4.09it/s]Fetching 332 files:  43%|████▎     | 143/332 [00:40<01:01,  3.06it/s]Fetching 332 files:  43%|████▎     | 144/332 [00:40<00:54,  3.47it/s]Fetching 332 files:  44%|████▎     | 145/332 [00:40<00:46,  4.03it/s]Fetching 332 files:  44%|████▍     | 146/332 [00:41<00:59,  3.14it/s]Fetching 332 files:  44%|████▍     | 147/332 [00:41<00:59,  3.11it/s]Fetching 332 files:  45%|████▍     | 148/332 [00:41<00:49,  3.69it/s]Fetching 332 files:  45%|████▍     | 149/332 [00:42<00:42,  4.32it/s]Fetching 332 files:  45%|████▌     | 150/332 [00:42<01:10,  2.59it/s]Fetching 332 files:  45%|████▌     | 151/332 [00:42<00:55,  3.26it/s]Fetching 332 files:  46%|████▌     | 153/332 [00:43<00:40,  4.45it/s]Fetching 332 files:  46%|████▋     | 154/332 [00:43<01:00,  2.93it/s]Fetching 332 files:  47%|████▋     | 155/332 [00:44<00:52,  3.34it/s]Fetching 332 files:  47%|████▋     | 156/332 [00:44<00:43,  4.07it/s]Fetching 332 files:  47%|████▋     | 157/332 [00:44<00:43,  3.99it/s]Fetching 332 files:  48%|████▊     | 158/332 [00:45<01:00,  2.87it/s]Fetching 332 files:  48%|████▊     | 159/332 [00:45<00:56,  3.04it/s]Fetching 332 files:  48%|████▊     | 161/332 [00:45<00:35,  4.80it/s]Fetching 332 files:  49%|████▉     | 162/332 [00:46<01:11,  2.37it/s]Fetching 332 files:  50%|█████     | 166/332 [00:47<01:00,  2.77it/s]Fetching 332 files:  51%|█████     | 170/332 [00:48<00:53,  3.05it/s]Fetching 332 files:  52%|█████▏    | 173/332 [00:50<00:54,  2.93it/s]Fetching 332 files:  53%|█████▎    | 176/332 [00:50<00:45,  3.41it/s]Fetching 332 files:  53%|█████▎    | 177/332 [00:51<00:51,  3.02it/s]Fetching 332 files:  54%|█████▍    | 179/332 [00:51<00:38,  3.92it/s]Fetching 332 files:  54%|█████▍    | 180/332 [00:51<00:45,  3.35it/s]Fetching 332 files:  55%|█████▍    | 181/332 [00:52<00:51,  2.93it/s]Fetching 332 files:  55%|█████▌    | 184/332 [00:53<00:41,  3.53it/s]Fetching 332 files:  56%|█████▌    | 185/332 [00:53<00:46,  3.15it/s]Fetching 332 files:  56%|█████▌    | 186/332 [00:54<00:55,  2.65it/s]Fetching 332 files:  57%|█████▋    | 188/332 [00:54<00:45,  3.14it/s]Fetching 332 files:  57%|█████▋    | 189/332 [00:54<00:39,  3.64it/s]Fetching 332 files:  57%|█████▋    | 190/332 [00:55<00:51,  2.75it/s]Fetching 332 files:  58%|█████▊    | 192/332 [00:55<00:39,  3.57it/s]Fetching 332 files:  58%|█████▊    | 194/332 [00:56<00:44,  3.10it/s]Fetching 332 files:  59%|█████▊    | 195/332 [00:56<00:39,  3.48it/s]Fetching 332 files:  59%|█████▉    | 196/332 [00:56<00:39,  3.48it/s]Fetching 332 files:  59%|█████▉    | 197/332 [00:57<00:44,  3.05it/s]Fetching 332 files:  60%|█████▉    | 198/332 [00:57<00:40,  3.30it/s]Fetching 332 files:  60%|█████▉    | 199/332 [00:57<00:35,  3.77it/s]Fetching 332 files:  60%|██████    | 200/332 [00:57<00:33,  3.94it/s]Fetching 332 files:  61%|██████    | 201/332 [00:58<00:48,  2.68it/s]Fetching 332 files:  61%|██████    | 203/332 [00:58<00:31,  4.05it/s]Fetching 332 files:  61%|██████▏   | 204/332 [00:58<00:30,  4.21it/s]Fetching 332 files:  62%|██████▏   | 205/332 [00:59<00:44,  2.85it/s]Fetching 332 files:  62%|██████▏   | 206/332 [00:59<00:35,  3.50it/s]Fetching 332 files:  63%|██████▎   | 208/332 [01:00<00:30,  4.07it/s]Fetching 332 files:  63%|██████▎   | 209/332 [01:00<00:42,  2.89it/s]Fetching 332 files:  64%|██████▎   | 211/332 [01:00<00:27,  4.37it/s]Fetching 332 files:  64%|██████▍   | 212/332 [01:01<00:29,  4.08it/s]Fetching 332 files:  64%|██████▍   | 213/332 [01:01<00:39,  3.00it/s]Fetching 332 files:  65%|██████▍   | 215/332 [01:02<00:28,  4.05it/s]Fetching 332 files:  65%|██████▌   | 216/332 [01:02<00:27,  4.16it/s]Fetching 332 files:  65%|██████▌   | 217/332 [01:03<00:41,  2.79it/s]Fetching 332 files:  66%|██████▌   | 219/332 [01:03<00:30,  3.73it/s]Fetching 332 files:  66%|██████▋   | 220/332 [01:03<00:27,  4.12it/s]Fetching 332 files:  67%|██████▋   | 221/332 [01:04<00:41,  2.67it/s]Fetching 332 files:  67%|██████▋   | 224/332 [01:04<00:26,  4.07it/s]Fetching 332 files:  68%|██████▊   | 225/332 [01:05<00:38,  2.81it/s]Fetching 332 files:  68%|██████▊   | 227/332 [01:05<00:29,  3.59it/s]Fetching 332 files:  69%|██████▊   | 228/332 [01:06<00:40,  2.59it/s]Fetching 332 files:  69%|██████▉   | 229/332 [01:06<00:33,  3.11it/s]Fetching 332 files:  69%|██████▉   | 230/332 [01:06<00:29,  3.41it/s]Fetching 332 files:  70%|██████▉   | 231/332 [01:07<00:42,  2.38it/s]Fetching 332 files:  70%|███████   | 233/332 [01:08<00:34,  2.91it/s]Fetching 332 files:  70%|███████   | 234/332 [01:08<00:41,  2.34it/s]Fetching 332 files:  71%|███████   | 236/332 [01:09<00:34,  2.76it/s]Fetching 332 files:  71%|███████▏  | 237/332 [01:09<00:36,  2.61it/s]Fetching 332 files:  72%|███████▏  | 238/332 [01:09<00:30,  3.05it/s]Fetching 332 files:  72%|███████▏  | 239/332 [01:10<00:27,  3.42it/s]Fetching 332 files:  72%|███████▏  | 240/332 [01:10<00:27,  3.38it/s]Fetching 332 files:  73%|███████▎  | 241/332 [01:10<00:29,  3.09it/s]Fetching 332 files:  73%|███████▎  | 242/332 [01:11<00:30,  2.91it/s]Fetching 332 files:  73%|███████▎  | 244/332 [01:11<00:20,  4.32it/s]Fetching 332 files:  74%|███████▍  | 245/332 [01:11<00:27,  3.20it/s]Fetching 332 files:  74%|███████▍  | 246/332 [01:12<00:27,  3.18it/s]Fetching 332 files:  75%|███████▍  | 248/332 [01:12<00:18,  4.65it/s]Fetching 332 files:  75%|███████▌  | 249/332 [01:13<00:25,  3.21it/s]Fetching 332 files:  75%|███████▌  | 250/332 [01:13<00:26,  3.08it/s]Fetching 332 files:  76%|███████▌  | 252/332 [01:13<00:21,  3.77it/s]Fetching 332 files:  76%|███████▌  | 253/332 [01:14<00:23,  3.29it/s]Fetching 332 files:  77%|███████▋  | 254/332 [01:14<00:25,  3.08it/s]Fetching 332 files:  77%|███████▋  | 256/332 [01:15<00:20,  3.62it/s]Fetching 332 files:  77%|███████▋  | 257/332 [01:15<00:24,  3.01it/s]Fetching 332 files:  78%|███████▊  | 258/332 [01:15<00:23,  3.15it/s]Fetching 332 files:  78%|███████▊  | 259/332 [01:16<00:23,  3.08it/s]Fetching 332 files:  79%|███████▊  | 261/332 [01:16<00:20,  3.47it/s]Fetching 332 files:  79%|███████▉  | 262/332 [01:17<00:21,  3.26it/s]Fetching 332 files:  80%|███████▉  | 264/332 [01:17<00:18,  3.64it/s]Fetching 332 files:  80%|███████▉  | 265/332 [01:17<00:18,  3.60it/s]Fetching 332 files:  80%|████████  | 266/332 [01:18<00:19,  3.43it/s]Fetching 332 files:  80%|████████  | 267/332 [01:18<00:17,  3.78it/s]Fetching 332 files:  81%|████████  | 268/332 [01:19<00:25,  2.54it/s]Fetching 332 files:  81%|████████  | 269/332 [01:19<00:20,  3.13it/s]Fetching 332 files:  81%|████████▏ | 270/332 [01:19<00:18,  3.44it/s]Fetching 332 files:  82%|████████▏ | 272/332 [01:20<00:22,  2.67it/s]Fetching 332 files:  83%|████████▎ | 275/332 [01:20<00:12,  4.45it/s]Fetching 332 files:  83%|████████▎ | 276/332 [01:21<00:20,  2.71it/s]Fetching 332 files:  83%|████████▎ | 277/332 [01:21<00:17,  3.20it/s]Fetching 332 files:  84%|████████▎ | 278/332 [01:21<00:14,  3.73it/s]Fetching 332 files:  84%|████████▍ | 279/332 [01:22<00:15,  3.46it/s]Fetching 332 files:  84%|████████▍ | 280/332 [01:22<00:18,  2.81it/s]Fetching 332 files:  85%|████████▍ | 281/332 [01:22<00:15,  3.28it/s]Fetching 332 files:  85%|████████▌ | 283/332 [01:23<00:14,  3.35it/s]Fetching 332 files:  86%|████████▌ | 284/332 [01:23<00:14,  3.27it/s]Fetching 332 files:  86%|████████▌ | 285/332 [01:23<00:13,  3.57it/s]Fetching 332 files:  86%|████████▋ | 287/332 [01:24<00:13,  3.41it/s]Fetching 332 files:  87%|████████▋ | 288/332 [01:24<00:12,  3.43it/s]Fetching 332 files:  87%|████████▋ | 289/332 [01:25<00:11,  3.61it/s]Fetching 332 files:  88%|████████▊ | 291/332 [01:25<00:12,  3.27it/s]Fetching 332 files:  88%|████████▊ | 292/332 [01:26<00:12,  3.09it/s]Fetching 332 files:  89%|████████▊ | 294/332 [01:26<00:09,  3.97it/s]Fetching 332 files:  89%|████████▉ | 295/332 [01:26<00:10,  3.65it/s]Fetching 332 files:  89%|████████▉ | 296/332 [01:27<00:12,  2.96it/s]Fetching 332 files:  89%|████████▉ | 297/332 [01:27<00:09,  3.55it/s]Fetching 332 files:  90%|█████████ | 299/332 [01:27<00:08,  4.04it/s]Fetching 332 files:  90%|█████████ | 300/332 [01:28<00:11,  2.83it/s]Fetching 332 files:  91%|█████████ | 302/332 [01:28<00:07,  3.95it/s]Fetching 332 files:  91%|█████████▏| 303/332 [01:29<00:11,  2.47it/s]Fetching 332 files:  92%|█████████▏| 306/332 [01:29<00:06,  4.08it/s]Fetching 332 files:  92%|█████████▏| 307/332 [01:30<00:09,  2.66it/s]Fetching 332 files:  93%|█████████▎| 310/332 [01:31<00:05,  4.09it/s]Fetching 332 files:  94%|█████████▎| 311/332 [01:32<00:07,  2.76it/s]Fetching 332 files:  95%|█████████▍| 314/332 [01:32<00:04,  3.85it/s]Fetching 332 files:  95%|█████████▍| 315/332 [01:33<00:06,  2.72it/s]Fetching 332 files:  95%|█████████▌| 316/332 [01:33<00:05,  3.12it/s]Fetching 332 files:  96%|█████████▌| 318/332 [01:33<00:03,  4.28it/s]Fetching 332 files:  96%|█████████▌| 319/332 [01:34<00:04,  2.89it/s]Fetching 332 files:  97%|█████████▋| 321/332 [01:34<00:02,  4.13it/s]Fetching 332 files:  97%|█████████▋| 322/332 [01:34<00:02,  4.49it/s]Fetching 332 files:  97%|█████████▋| 323/332 [01:35<00:03,  2.86it/s]Fetching 332 files:  98%|█████████▊| 324/332 [01:35<00:02,  3.38it/s]Fetching 332 files:  98%|█████████▊| 325/332 [01:35<00:01,  3.94it/s]Fetching 332 files:  98%|█████████▊| 327/332 [01:36<00:01,  2.76it/s]Fetching 332 files:  99%|█████████▉| 329/332 [01:36<00:00,  3.56it/s]Fetching 332 files:  99%|█████████▉| 330/332 [01:37<00:00,  3.99it/s]Fetching 332 files: 100%|█████████▉| 331/332 [01:37<00:00,  2.98it/s]Fetching 332 files: 100%|██████████| 332/332 [01:37<00:00,  3.54it/s]Fetching 332 files: 100%|██████████| 332/332 [01:37<00:00,  3.39it/s]
+[32m✓ Downloaded[0m
+  path: <LOR_HOME>/njord/data
+Scoring 52 initialization weeks in batches of 4 days from https://s3.waw3-1.cloudferro.com/oceanbench-bucket/public/observations2024
+20240103-20240106: reading and scoring
+20240103-20240106: saved 499,860 matched observations
+20240107-20240110: reading and scoring
+20240107-20240110: saved 674,502 matched observations
+20240111-20240114: reading and scoring
+20240111-20240114: saved 648,805 matched observations
+20240115-20240118: reading and scoring
+20240115-20240118: saved 696,329 matched observations
+20240119-20240122: reading and scoring
+20240119-20240122: saved 638,952 matched observations
+20240123-20240126: reading and scoring
+20240123-20240126: saved 656,068 matched observations
+20240127-20240130: reading and scoring
+20240127-20240130: saved 678,623 matched observations
+20240131-20240203: reading and scoring
+20240131-20240203: saved 506,525 matched observations
+20240204-20240207: reading and scoring
+20240204-20240207: saved 477,451 matched observations
+20240208-20240211: reading and scoring
+20240208-20240211: saved 460,693 matched observations
+20240212-20240215: reading and scoring
+20240212-20240215: saved 478,497 matched observations
+20240216-20240219: reading and scoring
+20240216-20240219: saved 475,123 matched observations
+20240220-20240223: reading and scoring
+20240220-20240223: saved 573,910 matched observations
+20240224-20240227: reading and scoring
+20240224-20240227: saved 601,113 matched observations
+20240228-20240302: reading and scoring
+20240228-20240302: saved 458,463 matched observations
+20240303-20240306: reading and scoring
+20240303-20240306: saved 461,644 matched observations
+20240307-20240310: reading and scoring
+20240307-20240310: saved 458,225 matched observations
+20240311-20240314: reading and scoring
+20240311-20240314: saved 439,259 matched observations
+20240315-20240318: reading and scoring
+20240315-20240318: saved 476,906 matched observations
+20240319-20240322: reading and scoring
+20240319-20240322: saved 456,400 matched observations
+20240323-20240326: reading and scoring
+20240323-20240326: saved 451,521 matched observations
+20240327-20240330: reading and scoring
+20240327-20240330: saved 488,916 matched observations
+20240331-20240403: reading and scoring
+20240331-20240403: saved 457,650 matched observations
+20240404-20240407: reading and scoring
+20240404-20240407: saved 498,691 matched observations
+20240408-20240411: reading and scoring
+20240408-20240411: saved 465,715 matched observations
+20240412-20240415: reading and scoring
+20240412-20240415: saved 451,556 matched observations
+20240416-20240419: reading and scoring
+20240416-20240419: saved 481,337 matched observations
+20240420-20240423: reading and scoring
+20240420-20240423: saved 450,703 matched observations
+20240424-20240427: reading and scoring
+20240424-20240427: saved 491,606 matched observations
+20240428-20240501: reading and scoring
+20240428-20240501: saved 472,235 matched observations
+20240502-20240505: reading and scoring
+20240502-20240505: saved 466,467 matched observations
+20240506-20240509: reading and scoring
+20240506-20240509: saved 480,358 matched observations
+20240510-20240513: reading and scoring
+20240510-20240513: saved 458,290 matched observations
+20240514-20240517: reading and scoring
+20240514-20240517: saved 493,020 matched observations
+20240518-20240521: reading and scoring
+20240518-20240521: saved 461,032 matched observations
+20240522-20240525: reading and scoring
+20240522-20240525: saved 463,825 matched observations
+20240526-20240529: reading and scoring
+20240526-20240529: saved 482,034 matched observations
+20240530-20240602: reading and scoring
+20240530-20240602: saved 457,329 matched observations
+20240603-20240606: reading and scoring
+20240603-20240606: saved 487,721 matched observations
+20240607-20240610: reading and scoring
+20240607-20240610: saved 446,171 matched observations
+20240611-20240614: reading and scoring
+20240611-20240614: saved 475,053 matched observations
+20240615-20240618: reading and scoring
+20240615-20240618: saved 488,504 matched observations
+20240619-20240622: reading and scoring
+20240619-20240622: saved 458,319 matched observations
+20240623-20240626: reading and scoring
+20240623-20240626: saved 479,567 matched observations
+20240627-20240630: reading and scoring
+20240627-20240630: saved 459,108 matched observations
+20240701-20240704: reading and scoring
+20240701-20240704: saved 466,865 matched observations
+20240705-20240708: reading and scoring
+20240705-20240708: saved 491,565 matched observations
+20240709-20240712: reading and scoring
+20240709-20240712: saved 462,200 matched observations
+20240713-20240716: reading and scoring
+20240713-20240716: saved 492,210 matched observations
+20240717-20240720: reading and scoring
+20240717-20240720: saved 461,628 matched observations
+20240721-20240724: reading and scoring
+20240721-20240724: saved 451,268 matched observations
+20240725-20240728: reading and scoring
+20240725-20240728: saved 496,116 matched observations
+20240729-20240801: reading and scoring
+20240729-20240801: saved 448,468 matched observations
+20240802-20240805: reading and scoring
+20240802-20240805: saved 479,458 matched observations
+20240806-20240809: reading and scoring
+20240806-20240809: saved 462,736 matched observations
+20240810-20240813: reading and scoring
+20240810-20240813: saved 474,138 matched observations
+20240814-20240817: reading and scoring
+20240814-20240817: saved 523,286 matched observations
+20240818-20240821: reading and scoring
+20240818-20240821: saved 478,655 matched observations
+20240822-20240825: reading and scoring
+20240822-20240825: saved 502,640 matched observations
+20240826-20240829: reading and scoring
+20240826-20240829: saved 484,159 matched observations
+20240830-20240902: reading and scoring
+20240830-20240902: saved 490,105 matched observations
+20240903-20240906: reading and scoring
+20240903-20240906: saved 499,740 matched observations
+20240907-20240910: reading and scoring
+20240907-20240910: saved 440,161 matched observations
+20240911-20240914: reading and scoring
+20240911-20240914: saved 454,452 matched observations
+20240915-20240918: reading and scoring
+20240915-20240918: saved 456,407 matched observations
+20240919-20240922: reading and scoring
+20240919-20240922: saved 442,906 matched observations
+20240923-20240926: reading and scoring
+20240923-20240926: saved 479,629 matched observations
+20240927-20240930: reading and scoring
+20240927-20240930: saved 446,904 matched observations
+20241001-20241004: reading and scoring
+20241001-20241004: saved 468,615 matched observations
+20241005-20241008: reading and scoring
+20241005-20241008: saved 466,007 matched observations
+20241009-20241012: reading and scoring
+20241009-20241012: saved 449,320 matched observations
+20241013-20241016: reading and scoring
+20241013-20241016: saved 474,307 matched observations
+20241017-20241020: reading and scoring
+20241017-20241020: saved 458,247 matched observations
+20241021-20241024: reading and scoring
+20241021-20241024: saved 468,636 matched observations
+20241025-20241028: reading and scoring
+20241025-20241028: saved 467,401 matched observations
+20241029-20241101: reading and scoring
+20241029-20241101: saved 447,402 matched observations
+20241102-20241105: reading and scoring
+20241102-20241105: saved 465,553 matched observations
+20241106-20241109: reading and scoring
+20241106-20241109: saved 457,542 matched observations
+20241110-20241113: reading and scoring
+20241110-20241113: saved 451,715 matched observations
+20241114-20241117: reading and scoring
+20241114-20241117: saved 475,152 matched observations
+20241118-20241121: reading and scoring
+20241118-20241121: saved 465,284 matched observations
+20241122-20241125: reading and scoring
+20241122-20241125: saved 493,140 matched observations
+20241126-20241129: reading and scoring
+20241126-20241129: saved 501,937 matched observations
+20241130-20241203: reading and scoring
+20241130-20241203: saved 490,048 matched observations
+20241204-20241207: reading and scoring
+20241204-20241207: saved 502,697 matched observations
+20241208-20241211: reading and scoring
+20241208-20241211: saved 478,464 matched observations
+20241212-20241215: reading and scoring
+20241212-20241215: saved 472,601 matched observations
+20241216-20241219: reading and scoring
+20241216-20241219: saved 498,031 matched observations
+20241220-20241223: reading and scoring
+20241220-20241223: saved 472,171 matched observations
+20241224-20241227: reading and scoring
+20241224-20241227: saved 502,466 matched observations
+20241228-20241231: reading and scoring
+20241228-20241231: saved 485,037 matched observations
+20250101-20250104: reading and scoring
+20250101-20250104: saved 455,442 matched observations
+ lead_day  reproduced_njord_c  valid_observations  paper_njord_c  paper_glo12_c  njord_is_lower
+        1            0.469916                3508          0.470          0.491            True
+        3            0.519422                4098          0.519          0.570            True
+        5            0.844434               77334          0.844          0.865            True
+        7            0.836366               78530          0.836          0.881            True
+       10            0.911931               72461          0.912          0.961            True

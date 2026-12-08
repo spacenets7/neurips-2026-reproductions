@@ -1,0 +1,8 @@
+OceanBench observations source: https://s3.waw3-1.cloudferro.com/oceanbench-bucket/public/observations2024
+Initialization weeks: 1. Opening OceanBench observations.
+ lead_day  reproduced_njord_c
+        1            0.469916
+        3            0.519422
+        5            0.548136
+        7            0.642331
+       10            0.600600

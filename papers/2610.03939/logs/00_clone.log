@@ -1,0 +1,295 @@
+git : Cloning into '<REPRO>\03-treewalker-2610.03939\repo'...
+At line:14 char:5
++     git clone $r.url $repoDir 2>&1 | Tee-Object -FilePath (Join-Path  ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Cloning into 'D....03939\repo'...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Updating files:  12% (117/951)
+Updating files:  12% (123/951)
+Updating files:  13% (124/951)
+Updating files:  14% (134/951)
+Updating files:  14% (141/951)
+Updating files:  15% (143/951)
+Updating files:  16% (153/951)
+Updating files:  17% (162/951)
+Updating files:  17% (167/951)
+Updating files:  18% (172/951)
+Updating files:  19% (181/951)
+Updating files:  20% (191/951)
+Updating files:  20% (197/951)
+Updating files:  21% (200/951)
+Updating files:  22% (210/951)
+Updating files:  23% (219/951)
+Updating files:  24% (229/951)
+Updating files:  25% (238/951)
+Updating files:  26% (248/951)
+Updating files:  27% (257/951)
+Updating files:  28% (267/951)
+Updating files:  29% (276/951)
+Updating files:  30% (286/951)
+Updating files:  31% (295/951)
+Updating files:  32% (305/951)
+Updating files:  33% (314/951)
+Updating files:  34% (324/951)
+Updating files:  35% (333/951)
+Updating files:  36% (343/951)
+Updating files:  37% (352/951)
+Updating files:  38% (362/951)
+Updating files:  39% (371/951)
+Updating files:  40% (381/951)
+Updating files:  41% (390/951)
+Updating files:  42% (400/951)
+Updating files:  43% (409/951)
+Updating files:  44% (419/951)
+Updating files:  45% (428/951)
+Updating files:  45% (432/951)
+Updating files:  46% (438/951)
+Updating files:  47% (447/951)
+Updating files:  48% (457/951)
+Updating files:  49% (466/951)
+Updating files:  50% (476/951)
+Updating files:  51% (486/951)
+Updating files:  52% (495/951)
+Updating files:  53% (505/951)
+Updating files:  54% (514/951)
+Updating files:  55% (524/951)
+Updating files:  56% (533/951)
+Updating files:  57% (543/951)
+Updating files:  58% (552/951)
+Updating files:  59% (562/951)
+Updating files:  60% (571/951)
+Updating files:  61% (581/951)
+Updating files:  62% (590/951)
+Updating files:  62% (595/951)
+Updating files:  63% (600/951)
+Updating files:  64% (609/951)
+Updating files:  65% (619/951)
+Updating files:  66% (628/951)
+Updating files:  67% (638/951)
+Updating files:  68% (647/951)
+Updating files:  69% (657/951)
+Updating files:  70% (666/951)
+Updating files:  71% (676/951)
+Updating files:  72% (685/951)
+Updating files:  73% (695/951)
+Updating files:  74% (704/951)
+Updating files:  75% (714/951)
+Updating files:  76% (723/951)
+Updating files:  77% (733/951)
+Updating files:  78% (742/951)
+Updating files:  79% (752/951)
+Updating files:  80% (761/951)
+Updating files:  81% (771/951)
+Updating files:  82% (780/951)
+Updating files:  83% (790/951)
+Updating files:  84% (799/951)
+Updating files:  85% (809/951)
+Updating files:  86% (818/951)
+Updating files:  87% (828/951)
+Updating files:  88% (837/951)
+Updating files:  89% (847/951)
+Updating files:  90% (856/951)
+Updating files:  91% (866/951)
+Updating files:  92% (875/951)
+Updating files:  93% (885/951)
+Updating files:  94% (894/951)
+Updating files:  95% (904/951)
+Updating files:  96% (913/951)
+Updating files:  97% (923/951)
+Updating files:  98% (932/951)
+Updating files:  99% (942/951)
+Updating files: 100% (951/951)
+Updating files: 100% (951/951), done.
+Filtering content:   0% (2/454)
+Filtering content:   0% (3/454)
+Filtering content:   0% (4/454), 44.30 MiB | 11.12 MiB/s
+Filtering content:   1% (5/454), 44.30 MiB | 11.12 MiB/s
+Filtering content:   1% (6/454), 76.62 MiB | 15.69 MiB/s
+Filtering content:   1% (7/454), 79.70 MiB | 5.36 MiB/s 
+Filtering content:   1% (9/454), 84.80 MiB | 4.37 MiB/s
+Filtering content:   2% (10/454), 96.72 MiB | 4.40 MiB/s
+Filtering content:   2% (12/454), 96.72 MiB | 4.40 MiB/s
+Filtering content:   2% (13/454), 108.99 MiB | 4.42 MiB/s
+Filtering content:   3% (14/454), 110.62 MiB | 4.02 MiB/s
+Filtering content:   3% (16/454), 110.62 MiB | 4.02 MiB/s
+Filtering content:   3% (17/454), 115.72 MiB | 3.95 MiB/s
+Filtering content:   4% (19/454), 117.17 MiB | 3.62 MiB/s
+Filtering content:   4% (22/454), 117.17 MiB | 3.62 MiB/s
+Filtering content:   5% (23/454), 136.10 MiB | 3.44 MiB/s
+Filtering content:   6% (28/454), 234.72 MiB | 6.09 MiB/s
+Filtering content:   6% (29/454), 234.72 MiB | 6.09 MiB/s
+Filtering content:   7% (32/454), 264.21 MiB | 9.74 MiB/s
+Filtering content:   8% (37/454), 266.11 MiB | 11.57 MiB/s
+Filtering content:   8% (38/454), 266.11 MiB | 11.57 MiB/s
+Filtering content:   9% (41/454), 330.12 MiB | 16.83 MiB/s
+Filtering content:   9% (43/454), 330.12 MiB | 16.83 MiB/s
+Filtering content:  10% (46/454), 331.43 MiB | 18.49 MiB/s
+Filtering content:  10% (48/454), 331.43 MiB | 18.49 MiB/s
+Filtering content:  11% (50/454), 332.22 MiB | 21.84 MiB/s
+Filtering content:  12% (55/454), 332.94 MiB | 23.57 MiB/s
+Filtering content:  12% (56/454), 332.94 MiB | 23.57 MiB/s
+Filtering content:  13% (60/454), 332.94 MiB | 23.57 MiB/s
+Filtering content:  14% (64/454), 332.94 MiB | 23.57 MiB/s
+Filtering content:  15% (69/454), 333.92 MiB | 30.20 MiB/s
+Filtering content:  16% (73/454), 333.92 MiB | 30.20 MiB/s
+Filtering content:  16% (76/454), 333.92 MiB | 30.20 MiB/s
+Filtering content:  17% (78/454), 334.47 MiB | 29.46 MiB/s
+Filtering content:  18% (82/454), 334.47 MiB | 29.46 MiB/s
+Filtering content:  19% (87/454), 334.74 MiB | 14.80 MiB/s
+Filtering content:  20% (91/454), 334.74 MiB | 14.80 MiB/s
+Filtering content:  21% (96/454), 334.74 MiB | 14.80 MiB/s
+Filtering content:  22% (100/454), 334.74 MiB | 14.80 MiB/s
+Filtering content:  23% (105/454), 334.74 MiB | 14.80 MiB/s
+Filtering content:  24% (109/454), 334.74 MiB | 14.80 MiB/s
+Filtering content:  25% (114/454), 335.13 MiB | 11.60 MiB/s
+Filtering content:  26% (119/454), 335.13 MiB | 11.60 MiB/s
+Filtering content:  27% (123/454), 335.13 MiB | 11.60 MiB/s
+Filtering content:  28% (128/454), 335.13 MiB | 11.60 MiB/s
+Filtering content:  29% (132/454), 335.13 MiB | 11.60 MiB/s
+Filtering content:  30% (137/454), 335.13 MiB | 11.60 MiB/s
+Filtering content:  31% (141/454), 335.13 MiB | 11.60 MiB/s
+Filtering content:  32% (146/454), 335.53 MiB | 11.52 MiB/s
+Filtering content:  32% (149/454), 335.53 MiB | 11.52 MiB/s
+Filtering content:  33% (150/454), 335.53 MiB | 11.52 MiB/s
+Filtering content:  34% (155/454), 335.61 MiB | 955.00 KiB/s
+Filtering content:  35% (159/454), 335.61 MiB | 955.00 KiB/s
+Filtering content:  36% (164/454), 335.61 MiB | 955.00 KiB/s
+Filtering content:  37% (168/454), 335.61 MiB | 955.00 KiB/s
+Filtering content:  38% (173/454), 335.61 MiB | 955.00 KiB/s
+Filtering content:  39% (178/454), 335.61 MiB | 955.00 KiB/s
+Filtering content:  40% (182/454), 335.72 MiB | 789.00 KiB/s
+Filtering content:  40% (185/454), 335.72 MiB | 789.00 KiB/s
+Filtering content:  41% (187/454), 335.72 MiB | 789.00 KiB/s
+git : Cloning into '<REPRO>\03-treewalker-2610.03939\repo'...
+At line:14 char:5
++     git clone $r.url $repoDir 2>&1 | Tee-Object -FilePath (Join-Path  ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Cloning into 'D....03939\repo'...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Updating files:  12% (117/951)
+Updating files:  13% (124/951)
+Updating files:  14% (134/951)
+Updating files:  15% (143/951)
+Updating files:  16% (153/951)
+Updating files:  17% (162/951)
+Updating files:  18% (172/951)
+Updating files:  19% (181/951)
+Updating files:  20% (191/951)
+Updating files:  21% (200/951)
+Updating files:  22% (210/951)
+Updating files:  23% (219/951)
+Updating files:  24% (229/951)
+Updating files:  25% (238/951)
+Updating files:  26% (248/951)
+Updating files:  27% (257/951)
+Updating files:  28% (267/951)
+Updating files:  29% (276/951)
+Updating files:  30% (286/951)
+Updating files:  31% (295/951)
+Updating files:  32% (305/951)
+Updating files:  33% (314/951)
+Updating files:  34% (324/951)
+Updating files:  35% (333/951)
+Updating files:  36% (343/951)
+Updating files:  37% (352/951)
+Updating files:  38% (362/951)
+Updating files:  39% (371/951)
+Updating files:  40% (381/951)
+Updating files:  41% (390/951)
+Updating files:  42% (400/951)
+Updating files:  43% (409/951)
+Updating files:  44% (419/951)
+Updating files:  45% (428/951)
+Updating files:  46% (438/951)
+Updating files:  47% (447/951)
+Updating files:  48% (457/951)
+Updating files:  49% (466/951)
+Updating files:  50% (476/951)
+Updating files:  51% (486/951)
+Updating files:  52% (495/951)
+Updating files:  53% (505/951)
+Updating files:  54% (514/951)
+Updating files:  55% (524/951)
+Updating files:  56% (533/951)
+Updating files:  57% (543/951)
+Updating files:  58% (552/951)
+Updating files:  58% (559/951)
+Updating files:  59% (562/951)
+Updating files:  60% (571/951)
+Updating files:  61% (581/951)
+Updating files:  61% (585/951)
+Updating files:  62% (590/951)
+Updating files:  63% (600/951)
+Updating files:  64% (609/951)
+Updating files:  65% (619/951)
+Updating files:  66% (628/951)
+Updating files:  67% (638/951)
+Updating files:  68% (647/951)
+Updating files:  69% (657/951)
+Updating files:  70% (666/951)
+Updating files:  71% (676/951)
+Updating files:  72% (685/951)
+Updating files:  73% (695/951)
+Updating files:  74% (704/951)
+Updating files:  75% (714/951)
+Updating files:  76% (723/951)
+Updating files:  77% (733/951)
+Updating files:  78% (742/951)
+Updating files:  79% (752/951)
+Updating files:  80% (761/951)
+Updating files:  81% (771/951)
+Updating files:  82% (780/951)
+Updating files:  83% (790/951)
+Updating files:  84% (799/951)
+Updating files:  85% (809/951)
+Updating files:  86% (818/951)
+Updating files:  87% (828/951)
+Updating files:  88% (837/951)
+Updating files:  89% (847/951)
+Updating files:  90% (856/951)
+Updating files:  91% (866/951)
+Updating files:  92% (875/951)
+Updating files:  93% (885/951)
+Updating files:  94% (894/951)
+Updating files:  95% (904/951)
+Updating files:  96% (913/951)
+Updating files:  97% (923/951)
+Updating files:  98% (932/951)
+Updating files:  99% (942/951)
+Updating files: 100% (951/951)
+Updating files: 100% (951/951), done.
+fatal: active `post-checkout` hook found during `git clone`:
+	<REPRO>/03-treewalker-2610.03939/repo/.git/hooks/post-checkout
+For security reasons, this is disallowed by default.
+If this is intentional and the hook should actually be run, please
+run the command again with `GIT_CLONE_PROTECTION_ACTIVE=false`
+warning: Clone succeeded, but checkout failed.
+You can inspect what was checked out with 'git status'
+and retry with 'git restore --source=HEAD :/'
+
+git : Note: switching to 'e7fdd9c6c422b91c80c64fdb4d02f1ed04abdb83'.
+At line:17 char:3
++   git checkout $r.commit 2>&1 | Tee-Object -FilePath (Join-Path $logD ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Note: switching...2f1ed04abdb83'.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at e7fdd9c Merge pull request #16 from Shopify/dkaratay/tag-names

@@ -1,0 +1,25 @@
+WARNING:tensorflow:From <REPRO_ROOT>\04-rmogp-2510.26401\.venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From <REPRO_ROOT>\04-rmogp-2510.26401\.venv\Lib\site-packages\tensorflow_probability\python\internal\backend\numpy\_utils.py:48: The name tf.logging.TaskLevelStatusMessage is deprecated. Please use tf.compat.v1.logging.TaskLevelStatusMessage instead.
+
+WARNING:tensorflow:From <REPRO_ROOT>\04-rmogp-2510.26401\.venv\Lib\site-packages\tensorflow_probability\python\internal\backend\numpy\_utils.py:48: The name tf.control_flow_v2_enabled is deprecated. Please use tf.compat.v1.control_flow_v2_enabled instead.
+
+Traceback (most recent call last):
+  File "<REPRO_ROOT>\04-rmogp-2510.26401\reproduce.py", line 72, in <module>
+    main()
+  File "<REPRO_ROOT>\04-rmogp-2510.26401\reproduce.py", line 44, in main
+    experiment = load_experiment(args.repo.resolve(), output)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPRO_ROOT>\04-rmogp-2510.26401\reproduce.py", line 26, in load_experiment
+    spec.loader.exec_module(experiment)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "<REPRO_ROOT>\04-rmogp-2510.26401\repo\experiments\energy_efficiency\energy_efficiency.py", line 39, in <module>
+    from rmogp.baselines import LMOGP, TMOGP
+  File "<REPRO_ROOT>\04-rmogp-2510.26401\.venv\Lib\site-packages\rmogp\baselines.py", line 12, in <module>
+    import gpflow
+  File "<REPRO_ROOT>\04-rmogp-2510.26401\.venv\Lib\site-packages\gpflow\__init__.py", line 41, in <module>
+    from .versions import __version__
+  File "<REPRO_ROOT>\04-rmogp-2510.26401\.venv\Lib\site-packages\gpflow\versions.py", line 1, in <module>
+    import pkg_resources
+ModuleNotFoundError: No module named 'pkg_resources'

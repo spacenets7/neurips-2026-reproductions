@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<REPRO>\02-gist-2603.16849\reproduce.py", line 170, in <module>
+    main()
+  File "<REPRO>\02-gist-2603.16849\reproduce.py", line 112, in main
+    graph = cora_adjacency(args.data)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPRO>\02-gist-2603.16849\reproduce.py", line 51, in cora_adjacency
+    raise ValueError("Local Cora graph failed its SHA-256 check")
+ValueError: Local Cora graph failed its SHA-256 check
