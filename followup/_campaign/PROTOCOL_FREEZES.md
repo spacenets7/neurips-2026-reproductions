@@ -31,9 +31,8 @@ hashes above are computed after the same sanitization; it affected only R-MOGP's
 editable-install path.
 
 Snapshot notes:
-- `2605.01136/supplement_S1/combined/units/` holds 52 relative symlinks into `main/units/` and `supplement_S1/units/`. Seven
-  of them point at units of disconnected geometric graphs (g03, g08, g14, g16, g18, g26, g31) that raised errors and
-  wrote no files. Their empty directories are not stored in git, so those links dangle. `analyze.py` skips any unit
-  without `meta.json`. Re-running `analyze.py` for `main` and for `supplement_S1/combined` from this snapshot reproduces
-  the committed `pairs.csv`, `cell_summary_target_grid.csv` and `analysis.json` byte for byte. Symlinks are not listed in
-  `SHA256SUMS.txt`; their targets are.
+- The Spectral [combined manifest](../2605.01136/supplement_S1/combined/units_manifest.json) lists 45 completed units
+  from the main and supplemental runs in analysis order. Seven disconnected geometric units raised errors
+  (g03, g08, g14, g16, g18, g26, g31). Their failure records remain in the original unit folders. The manifest
+  and its inputs are covered by the follow-up checksums. The analyzer reads the same completed units and applies
+  the original exclusions and S1 subset.

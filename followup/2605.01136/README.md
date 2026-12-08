@@ -112,7 +112,9 @@ $PY analyze.py supplement_S1/combined supplement_S1 supplement_S1/S1_subset.json
   `diag.csv`, `meta.json`) plus per-unit logs.
 - `main/pairs.csv`, `main/cell_summary_target_grid.csv`, `main/analysis.json`, `main/figure2_followup.png`: primary
   outputs.
-- `supplement_S1/`: same outputs for S1; `S1_selection.json` records which graphs were used.
+- `supplement_S1/`: same outputs for S1. [S1_selection.json](supplement_S1/S1_selection.json) records which graphs
+  were used. The [combined unit manifest](supplement_S1/combined/units_manifest.json) points to the completed
+  input directories used by the supplemental analysis.
 - `parity/`, `bench/`, `logs/`: parity check, benchmark and logs.
 
 ## Unverified / caveats

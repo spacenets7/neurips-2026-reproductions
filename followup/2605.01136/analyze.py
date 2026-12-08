@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Analysis of the frozen main sweep (PROTOCOL.md sections 5-8). Reads main/units/*, writes main/*.csv|json|png."""
+"""Analyze the frozen sweep from unit directories or the supplement manifest."""
 import json
 import sys
 from pathlib import Path
@@ -34,14 +34,18 @@ def tci(x):
 
 def load():
     fin, diag, traj, sel, meta = [], [], [], [], []
-    for d in sorted(UNITS.iterdir()):
-        if not (d / "meta.json").exists():
-            continue
+    manifest = ROOT / "units_manifest.json"
+    if manifest.is_file():
+        directories = [ROOT / path for path in json.loads(manifest.read_text(encoding="utf-8"))]
+    else:
+        directories = [path for path in sorted(UNITS.iterdir()) if (path / "meta.json").is_file()]
+
+    for d in directories:
+        meta.append(json.loads((d / "meta.json").read_text(encoding="utf-8")))
         fin.append(pd.read_csv(d / "final.csv"))
         diag.append(pd.read_csv(d / "diag.csv"))
         traj.append(pd.read_csv(d / "traj.csv.gz"))
         sel.append(pd.read_csv(d / "selected.csv"))
-        meta.append(json.loads((d / "meta.json").read_text()))
     return (pd.concat(fin), pd.concat(diag), pd.concat(traj), pd.concat(sel), meta)
 
 
