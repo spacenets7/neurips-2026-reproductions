@@ -14,7 +14,7 @@ Each entry still needs a participant-written takeaway. The Spectral explainer al
 
 - **Spectral sparsification** — Verified for the qualitative Figure 2 trend.
 - **GIST** — Inconclusive.
-- **TreeWalker** — Verified for the claim-card correctness and group-size trend.
+- **TreeWalker** — Inconclusive for the exact Intel and Arm Table 10 figures. Correctness and both speedup trends were verified on the tested Linux host.
 - **R-MOGP** — Inconclusive for the combined Table 2 claim, with the outlier advantage reproduced.
 - **Njord** — Verified under the pinned selector, with first-initialization-only coverage at leads 1 and 3.
 
@@ -22,4 +22,4 @@ The GIST, TreeWalker, R-MOGP, and Njord build links point to interactive tools t
 
 The submission form entries are pending.
 
-[Organizer requirements](https://huggingface.co/Neurips-2026-MLIntern-Repro#what-to-submit) · [Submission form](https://huggingface.co/spaces/ysharma/neurips26-repro-submit)
+[Organizer requirements](https://huggingface.co/Neurips-2026-MLIntern-Repro#what-to-submit) · [Submission form](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/neurips26-submission-form)
