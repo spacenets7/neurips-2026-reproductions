@@ -21,9 +21,9 @@ a{color:var(--accent);font-weight:650;text-underline-offset:.19em}a:focus-visibl
 <body>
 <main>
   <header>
-    <p class="label">Table 11 · Verified under the pinned observation selector</p>
+    <p class="label">Table 11 · Verified under the pinned selector</p>
     <h1>Njord ocean temperature forecasts</h1>
-    <p>Compare the reproduced Njord surface-temperature errors with published values. Leads 1 and 3 use only the first initialization.</p>
+    <p>The published lead-1 and lead-3 scores match one January initialization. Across 52 initializations, those errors were higher, and Njord still led GLO12 on matched observations.</p>
   </header>
   <section class="panel" aria-labelledby="comparison">
     <div class="toolbar">
@@ -41,12 +41,13 @@ a{color:var(--accent);font-weight:650;text-underline-offset:.19em}a:focus-visibl
     <noscript>Enable JavaScript to explore the tables, or open the reproduction notes below for the original results.</noscript>
   </section>
   <nav aria-label="Paper and evidence">
+    <a href="https://github.com/spacenets7/neurips-2026-reproductions/blob/main/followup/2605.15470/README.md">Full follow-up evidence</a>
     <a href="https://huggingface.co/spaces/spacenets/2605.15470/blob/main/README.md">Reproduction notes and files</a>
     <a href="https://arxiv.org/abs/2605.15470">Read the paper</a>
     <a href="https://huggingface.co/datasets/spacenets/2605.15470-repro-trace">Agent trace</a>
   </nav>
 </main>
-<script id="evidence" type="application/json">{"paper": "2605.15470", "views": [{"label": "All Table 11 leads", "columns": ["Lead (days)", "Recomputed Njord (°C)", "Paper Njord (°C)", "Paper GLO12 (°C)", "Valid observations"], "rows": [[1, 0.46992, 0.47, 0.491, 3508], [3, 0.51942, 0.519, 0.57, 4098], [5, 0.84443, 0.844, 0.865, 77334], [7, 0.83637, 0.836, 0.881, 78530], [10, 0.91193, 0.912, 0.961, 72461]], "bars": [1, 2, 3], "note": "The full evaluation processed 52 initializations. Leads 1 and 3 get observations only from January 3."}, {"label": "First initialization only", "columns": ["Lead (days)", "Recomputed Njord (°C)", "Paper Njord (°C)", "Paper GLO12 (°C)", "Valid observations"], "rows": [[1, 0.46992, 0.47, 0.491, 3508], [3, 0.51942, 0.519, 0.57, 4098]], "bars": [1, 2, 3], "note": "Overlapping dates go to the earliest eligible forecast."}, {"label": "52-initialization evaluation", "columns": ["Lead (days)", "Recomputed Njord (°C)", "Paper Njord (°C)", "Paper GLO12 (°C)", "Valid observations"], "rows": [[5, 0.84443, 0.844, 0.865, 77334], [7, 0.83637, 0.836, 0.881, 78530], [10, 0.91193, 0.912, 0.961, 72461]], "bars": [1, 2, 3], "note": "These leads use observations throughout the evaluation, at roughly one assigned day per lead per week."}]}</script>
+<script id="evidence" type="application/json">{"paper":"2605.15470","views":[{"label":"Leads 1 and 3 across all 52 initializations","columns":["Lead (days)","Paper Njord (°C)","52-week Njord (°C)","52-week GLO12 (°C)","Matched observations"],"rows":[[1,0.47,0.7774,0.7934,76363],[3,0.519,0.8323,0.8633,75534]],"bars":[1,2,3],"note":"The published Njord values match the January 3 initialization. The 52-week values use the same valid observations for both models."},{"label":"All Table 11 leads","columns":["Lead (days)","Recomputed Njord (°C)","Paper Njord (°C)","Paper GLO12 (°C)","Valid observations"],"rows":[[1,0.46992,0.47,0.491,3508],[3,0.51942,0.519,0.57,4098],[5,0.84443,0.844,0.865,77334],[7,0.83637,0.836,0.881,78530],[10,0.91193,0.912,0.961,72461]],"bars":[1,2,3],"note":"The full evaluation processed 52 initializations. Leads 1 and 3 get observations only from January 3."},{"label":"First initialization only","columns":["Lead (days)","Recomputed Njord (°C)","Paper Njord (°C)","Paper GLO12 (°C)","Valid observations"],"rows":[[1,0.46992,0.47,0.491,3508],[3,0.51942,0.519,0.57,4098]],"bars":[1,2,3],"note":"Overlapping dates go to the earliest eligible forecast."},{"label":"52-initialization evaluation","columns":["Lead (days)","Recomputed Njord (°C)","Paper Njord (°C)","Paper GLO12 (°C)","Valid observations"],"rows":[[5,0.84443,0.844,0.865,77334],[7,0.83637,0.836,0.881,78530],[10,0.91193,0.912,0.961,72461]],"bars":[1,2,3],"note":"These leads use observations throughout the evaluation, at roughly one assigned day per lead per week."}]}</script>
 <script>
 "use strict";
 const data = JSON.parse(document.getElementById("evidence").textContent);

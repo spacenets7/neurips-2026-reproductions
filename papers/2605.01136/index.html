@@ -62,7 +62,8 @@ a { color: var(--teal); }
 <p><strong>Graph distortion</strong> measures the largest relative change in Laplacian energy across graph signals. Changing the graph filter changes each weight update, so even identical starting weights can diverge.</p>
 <p><strong>Relative weight gap</strong> divides the distance between the trained weights by the norm of the original-graph weights. Embedding distortion compares the node representations the models compute.</p>
 </div>
-<footer><a href="https://arxiv.org/html/2605.01136#S3.SS3">Paper Figure 2</a><a href="figure2.png">Reproduced figure</a><a href="fig2_summary.csv">Results CSV</a><a href="reproduce.py">Reproduction script</a></footer>
+<p class="description" style="margin-top:13px;font-size:.9rem">On fresh connected graphs, the trend was resolved above about 0.45 measured distortion. The three lowest target settings reached nearly the same measured distortion.</p>
+<footer><a href="https://arxiv.org/html/2605.01136#S3.SS3">Paper Figure 2</a><a href="figure2.png">Reproduced figure</a><a href="fig2_summary.csv">Results CSV</a><a href="reproduce.py">Reproduction script</a><a href="https://github.com/spacenets7/neurips-2026-reproductions/blob/8711387c35866e014da608ce0f584b7cc209da5f/followup/2605.01136/README.md">Fresh-graph follow-up</a><a href="https://huggingface.co/datasets/spacenets/2605.01136-repro-trace">Agent trace</a></footer>
 </main>
 <script src="figure_data.js"></script>
 <script>

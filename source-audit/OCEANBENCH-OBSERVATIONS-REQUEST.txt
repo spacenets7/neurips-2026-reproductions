@@ -1,0 +1,14 @@
+Subject: Observation depth sampling in the legacy 2024 Class IV cache
+
+Hi OceanBench maintainers,
+
+I’m investigating an observation-coverage difference while reproducing Njord’s short-lead temperature scores. In public/observations2024, the stratum that the pinned scorer puts in the 0–5 m temperature bin already contains substantially more rows in January than in early February, before forecast interpolation.
+
+I compared January 4 and 25 with February 1 and 8 and linked almost all of the matched rows to platform metadata in observations2024-v2. The sample contains a similar number of platform codes on each date, with more shallow measurements per profile timestamp in January. January rows are chiefly tagged with instrument codes 853 and 854, while early February uses a generic profiling-float label.
+
+Was there a change around that time in the upstream in-situ export, the reported shallow depth levels, or the preparation of the legacy observation cache? Is there a legacy manifest or source-file list that would let me check?
+
+The scoring reproduction is here:
+https://github.com/spacenets7/neurips-2026-reproductions/tree/main/followup/2605.15470
+
+Thank you for any pointers.

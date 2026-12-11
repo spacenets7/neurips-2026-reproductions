@@ -1,0 +1,69 @@
+NeurIPS 2026 reproduction submissions
+
+Official form: https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/neurips26-submission-form
+
+Deadline: December 14, 2026, 5:29 p.m. IST
+
+Use one form entry per paper. For Spectral, the form takeaway uses your “What I learned” paragraph. The full explainer rationale is in the Space README.
+
+Add any teammates in the team field if applicable. These entries remain pending approval to submit.
+
+Spectral graph sparsification (2605.01136)
+Space: https://huggingface.co/spaces/spacenets/2605.01136
+Verdict: Verified
+Verdict reason: Weight gaps remain small and increase with measured distortion over the resolved range.
+Agent: Lor
+Trace: https://huggingface.co/datasets/spacenets/2605.01136-repro-trace
+Experiments ran on Modal: No
+Award category: Explainer
+Award link: https://huggingface.co/spaces/spacenets/2605.01136
+Participant takeaway
+Comparing requested targets against measured distortion changed how I read Figure 2. In the fresh-graph follow-up for one-layer SBM, asking for 0.18, 0.26, or 0.36 landed at nearly the same real distortion (0.39–0.40). Looking only at target numbers made the flat gaps seem odd, until checking real distortion showed those runs stacked together, while 0.72 pushed distortion to 0.68 and widened the gap.
+
+GIST (2603.16849)
+Space: https://huggingface.co/spaces/spacenets/2603.16849
+Verdict: Inconclusive
+Verdict reason: The reconstructed Cora curve had the expected trend, but the original recipe and reported error magnitude remain unresolved.
+Agent: Lor
+Trace: https://huggingface.co/datasets/spacenets/2603.16849-repro-trace
+Experiments ran on Modal: No
+Award category: Open artifact
+Award link: https://huggingface.co/spaces/spacenets/2603.16849
+Participant takeaway
+I expected two query pairs with the exact same lengths and angle to end up with the same limiting cross weight, just like they do under Gaussian projections (~0.241 for both). Instead, the released sparse sampler split them into ~0.043 and ~0.313, showing that it depends on how the vectors line up with the coordinate axes rather than just their geometry. Next time I reproduce a kernel-convergence plot, I would test whether the kernel estimate changes when I rotate simple query pairs before trusting the aggregate error curves.
+
+TreeWalker (2610.03939)
+Space: https://huggingface.co/spaces/spacenets/2610.03939
+Verdict: Inconclusive
+Verdict reason: Correctness and both speedup trends held on quiet Linux. The exact Arm and Intel figures were not reproduced on the authors' hardware.
+Agent: Lor
+Trace: https://huggingface.co/datasets/spacenets/2610.03939-repro-trace
+Experiments ran on Modal: No
+Award category: Open artifact
+Award link: https://huggingface.co/spaces/spacenets/2610.03939
+Participant takeaway
+What changed my mind most was watching the speedup for 2 varying features at group size 128 drop from 62.99× on the initial Windows run to 17.66× (95% CI: 17.58–17.74×) on quiet Linux using the same pinned source. That swing showed how much a headline speedup can vary across setups. The Linux result was closer to the paper's 12.82× Intel and 8.38× Arm figures. Before trusting a speedup in my own benchmarks, I would isolate the machine, run multiple rounds, and check confidence intervals instead of relying on a single run.
+
+R-MOGP (2510.26401)
+Space: https://huggingface.co/spaces/spacenets/2510.26401
+Verdict: Inconclusive
+Verdict reason: Both outlier advantages replicated. Fresh clean splits support equivalence under the stated margin, while the exact clean Table 2 numbers remain inconclusive.
+Agent: Lor
+Trace: https://huggingface.co/datasets/spacenets/2510.26401-repro-trace
+Experiments ran on Modal: No
+Award category: Open artifact
+Award link: https://huggingface.co/spaces/spacenets/2510.26401
+Participant takeaway
+For the outlier scenarios we tested, R-MOGP was the clear choice: across fresh splits 40–69, it dropped mean outlier RMSE from over 2.2 to under 0.19 and won every single paired comparison. The default 0–9 seeds showed why clean-data equivalence is tricky to claim from a small rerun, since mean RMSEs of 0.122 and 0.132 across those ten splits were hard to interpret next to the paper's 0.12 for both. To call two models genuinely comparable on clean data, I'd want to see a pre-defined equivalence margin tested on paired fresh splits, where the entire 90% confidence interval for the paired gap falls within the ±0.01 margin instead of just eyeballing similar means.
+
+Njord (2605.15470)
+Space: https://huggingface.co/spaces/spacenets/2605.15470
+Verdict: Verified
+Verdict reason: All five Njord RMSEs match the paper under the pinned selector and are below the published GLO12 numbers. The two shortest reported leads each cover one initialization under that policy.
+Agent: Lor
+Trace: https://huggingface.co/datasets/spacenets/2605.15470-repro-trace
+Experiments ran on Modal: No
+Award category: Open artifact
+Award link: https://huggingface.co/spaces/spacenets/2605.15470
+Participant takeaway
+I assumed Table 11's lead-1 (0.470 °C) and lead-3 (0.519 °C) scores averaged over the full year of weekly forecasts. Our replay matched them using only the January 3 initialization left over after OceanBench's overlap selector assigned overlapping observations to prior weeks. Bringing in all 52 initializations pushed those errors up to 0.777 °C and 0.832 °C, showing how quietly a data-selection policy can leave a year-long evaluation with just one start date at its shortest leads. Before trusting a forecast comparison again, I would always check how many initializations and valid observations actually survive the scoring filter at each lead.

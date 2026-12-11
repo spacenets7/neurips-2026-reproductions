@@ -18,6 +18,22 @@ Lor used fresh split seeds 10–39. Mean RMSEs were 0.12748 for MOGP and 0.12684
 
 On seed 3, tightening the tolerance from 1e-5 to 1e-9 changed the gap from +0.07419 to +0.07349. The 60 fresh fits all reported SciPy status 0 on the relative objective reduction criterion.
 
+## December follow-up
+
+The outlier advantage reproduced on 30 fresh splits per scenario. R-MOGP won all 60 paired outlier comparisons. On clean data, the mean paired RMSE gap was −0.0006 with a 90% confidence interval of [−0.0083, +0.0071], inside the pre-set ±0.01 equivalence margin.
+
+The margin was frozen before splits 40–69 were run, after the 10–39 results were known. Equivalence applies to the mean for this dataset and the tested defaults. Individual split gaps ranged from −0.080 to +0.062, and the exact clean results on the original seeds remain inconclusive.
+
+| Scenario | MOGP RMSE | R-MOGP RMSE | Paired gap |
+| --- | --- | --- | --- |
+| Clean | 0.1317 | 0.1311 | -0.0006 |
+| Uniform outliers | 2.2763 | 0.1823 | -2.094 |
+| Asymmetric outliers | 2.2244 | 0.1582 | -2.0662 |
+
+[Full follow-up](../../followup/2510.26401/README.md) · [Frozen protocol](../../followup/2510.26401/PROTOCOL.md) · [Run log](../../followup/2510.26401/out/main/main_40_69.log)
+
+[Paired analysis and equivalence test](../../followup/2510.26401/out/summary/summary.json) · [Per-fit results CSV](../../followup/2510.26401/out/main/main_40_69.csv)
+
 ## Evidence
 
 - [Local per-fit results](local/results/energy_efficiency.csv) cover 60 fits. The [local logs](local/logs/) include the setup and smoke-test failures.
@@ -52,6 +68,14 @@ On Linux, use a separate isolated Python 3.12.3 environment:
 
 The runners download the UCI input when needed. Its SHA-256 is in the verification record. Both model pipelines use the repository’s train-only standardization. In the clean scenario, R-MOGP retains the repository’s default heating-output epsilon of 0.10.
 
+[Machine-readable results](results.json)
+
 ## Participant takeaway
 
-[USER_TAKEAWAY_REQUIRED]
+For the outlier scenarios we tested, R-MOGP was the clear choice: across fresh splits 40–69, it dropped mean outlier RMSE from over 2.2 to under 0.19 and won every single paired comparison. The default 0–9 seeds showed why clean-data equivalence is tricky to claim from a small rerun, since mean RMSEs of 0.122 and 0.132 across those ten splits were hard to interpret next to the paper's 0.12 for both. To call two models genuinely comparable on clean data, I'd want to see a pre-defined equivalence margin tested on paired fresh splits, where the entire 90% confidence interval for the paired gap falls within the ±0.01 margin instead of just eyeballing similar means.
+
+## Open artifact
+
+The comparison explorer lets readers view specific experimental conditions and download the displayed data as CSV. The evidence directory contains the original scripts, environments, results, and logs. Run the replay commands in the evidence directory.
+
+[Comparison explorer](https://huggingface.co/spaces/spacenets/2510.26401) · [Complete evidence files](https://huggingface.co/spaces/spacenets/2510.26401/tree/main/evidence) · [Agent trace dataset](https://huggingface.co/datasets/spacenets/2510.26401-repro-trace)

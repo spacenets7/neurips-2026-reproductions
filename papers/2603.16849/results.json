@@ -1,0 +1,17 @@
+{
+  "claim_id": "2603.16849/figure-3",
+  "entrypoint": "lor/followup/fig3_followup.py",
+  "metric": "Mean relative Frobenius error (%) at projection width 256",
+  "reported": {
+    "approximate_range": [
+      2,
+      3
+    ]
+  },
+  "measured": {
+    "gaussian": 8.68,
+    "sparse": 8.7
+  },
+  "verdict": "inconclusive",
+  "scope": "Ten-seed full-Cora reconstruction with repository-style preprocessing and closed-form arc-cosine scoring."
+}

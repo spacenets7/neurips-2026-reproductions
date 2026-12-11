@@ -1,0 +1,98 @@
+{
+  "2605.01136": {
+    "space_revision": "9f4aea666ededc10058a42af664bba718577010f",
+    "trace_revision": "f9c7a94c83c00ea3919449d299d4e4dd31bd812b",
+    "space_files": 21,
+    "trace_files": 3,
+    "docs": [
+      "space/README.md",
+      "trace/README.md"
+    ],
+    "manifest_entries": 0,
+    "trace_events": 21,
+    "space_running_and_serving_pinned_app": true,
+    "results_reconciled": true,
+    "takeaway_matches_handoff": true,
+    "notes": [],
+    "privacy_signals": []
+  },
+  "2603.16849": {
+    "space_revision": "bd172c5c944eb636647eb39053c23f4152304c26",
+    "trace_revision": "5185a152cd6245f3f9d4aebb7c6f2be6a0ac9d6c",
+    "space_files": 45,
+    "trace_files": 4,
+    "docs": [
+      "space/README.md",
+      "space/evidence/README.md",
+      "space/evidence/lor/PROTOCOL.md",
+      "space/evidence/lor/diag_sparse_bias/DIAG_PROTOCOL.md",
+      "space/evidence/lor/followup/FOLLOWUP_PROTOCOL.md",
+      "space/evidence/lor/followup/report.md",
+      "space/evidence/lor/followup/summary_followup.md",
+      "space/evidence/lor/pilot-report.md",
+      "trace/README.md"
+    ],
+    "manifest_entries": 43,
+    "trace_events": 139,
+    "space_running_and_serving_pinned_app": true,
+    "results_reconciled": true,
+    "takeaway_matches_handoff": true,
+    "notes": [],
+    "privacy_signals": []
+  },
+  "2610.03939": {
+    "space_revision": "155cd577273f7042e306e0e97391ba93a6a164f5",
+    "trace_revision": "dc47bb9a65af443ffe6829a82c48adde5801beb0",
+    "space_files": 133,
+    "trace_files": 4,
+    "docs": [
+      "space/README.md",
+      "space/evidence/README.md",
+      "trace/README.md"
+    ],
+    "manifest_entries": 131,
+    "trace_events": 29,
+    "space_running_and_serving_pinned_app": true,
+    "results_reconciled": true,
+    "takeaway_matches_handoff": true,
+    "notes": [],
+    "privacy_signals": []
+  },
+  "2510.26401": {
+    "space_revision": "a9b82d7663b7cdb65c1bce0a16722805500715a2",
+    "trace_revision": "e6f25b6cb52a83aa547d48cef13652b293861ce3",
+    "space_files": 34,
+    "trace_files": 4,
+    "docs": [
+      "space/README.md",
+      "space/evidence/README.md",
+      "space/evidence/lor/README.md",
+      "trace/README.md"
+    ],
+    "manifest_entries": 32,
+    "trace_events": 98,
+    "space_running_and_serving_pinned_app": true,
+    "results_reconciled": true,
+    "takeaway_matches_handoff": true,
+    "notes": [],
+    "privacy_signals": []
+  },
+  "2605.15470": {
+    "space_revision": "a2ef6b544d56eebc9b7aab6840d762c35eb69724",
+    "trace_revision": "2193f5bafe04e1d368769ed67f698274d81fb72c",
+    "space_files": 155,
+    "trace_files": 4,
+    "docs": [
+      "space/README.md",
+      "space/evidence/README.md",
+      "trace/README.md"
+    ],
+    "manifest_entries": 153,
+    "trace_events": 117,
+    "space_running_and_serving_pinned_app": true,
+    "results_reconciled": true,
+    "takeaway_matches_handoff": true,
+    "notes": [],
+    "privacy_signals": []
+  }
+}

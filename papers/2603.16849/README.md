@@ -6,6 +6,21 @@ The coordinatewise ReLU estimator is sensitive to the sparse projection distribu
 
 [Paper, Appendix C.3](https://arxiv.org/html/2603.16849v4#A3.SS3) · [Pinned source](https://github.com/ibm/gist-neurips-2026/tree/ada446b79680f9739b36faafe64d6f98db4fc545)
 
+## December follow-up
+
+Figure 3 remains inconclusive. In a separate controlled-input test, the released attention operator and FastRP sampler gave limiting cross weights of 1/23 and 5/16 for two query pairs with identical Gram matrices. All frozen checks passed with 40 fresh seeds. The Gaussian reference gives 1/(π + 1) for both pairs.
+
+The result shows that the Gram-matrix assumption in Corollary A.8 can fail for the released sparse law. The paper asserts that assumption for Gaussian projections. The controlled test uses one head, a zero threshold and no graph preprocessing. The exact Figure 3 estimator and Cora preprocessing are still unresolved.
+
+| Projection | Coordinate pair | Rotated pair |
+| --- | --- | --- |
+| Released sparse | 1/23 ≈ 0.04348 | 5/16 = 0.31250 |
+| Gaussian | 1/(π + 1) ≈ 0.24145 | 1/(π + 1) ≈ 0.24145 |
+
+[Full follow-up](../../followup/2603.16849/README.md) · [Frozen protocol](../../followup/2603.16849/PROTOCOL.md) · [Run log](../../followup/2603.16849/logs/e4_release_search.log) · [Figure 3 protocol question](https://github.com/IBM/gist-neurips-2026/issues/5)
+
+[Released-operator parity CSV](../../followup/2603.16849/results/e2_exact_quadrature.csv) · [40-seed results CSV](../../followup/2603.16849/results/e3_seed_level.csv)
+
 ## Local reconstruction
 
 The ten-seed local reconstruction yielded 8.84% for Gaussian projections and 8.68% for sparse projections at r=256. In the local two-seed smoke tests at the same dimension, the paper setting gave 10.59% and 17.33%, and paper-unit gave 5.09% and 5.31% ([paper](local/paper_smoke/summary.csv), [paper-unit](local/paper_unit_smoke/summary.csv)). The latter was closest to the paper’s range among the saved configurations and covers two exploratory seeds.
@@ -40,6 +55,14 @@ For the Lor runs, use a separate Python 3.12.3 Linux CPU environment. The versio
     python lor/diag_sparse_bias/fig3_sparse_bias_diag.py validate
     python lor/diag_sparse_bias/fig3_sparse_bias_diag.py run --data replay/Cora --batch 512 --snapshots 1024 4096 8192 --out replay/diagnostic.csv
 
+[Machine-readable results](results.json)
+
 ## Participant takeaway
 
-[USER_TAKEAWAY_REQUIRED]
+I expected two query pairs with the exact same lengths and angle to end up with the same limiting cross weight, just like they do under Gaussian projections (~0.241 for both). Instead, the released sparse sampler split them into ~0.043 and ~0.313, showing that it depends on how the vectors line up with the coordinate axes rather than just their geometry. Next time I reproduce a kernel-convergence plot, I would test whether the kernel estimate changes when I rotate simple query pairs before trusting the aggregate error curves.
+
+## Open artifact
+
+The comparison explorer lets readers view specific experimental conditions and download the displayed data as CSV. The evidence directory contains the original scripts, environments, results, and logs. Run the replay commands in the evidence directory.
+
+[Comparison explorer](https://huggingface.co/spaces/spacenets/2603.16849) · [Complete evidence files](https://huggingface.co/spaces/spacenets/2603.16849/tree/main/evidence) · [Agent trace dataset](https://huggingface.co/datasets/spacenets/2603.16849-repro-trace)

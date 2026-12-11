@@ -1,5 +1,6 @@
 ---
 tags:
+  - format:agent-traces
   - agent-trace
   - lor
   - neurips-2026-repro

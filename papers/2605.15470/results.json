@@ -1,0 +1,74 @@
+{
+  "claim_id": "2605.15470/table-11",
+  "entrypoint": "run_lor.sh",
+  "metric": "0–5 m temperature pooled RMSE (°C)",
+  "leads_days": [
+    1,
+    3,
+    5,
+    7,
+    10
+  ],
+  "reported": {
+    "njord": [
+      0.47,
+      0.519,
+      0.844,
+      0.836,
+      0.912
+    ],
+    "glo12": [
+      0.491,
+      0.57,
+      0.865,
+      0.881,
+      0.961
+    ]
+  },
+  "measured": {
+    "njord_replay_rows": [
+      {
+        "lead_day": "1",
+        "reproduced_njord_c": "0.4699161412073513",
+        "valid_observations": "3508",
+        "paper_njord_c": "0.47",
+        "paper_glo12_c": "0.491",
+        "njord_is_lower": "True"
+      },
+      {
+        "lead_day": "3",
+        "reproduced_njord_c": "0.5194217073824537",
+        "valid_observations": "4098",
+        "paper_njord_c": "0.519",
+        "paper_glo12_c": "0.57",
+        "njord_is_lower": "True"
+      },
+      {
+        "lead_day": "5",
+        "reproduced_njord_c": "0.8444337639286527",
+        "valid_observations": "77334",
+        "paper_njord_c": "0.844",
+        "paper_glo12_c": "0.865",
+        "njord_is_lower": "True"
+      },
+      {
+        "lead_day": "7",
+        "reproduced_njord_c": "0.8363659244419244",
+        "valid_observations": "78530",
+        "paper_njord_c": "0.836",
+        "paper_glo12_c": "0.881",
+        "njord_is_lower": "True"
+      },
+      {
+        "lead_day": "10",
+        "reproduced_njord_c": "0.9119308635390001",
+        "valid_observations": "72461",
+        "paper_njord_c": "0.912",
+        "paper_glo12_c": "0.961",
+        "njord_is_lower": "True"
+      }
+    ]
+  },
+  "verdict": "verified",
+  "scope": "Reported Njord scores under the pinned OceanBench selector. Leads 1 and 3 each cover one initialization."
+}

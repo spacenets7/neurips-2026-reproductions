@@ -1,0 +1,93 @@
+{
+  "spectral": {
+    "primary_pairs": 408,
+    "supplement_pairs": 480,
+    "sbm_one_layer_target_and_measured": [
+      [
+        0.18,
+        0.3958550716432002
+      ],
+      [
+        0.26,
+        0.40262864974697515
+      ],
+      [
+        0.36,
+        0.3869225989782374
+      ],
+      [
+        0.72,
+        0.6774159145698111
+      ]
+    ]
+  },
+  "gist": {
+    "controlled_populations": [
+      "1/23",
+      "5/16",
+      "1/(1+pi)"
+    ],
+    "seed_level_rows": 960,
+    "figure_3_digitized_at_width_256": {
+      "gaussian": 0.02140634056635422,
+      "sparse_fastrp": 0.028532146187168334
+    }
+  },
+  "treewalker": {
+    "linux_oracle_checks": 80,
+    "linux_speedups": [
+      1.3101991640408046,
+      21.50373227897826
+    ],
+    "k2_group128": [
+      17.658323926904618,
+      17.576741704264002,
+      17.740284812392026
+    ]
+  },
+  "rmogp": {
+    "none": {
+      "means": [
+        0.13170174735415283,
+        0.131117791173399
+      ],
+      "robust_wins": 15,
+      "paired_90_percent_interval": [
+        -0.008287907121763739,
+        0.007119994760256088
+      ]
+    },
+    "uniform": {
+      "means": [
+        2.276255807286401,
+        0.18228149328827548
+      ],
+      "robust_wins": 30
+    },
+    "asymmetric": {
+      "means": [
+        2.2244026146676075,
+        0.15815608405305426
+      ],
+      "robust_wins": 30
+    },
+    "default_clean_means": [
+      0.122,
+      0.132
+    ]
+  },
+  "njord": {
+    "1": {
+      "all_initializations": 52,
+      "njord_rmse": 0.777382022179112,
+      "matched_n": 76363,
+      "glo12_minus_njord": 0.015976405085701306
+    },
+    "3": {
+      "all_initializations": 52,
+      "njord_rmse": 0.8323420834748515,
+      "matched_n": 75534,
+      "glo12_minus_njord": 0.030963594185975163
+    }
+  }
+}

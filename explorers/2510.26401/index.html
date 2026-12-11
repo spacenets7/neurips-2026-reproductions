@@ -21,9 +21,9 @@ a{color:var(--accent);font-weight:650;text-underline-offset:.19em}a:focus-visibl
 <body>
 <main>
   <header>
-    <p class="label">Table 2 · Verified outlier advantage · Clean result inconclusive</p>
+    <p class="label">Table 2 · Outlier advantage reproduced</p>
     <h1>Robust multi-output Gaussian processes</h1>
-    <p>Compare test errors under clean and contaminated training. The robust model substantially reduced error in both contamination scenarios.</p>
+    <p>R-MOGP won every fresh split in both outlier scenarios. Clean-data mean RMSE was equivalent within ±0.01 on those splits. The exact clean Table 2 figures remain inconclusive.</p>
   </header>
   <section class="panel" aria-labelledby="comparison">
     <div class="toolbar">
@@ -41,12 +41,13 @@ a{color:var(--accent);font-weight:650;text-underline-offset:.19em}a:focus-visibl
     <noscript>Enable JavaScript to explore the tables, or open the reproduction notes below for the original results.</noscript>
   </section>
   <nav aria-label="Paper and evidence">
+    <a href="https://github.com/spacenets7/neurips-2026-reproductions/blob/main/followup/2510.26401/README.md">Full follow-up evidence</a>
     <a href="https://huggingface.co/spaces/spacenets/2510.26401/blob/main/README.md">Reproduction notes and files</a>
     <a href="https://arxiv.org/abs/2510.26401">Read the paper</a>
     <a href="https://huggingface.co/datasets/spacenets/2510.26401-repro-trace">Agent trace</a>
   </nav>
 </main>
-<script id="evidence" type="application/json">{"paper": "2510.26401", "views": [{"label": "Default splits · seeds 0–9", "columns": ["Training data", "Paper MOGP", "Paper R-MOGP", "Local MOGP", "Local R-MOGP"], "rows": [["Clean", 0.12, 0.12, 0.122, 0.132], ["Uniform outliers", 2.27, 0.17, 2.227, 0.152], ["Asymmetric outliers", 2.18, 0.16, 2.256, 0.153]], "bars": [1, 2, 3, 4], "note": "Pooled test RMSE across both standardized outputs. Lower is better."}, {"label": "Fresh clean splits · seeds 10–39", "columns": ["Method", "Mean pooled test RMSE"], "rows": [["MOGP", 0.12748], ["R-MOGP", 0.12684]], "bars": [1], "note": "The paired mean gap was −0.00064 RMSE with an approximate 95% interval of −0.00702 to +0.00574."}]}</script>
+<script id="evidence" type="application/json">{"paper":"2510.26401","views":[{"label":"Fresh splits 40–69","columns":["Scenario","MOGP RMSE","R-MOGP RMSE","Paired gap"],"rows":[["Clean",0.1317,0.1311,-0.0006],["Uniform outliers",2.2763,0.1823,-2.094],["Asymmetric outliers",2.2244,0.1582,-2.0662]],"bars":[1,2],"note":"Thirty paired splits per scenario. Negative gaps favor R-MOGP. On clean data, the 90% paired interval was [−0.0083, +0.0071], within the ±0.01 equivalence margin."},{"label":"Default splits · seeds 0–9","columns":["Training data","Paper MOGP","Paper R-MOGP","Local MOGP","Local R-MOGP"],"rows":[["Clean",0.12,0.12,0.122,0.132],["Uniform outliers",2.27,0.17,2.227,0.152],["Asymmetric outliers",2.18,0.16,2.256,0.153]],"bars":[1,2,3,4],"note":"Pooled test RMSE across both standardized outputs. Lower is better."},{"label":"Fresh clean splits · seeds 10–39","columns":["Method","Mean pooled test RMSE"],"rows":[["MOGP",0.12748],["R-MOGP",0.12684]],"bars":[1],"note":"The paired mean gap was −0.00064 RMSE with an approximate 95% interval of −0.00702 to +0.00574."}]}</script>
 <script>
 "use strict";
 const data = JSON.parse(document.getElementById("evidence").textContent);

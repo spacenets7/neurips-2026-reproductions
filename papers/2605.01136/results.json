@@ -1,0 +1,25 @@
+{
+  "claim_id": "2605.01136/figure-2",
+  "entrypoint": "reproduce.py",
+  "metric": "Final relative parameter gap",
+  "reported": {
+    "approximate_range_from_figure": [
+      0.001,
+      0.01
+    ],
+    "initial_gap": 0
+  },
+  "measured": {
+    "original_run_group_mean_range": [
+      0.00107,
+      0.009901
+    ],
+    "original_run_initial_gap": 0,
+    "fresh_graph_group_mean_range": [
+      0.001159316419930186,
+      0.00996935624140886
+    ]
+  },
+  "verdict": "verified",
+  "scope": "Qualitative trend on matched training runs and connected graphs."
+}

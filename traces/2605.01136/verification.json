@@ -1,0 +1,14 @@
+{
+  "source": "Lor native conversation ZIP, transcript.md",
+  "source_transcript_sha256": "c7632f03aed8b0558c45d8684a6bafa7c86fa9d7870fd9c8b76489df6fdbd276",
+  "published_transcript_sha256": "6a7dcfe211b6ba5aa68ad7d0e5de965110b05120a662dc9839c2295703602cd9",
+  "trace_sha256": "d58da7543f43f1ea1a6a4c0f26188232984b53ed8472a45122d1b28cd19bc90f",
+  "events": 70,
+  "messages": 69,
+  "roles": {
+    "user": 5,
+    "assistant": 64
+  },
+  "export_includes_structured_tool_events": false,
+  "conversation_text_changed_by_privacy_scan": false
+}
