@@ -1,0 +1,249 @@
+{
+  "claim_id": "2610.03939/table-10",
+  "entrypoint": "reproduce.py",
+  "metric": "Full-walk latency divided by grouped latency",
+  "cells": [
+    {
+      "varying_features": 1,
+      "group_size": 4,
+      "reported": {
+        "arm": 1.77,
+        "intel": 1.96
+      },
+      "measured": {
+        "quiet_linux_geometric_mean": 2.3153901101937677,
+        "ci95": [
+          2.311202275733863,
+          2.3195855328936323
+        ]
+      }
+    },
+    {
+      "varying_features": 1,
+      "group_size": 16,
+      "reported": {
+        "arm": 4.46,
+        "intel": 5.16
+      },
+      "measured": {
+        "quiet_linux_geometric_mean": 6.097682941756885,
+        "ci95": [
+          6.074971060504278,
+          6.120479733627978
+        ]
+      }
+    },
+    {
+      "varying_features": 1,
+      "group_size": 64,
+      "reported": {
+        "arm": 7.74,
+        "intel": 11.79
+      },
+      "measured": {
+        "quiet_linux_geometric_mean": 16.52089089749767,
+        "ci95": [
+          16.399308097408408,
+          16.643375100084505
+        ]
+      }
+    },
+    {
+      "varying_features": 1,
+      "group_size": 128,
+      "reported": {
+        "arm": 9.21,
+        "intel": 15.15
+      },
+      "measured": {
+        "quiet_linux_geometric_mean": 21.50373227897826,
+        "ci95": [
+          21.386752087508007,
+          21.621352322873992
+        ]
+      }
+    },
+    {
+      "varying_features": 2,
+      "group_size": 4,
+      "reported": {
+        "arm": 1.47,
+        "intel": 1.6
+      },
+      "measured": {
+        "quiet_linux_geometric_mean": 1.9010468908600051,
+        "ci95": [
+          1.8966552030394237,
+          1.905448747593672
+        ]
+      }
+    },
+    {
+      "varying_features": 2,
+      "group_size": 16,
+      "reported": {
+        "arm": 3.72,
+        "intel": 4.16
+      },
+      "measured": {
+        "quiet_linux_geometric_mean": 5.0164922542868755,
+        "ci95": [
+          5.002847641283504,
+          5.030174081188683
+        ]
+      }
+    },
+    {
+      "varying_features": 2,
+      "group_size": 64,
+      "reported": {
+        "arm": 6.9,
+        "intel": 10.0
+      },
+      "measured": {
+        "quiet_linux_geometric_mean": 12.913102447866322,
+        "ci95": [
+          12.862032673184554,
+          12.964374999352684
+        ]
+      }
+    },
+    {
+      "varying_features": 2,
+      "group_size": 128,
+      "reported": {
+        "arm": 8.38,
+        "intel": 12.82
+      },
+      "measured": {
+        "quiet_linux_geometric_mean": 17.658323926904618,
+        "ci95": [
+          17.576741704264002,
+          17.740284812392026
+        ]
+      }
+    },
+    {
+      "varying_features": 4,
+      "group_size": 4,
+      "reported": {
+        "arm": 1.21,
+        "intel": 1.29
+      },
+      "measured": {
+        "quiet_linux_geometric_mean": 1.5574892740171713,
+        "ci95": [
+          1.5512451468909316,
+          1.5637585352259553
+        ]
+      }
+    },
+    {
+      "varying_features": 4,
+      "group_size": 16,
+      "reported": {
+        "arm": 2.93,
+        "intel": 3.21
+      },
+      "measured": {
+        "quiet_linux_geometric_mean": 3.979150563602538,
+        "ci95": [
+          3.964072636171497,
+          3.994285842125873
+        ]
+      }
+    },
+    {
+      "varying_features": 4,
+      "group_size": 64,
+      "reported": {
+        "arm": 5.97,
+        "intel": 8.01
+      },
+      "measured": {
+        "quiet_linux_geometric_mean": 9.986215749854358,
+        "ci95": [
+          9.907156384138787,
+          10.065906011365351
+        ]
+      }
+    },
+    {
+      "varying_features": 4,
+      "group_size": 128,
+      "reported": {
+        "arm": 7.37,
+        "intel": 10.32
+      },
+      "measured": {
+        "quiet_linux_geometric_mean": 13.779520625545988,
+        "ci95": [
+          13.726512940704792,
+          13.83273301020165
+        ]
+      }
+    },
+    {
+      "varying_features": 8,
+      "group_size": 4,
+      "reported": {
+        "arm": 1.04,
+        "intel": 1.08
+      },
+      "measured": {
+        "quiet_linux_geometric_mean": 1.3101991640408046,
+        "ci95": [
+          1.3012110472432024,
+          1.31924936626547
+        ]
+      }
+    },
+    {
+      "varying_features": 8,
+      "group_size": 16,
+      "reported": {
+        "arm": 2.4,
+        "intel": 2.57
+      },
+      "measured": {
+        "quiet_linux_geometric_mean": 3.1800292257592777,
+        "ci95": [
+          3.165850532768131,
+          3.19427141995898
+        ]
+      }
+    },
+    {
+      "varying_features": 8,
+      "group_size": 64,
+      "reported": {
+        "arm": 4.97,
+        "intel": 6.17
+      },
+      "measured": {
+        "quiet_linux_geometric_mean": 7.493048153413685,
+        "ci95": [
+          7.451629959698288,
+          7.5346965607575
+        ]
+      }
+    },
+    {
+      "varying_features": 8,
+      "group_size": 128,
+      "reported": {
+        "arm": 6.22,
+        "intel": 8.12
+      },
+      "measured": {
+        "quiet_linux_geometric_mean": 10.122407886510313,
+        "ci95": [
+          10.06794998150323,
+          10.177160356292074
+        ]
+      }
+    }
+  ],
+  "verdict": "inconclusive",
+  "scope": "Verified correctness and the speedup trends on the tested Linux host. Exact Arm and Intel figures remain unverified."
+}

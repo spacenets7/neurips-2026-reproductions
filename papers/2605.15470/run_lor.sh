@@ -24,7 +24,7 @@ printf '%s  %s\n' '768701d1451d53354416454cce8c1705ad83cca8b00f44dcc0b8e13d098c6
 if [[ ! -x .venv/bin/python ]]; then
   uv venv --python 3.13.14 .venv
 fi
-uv pip install --python .venv/bin/python -r requirements-lor.txt ./oceanbench-db2b572049502766a422abc5ea3c20c56563bce4.zip
+uv pip install --python .venv/bin/python -r requirements.txt ./oceanbench-db2b572049502766a422abc5ea3c20c56563bce4.zip
 uv pip check --python .venv/bin/python
 .venv/bin/python --version
 

@@ -28,9 +28,13 @@ The paper READMEs give the pinned upstream revisions, dependencies, full replay 
 
 ## Repository layout
 
-- [papers/](papers/) contains the experiment scripts, environment files, numerical results, and logs, including failed runs.
-- [traces/](traces/) contains the archived records from the original reproduction work. The submitted Lor traces are linked in the results table above.
+- [papers/](papers/) contains the experiment scripts, environment files, machine-readable `results.json`, saved results, participant takeaways, and run logs, including failed runs.
+- [followup/](followup/) contains the pre-registered December follow-up campaign runs, frozen protocols, and verification script (`python -B followup/check_followup.py`).
+- [traces/](traces/) contains the submitted redacted Lor agent trace datasets matching the five public Hugging Face trace repositories.
 - [explorers/](explorers/) contains the four comparison apps with CSV export. Regenerate them from the committed results with [build_explorers.py](tools/build_explorers.py).
+- [source-audit/](source-audit/) contains public repository and OceanBench observation-archive provenance checks.
+- [further-checks/](further-checks/) contains the post-hoc Njord spatial-coverage weighting sensitivity check.
+- [submission-audit/](submission-audit/) contains the Space sync, preflight checker, public-artifact audit, and form handoff records.
 - [Submission links](SUBMISSION-LINKS.md) maps papers to their submitted Spaces, trace datasets, and award categories.
 
 Upstream code and data retain their original terms. The paper READMEs identify the sources and revisions.

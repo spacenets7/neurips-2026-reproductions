@@ -1,0 +1,82 @@
+{
+  "status": "exploratory analysis of saved 2024 matched observations",
+  "bootstrap": {
+    "seed": 260515471,
+    "block_weeks": 4,
+    "replicates": 10000
+  },
+  "leads": {
+    "1": {
+      "matched_rows": 76363,
+      "exact_duplicate_rows": 58,
+      "coverage": {
+        "january": {
+          "dates": 4,
+          "median_rows_per_date": 3869.0,
+          "median_occupied_5_degree_cells": 364.5
+        },
+        "february_to_december": {
+          "dates": 48,
+          "median_rows_per_date": 1256.0,
+          "median_occupied_5_degree_cells": 348.5
+        }
+      },
+      "weighting": {
+        "5": {
+          "njord_rmse": 0.9464448001368287,
+          "glo12_rmse": 0.9559499723369899,
+          "glo12_minus_njord": 0.009505172200161116,
+          "bootstrap_95_interval": [
+            0.004908854578541733,
+            0.01471094436987297
+          ]
+        },
+        "10": {
+          "njord_rmse": 0.9003255883100988,
+          "glo12_rmse": 0.9107951429632025,
+          "glo12_minus_njord": 0.01046955465310373,
+          "bootstrap_95_interval": [
+            0.006197098066037077,
+            0.015548292049468393
+          ]
+        }
+      }
+    },
+    "3": {
+      "matched_rows": 75534,
+      "exact_duplicate_rows": 81,
+      "coverage": {
+        "january": {
+          "dates": 4,
+          "median_rows_per_date": 4117.5,
+          "median_occupied_5_degree_cells": 368.5
+        },
+        "february_to_december": {
+          "dates": 48,
+          "median_rows_per_date": 1239.0,
+          "median_occupied_5_degree_cells": 345.0
+        }
+      },
+      "weighting": {
+        "5": {
+          "njord_rmse": 0.9619636806148443,
+          "glo12_rmse": 0.9763933136432648,
+          "glo12_minus_njord": 0.014429633028420485,
+          "bootstrap_95_interval": [
+            0.0076089086665687145,
+            0.023056918339918298
+          ]
+        },
+        "10": {
+          "njord_rmse": 0.9204290811854933,
+          "glo12_rmse": 0.9361542078011439,
+          "glo12_minus_njord": 0.01572512661565062,
+          "bootstrap_95_interval": [
+            0.009129703669883638,
+            0.023826382094918497
+          ]
+        }
+      }
+    }
+  }
+}

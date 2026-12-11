@@ -1,0 +1,51 @@
+{
+  "claim_id": "2510.26401/table-2",
+  "entrypoint": "local/reproduce.py",
+  "metric": "Pooled standardised test RMSE",
+  "reported": {
+    "clean": {
+      "MOGP": 0.12,
+      "R-MOGP": 0.12
+    },
+    "uniform": {
+      "MOGP": 2.27,
+      "R-MOGP": 0.17
+    },
+    "asymmetric": {
+      "MOGP": 2.18,
+      "R-MOGP": 0.16
+    }
+  },
+  "measured": {
+    "original_seeds_0_through_9": {
+      "clean": {
+        "MOGP": 0.122,
+        "R-MOGP": 0.132
+      },
+      "uniform": {
+        "MOGP": 2.227,
+        "R-MOGP": 0.152
+      },
+      "asymmetric": {
+        "MOGP": 2.256,
+        "R-MOGP": 0.153
+      }
+    },
+    "fresh_seeds_40_through_69": {
+      "none": {
+        "MOGP": 0.1317017473541528,
+        "R-MOGP": 0.131117791173399
+      },
+      "uniform": {
+        "MOGP": 2.276255807286401,
+        "R-MOGP": 0.18228149328827542
+      },
+      "asymmetric": {
+        "MOGP": 2.224402614667608,
+        "R-MOGP": 0.15815608405305426
+      }
+    }
+  },
+  "verdict": "inconclusive",
+  "scope": "The outlier advantage was reproduced. Exact clean Table 2 values remain inconclusive."
+}

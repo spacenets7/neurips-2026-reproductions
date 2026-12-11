@@ -1,0 +1,17 @@
+Subject: Figure 3 reproduction on Cora (GIST, arXiv v4)
+
+Hi GIST authors,
+
+I’m reproducing Figure 3 on Cora. I recovered the approximate inverse-square-root convergence rate in some reconstructions, but the error at r=256 is higher than the figure reports. Could you share the script and configuration that generated Figure 3?
+
+If the script is unavailable, these details would let me match the setup:
+
+- Was the finite-r estimator the closed-form arc-cosine kernel on projected rows, or an attention matrix built from coordinatewise ReLU features?
+- Which form of P, projection sampler, component centering and L2 normalization were used?
+- Were zero rows or disconnected components excluded before row normalization and Frobenius scoring? Were diagonal entries included?
+- If the run used the attention implementation, what head count and ReLU threshold did you use?
+
+My reproduction and protocol notes are here:
+https://github.com/spacenets7/neurips-2026-reproductions/tree/main/followup/2603.16849
+
+Thank you for any details you can share.

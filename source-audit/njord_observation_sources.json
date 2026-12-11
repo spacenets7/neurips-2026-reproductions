@@ -1,0 +1,336 @@
+{
+  "scope": "Four-day exploratory audit. Row linkage uses time, rounded coordinates and depth, plus 0.0001 degree Celsius temperature agreement. Unlinked or ambiguous rows remain unassigned.",
+  "results": [
+    {
+      "date": "2024-01-04",
+      "original": {
+        "total_rows": 673632,
+        "finite_temperature": 334496,
+        "surface_temperature": 2941,
+        "temperature_1_to_under_5m": 3543,
+        "source": "Copernicus Marine S3 (INSITU NRT) + SEALEVEL_GLO_PHY_L3_MY_008_062",
+        "platform_columns": [],
+        "archive_scorer_selected": 3543,
+        "matched_njord_and_glo12": 3508
+      },
+      "newer_basis": {
+        "total_rows": 674173,
+        "finite_temperature": 329163,
+        "surface_temperature": 2941,
+        "temperature_1_to_under_5m": 3530,
+        "surface_rows_by_source": {
+          "834": 2,
+          "836": 11,
+          "838": 2,
+          "841": 14,
+          "844": 28,
+          "846": 6,
+          "853": 173,
+          "854": 156,
+          "862": 67,
+          "875": 2,
+          "876": 3,
+          "877": 3,
+          "878": 6,
+          "drifting surface float": 2412,
+          "unknown": 56
+        },
+        "rows_1_to_under_5m_by_source": {
+          "830": 3,
+          "834": 32,
+          "836": 82,
+          "837": 16,
+          "838": 28,
+          "841": 42,
+          "844": 350,
+          "846": 100,
+          "849": 1,
+          "853": 1190,
+          "854": 1229,
+          "862": 181,
+          "863": 45,
+          "865": 2,
+          "869": 21,
+          "875": 12,
+          "876": 12,
+          "877": 12,
+          "878": 17,
+          "879": 4,
+          "881": 3,
+          "882": 5,
+          "drifting surface float": 143
+        },
+        "basis": "2024-v2.1.0",
+        "manifest_url": "https://s3.waw3-1.cloudferro.com/oceanbench-bucket/public/observations2024-v2/20240104.manifest.json",
+        "row_counts_before_policy": {
+          "currents": 26715,
+          "drifter_sst": 2611,
+          "profiles": 332249,
+          "sla": 312598
+        },
+        "row_counts_after_policy": {
+          "currents": 22800,
+          "drifter_sst": 2611,
+          "profiles": 326558,
+          "sla": 307314
+        }
+      },
+      "legacy_to_v2_linkage": {
+        "matched_legacy_rows": 3508,
+        "linked_legacy_rows": 3437,
+        "ambiguous": 8,
+        "unlinked": 63,
+        "counts_by_v2_platform_source": {
+          "854": 1229,
+          "853": 1137,
+          "844": 341,
+          "862": 181,
+          "drifting surface float": 132,
+          "846": 93,
+          "836": 82,
+          "863": 45,
+          "841": 42,
+          "834": 32,
+          "838": 28,
+          "869": 21,
+          "878": 17,
+          "876": 12,
+          "875": 12,
+          "877": 12,
+          "882": 5,
+          "837": 4,
+          "879": 4,
+          "881": 3,
+          "865": 2,
+          "830": 2,
+          "849": 1
+        },
+        "distinct_platform_codes": 445,
+        "distinct_platform_time_pairs": 531,
+        "mean_unique_depths_per_platform_time": 6.265536723163842,
+        "median_unique_depths_per_platform_time": 2
+      }
+    },
+    {
+      "date": "2024-01-25",
+      "original": {
+        "total_rows": 659673,
+        "finite_temperature": 326616,
+        "surface_temperature": 3090,
+        "temperature_1_to_under_5m": 3766,
+        "source": "Copernicus Marine S3 (INSITU NRT) + SEALEVEL_GLO_PHY_L3_MY_008_062",
+        "platform_columns": [],
+        "archive_scorer_selected": 3766,
+        "matched_njord_and_glo12": 3744
+      },
+      "newer_basis": {
+        "total_rows": 660007,
+        "finite_temperature": 319016,
+        "surface_temperature": 3090,
+        "temperature_1_to_under_5m": 3759,
+        "surface_rows_by_source": {
+          "836": 8,
+          "841": 5,
+          "844": 23,
+          "853": 169,
+          "854": 158,
+          "862": 50,
+          "874": 60,
+          "877": 3,
+          "878": 6,
+          "884": 4,
+          "drifting surface float": 2588,
+          "unknown": 16
+        },
+        "rows_1_to_under_5m_by_source": {
+          "830": 4,
+          "834": 20,
+          "836": 55,
+          "837": 16,
+          "838": 18,
+          "841": 16,
+          "844": 334,
+          "846": 95,
+          "849": 1,
+          "853": 1195,
+          "854": 1366,
+          "862": 157,
+          "863": 49,
+          "869": 16,
+          "870": 1,
+          "874": 186,
+          "875": 8,
+          "876": 10,
+          "877": 10,
+          "878": 14,
+          "881": 2,
+          "882": 4,
+          "884": 36,
+          "drifting surface float": 146
+        },
+        "basis": "2024-v2.1.0",
+        "manifest_url": "https://s3.waw3-1.cloudferro.com/oceanbench-bucket/public/observations2024-v2/20240125.manifest.json",
+        "row_counts_before_policy": {
+          "currents": 27410,
+          "drifter_sst": 2750,
+          "profiles": 324250,
+          "sla": 305597
+        },
+        "row_counts_after_policy": {
+          "currents": 23539,
+          "drifter_sst": 2750,
+          "profiles": 316277,
+          "sla": 300622
+        }
+      },
+      "legacy_to_v2_linkage": {
+        "matched_legacy_rows": 3744,
+        "linked_legacy_rows": 3686,
+        "ambiguous": 8,
+        "unlinked": 50,
+        "counts_by_v2_platform_source": {
+          "854": 1366,
+          "853": 1194,
+          "844": 324,
+          "874": 186,
+          "drifting surface float": 141,
+          "862": 130,
+          "846": 88,
+          "836": 51,
+          "863": 47,
+          "884": 36,
+          "834": 20,
+          "838": 18,
+          "841": 16,
+          "869": 16,
+          "878": 14,
+          "877": 10,
+          "875": 8,
+          "876": 5,
+          "882": 4,
+          "837": 4,
+          "830": 4,
+          "881": 2,
+          "870": 1,
+          "849": 1
+        },
+        "distinct_platform_codes": 448,
+        "distinct_platform_time_pairs": 527,
+        "mean_unique_depths_per_platform_time": 6.751423149905123,
+        "median_unique_depths_per_platform_time": 1
+      }
+    },
+    {
+      "date": "2024-02-01",
+      "original": {
+        "total_rows": 608552,
+        "finite_temperature": 258631,
+        "surface_temperature": 2638,
+        "temperature_1_to_under_5m": 1200,
+        "source": "Copernicus Marine S3 (INSITU NRT) + SEALEVEL_GLO_PHY_L3_MY_008_062",
+        "platform_columns": [],
+        "archive_scorer_selected": 1200,
+        "matched_njord_and_glo12": 1145
+      },
+      "newer_basis": {
+        "total_rows": 610333,
+        "finite_temperature": 256666,
+        "surface_temperature": 2638,
+        "temperature_1_to_under_5m": 1200,
+        "surface_rows_by_source": {
+          "drifting subsurface profiling float": 181,
+          "drifting surface float": 2440,
+          "unknown": 17
+        },
+        "rows_1_to_under_5m_by_source": {
+          "drifting subsurface profiling float": 1057,
+          "drifting surface float": 143
+        },
+        "basis": "2024-v2.1.0",
+        "manifest_url": "https://s3.waw3-1.cloudferro.com/oceanbench-bucket/public/observations2024-v2/20240201.manifest.json",
+        "row_counts_before_policy": {
+          "currents": 27374,
+          "drifter_sst": 2600,
+          "profiles": 256617,
+          "sla": 323742
+        },
+        "row_counts_after_policy": {
+          "currents": 23419,
+          "drifter_sst": 2600,
+          "profiles": 254082,
+          "sla": 319171
+        }
+      },
+      "legacy_to_v2_linkage": {
+        "matched_legacy_rows": 1145,
+        "linked_legacy_rows": 1114,
+        "ambiguous": 0,
+        "unlinked": 31,
+        "counts_by_v2_platform_source": {
+          "drifting subsurface profiling float": 977,
+          "drifting surface float": 137
+        },
+        "distinct_platform_codes": 408,
+        "distinct_platform_time_pairs": 487,
+        "mean_unique_depths_per_platform_time": 2.2874743326488707,
+        "median_unique_depths_per_platform_time": 1
+      }
+    },
+    {
+      "date": "2024-02-08",
+      "original": {
+        "total_rows": 636855,
+        "finite_temperature": 292072,
+        "surface_temperature": 2781,
+        "temperature_1_to_under_5m": 1547,
+        "source": "Copernicus Marine S3 (INSITU NRT) + SEALEVEL_GLO_PHY_L3_MY_008_062",
+        "platform_columns": [],
+        "archive_scorer_selected": 1547,
+        "matched_njord_and_glo12": 1264
+      },
+      "newer_basis": {
+        "total_rows": 637234,
+        "finite_temperature": 289154,
+        "surface_temperature": 2781,
+        "temperature_1_to_under_5m": 1542,
+        "surface_rows_by_source": {
+          "drifting subsurface profiling float": 251,
+          "drifting surface float": 2493,
+          "unknown": 37
+        },
+        "rows_1_to_under_5m_by_source": {
+          "drifting subsurface profiling float": 1396,
+          "drifting surface float": 146
+        },
+        "basis": "2024-v2.1.0",
+        "manifest_url": "https://s3.waw3-1.cloudferro.com/oceanbench-bucket/public/observations2024-v2/20240208.manifest.json",
+        "row_counts_before_policy": {
+          "currents": 27637,
+          "drifter_sst": 2676,
+          "profiles": 291367,
+          "sla": 315554
+        },
+        "row_counts_after_policy": {
+          "currents": 23674,
+          "drifter_sst": 2676,
+          "profiles": 286551,
+          "sla": 310563
+        }
+      },
+      "legacy_to_v2_linkage": {
+        "matched_legacy_rows": 1264,
+        "linked_legacy_rows": 1236,
+        "ambiguous": 0,
+        "unlinked": 28,
+        "counts_by_v2_platform_source": {
+          "drifting subsurface profiling float": 1094,
+          "drifting surface float": 142
+        },
+        "distinct_platform_codes": 438,
+        "distinct_platform_time_pairs": 525,
+        "mean_unique_depths_per_platform_time": 2.354285714285714,
+        "median_unique_depths_per_platform_time": 1
+      }
+    }
+  ]
+}

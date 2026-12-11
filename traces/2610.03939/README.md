@@ -1,21 +1,21 @@
 ---
-pretty_name: TreeWalker Table 10 Codex Trace
+pretty_name: TreeWalker · Table 10 Lor follow-up trace
 tags:
+  - format:agent-traces
   - agent-trace
-  - codex
+  - lor
   - neurips-2026-repro
 ---
 
-# TreeWalker Table 10 Codex trace
+# TreeWalker · Table 10 Lor follow-up trace
 
-The user-visible Codex activity covers workload preparation, a failed setup, the recovery and
-benchmark launch, and analysis of the resulting Table 10 measurements. It has 29 events
-from the original run, including command records, completion updates, assistant messages,
-and paper searches. The original experiment was started as background work.
-Event numbers preserve the activity order. Timestamps reflect activity updates and can overlap.
+This dataset contains the native Lor conversation export for the five-paper follow-up campaign.
+The conversation covers this paper's follow-up experiment along with the other four papers.
+The [reproduction Space](https://huggingface.co/spaces/spacenets/2610.03939) contains the original and follow-up evidence.
 
-The export contains the TreeWalker portion of a multi-paper session. Personal paths and
-identifiers are redacted. A few long tool outputs are excerpted. The reproduction Space
-contains the full benchmark and build logs.
+- [transcript.md](transcript.md) contains all 69 exported messages in order. The attachment index was omitted.
+- [trace.jsonl](trace.jsonl) contains the same 69 messages in Session Trace Simple Format with one session header.
+- [verification.json](verification.json) records the source and published transcript checksums and the message counts.
 
-[Paper](https://arxiv.org/abs/2610.03939) · [Reproduction Space](https://huggingface.co/spaces/spacenets/2610.03939)
+The native Lor ZIP supplied the user and assistant messages. The export lacked structured tool-call and tool-result records.
+The [follow-up evidence](https://github.com/spacenets7/neurips-2026-reproductions/tree/main/followup/2610.03939) carries the experiment code and logs.

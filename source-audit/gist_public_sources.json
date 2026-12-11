@@ -1,0 +1,27 @@
+{
+  "checked_utc": "2026-12-08T12:55:39.644441+00:00",
+  "paper_latest_version": "v4",
+  "default_branch_head": "ada446b79680f9739b36faafe64d6f98db4fc545",
+  "default_branch_matches_audited_commit": true,
+  "branches": {
+    "dependabot/uv/filelock-4.3.0": {
+      "commit": "591cfd0db974f705b4025c9d45514db58e263c1b",
+      "scripts": [
+        "scripts/airfrans_factor.py",
+        "scripts/generate_embeddings.py"
+      ],
+      "figure_candidates": []
+    },
+    "main": {
+      "commit": "ada446b79680f9739b36faafe64d6f98db4fc545",
+      "scripts": [
+        "scripts/airfrans_factor.py",
+        "scripts/generate_embeddings.py"
+      ],
+      "figure_candidates": []
+    }
+  },
+  "public_release_count": 0,
+  "matching_issue_titles": [],
+  "scope": "Public branch file names, release listing, issue titles and arXiv version. Any candidate needs manual protocol review."
+}

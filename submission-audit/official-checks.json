@@ -1,0 +1,572 @@
+{
+  "2605.01136": {
+    "space_id": "spacenets/2605.01136",
+    "sha": "9f4aea666ededc10058a42af664bba718577010f",
+    "space_author": "spacenets",
+    "commit_authors": [
+      "spacenets"
+    ],
+    "arxiv_id": "2605.01136",
+    "paper": {
+      "arxiv_id": "2605.01136",
+      "title": "Spectral Graph Sparsification Preserves Representation Geometry in Graph Neural Networks",
+      "authors": "Sanjukta Krishnagopal",
+      "claim": "Matched dense/sparsified graph training runs in the paper exhibit small finite-time parameter gaps that increase with measured graph distortion, providing qualitative support for a conditional finite-time stability analysis.",
+      "source": "Figure 2",
+      "url": "https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers#2605.01136"
+    },
+    "detected_papers": [
+      "2605.01136"
+    ],
+    "complete": true,
+    "items": [
+      {
+        "key": "space_public",
+        "label": "Space is public on the Hub",
+        "status": "pass",
+        "detail": "`spacenets/2605.01136` (static SDK, 21 files, commit `9f4aea66`)",
+        "required": true
+      },
+      {
+        "key": "paper",
+        "label": "Paper is on the claim list",
+        "status": "pass",
+        "detail": "[Spectral Graph Sparsification Preserves Representation Geometry in Graph Neural Networks](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers#2605.01136) (2605.01136)",
+        "required": true
+      },
+      {
+        "key": "code",
+        "label": "Code: one script that runs the experiment from start to finish",
+        "status": "pass",
+        "detail": "found `reproduce.py`",
+        "required": true
+      },
+      {
+        "key": "environment",
+        "label": "Environment: the exact software versions you used",
+        "status": "pass",
+        "detail": "found `requirements.txt`",
+        "required": true
+      },
+      {
+        "key": "results",
+        "label": "Results: the number the paper reports and the number you got",
+        "status": "pass",
+        "detail": "a results table in the README and `results.json`",
+        "required": true
+      },
+      {
+        "key": "logs",
+        "label": "Logs: the full output of every run, including failed ones",
+        "status": "pass",
+        "detail": "found `logs/00_clone.log`, `logs/01_environment.log`, `logs/03_author_figure2.log`, `logs/20261207-183925_spectral_full.log` and 1 more",
+        "required": true
+      },
+      {
+        "key": "verdict",
+        "label": "Verdict: verified, falsified or inconclusive, with a short reason",
+        "status": "pass",
+        "detail": "**verified**, also stated in the README",
+        "required": true
+      },
+      {
+        "key": "agent_trace",
+        "label": "Agent trace: the log of your agent session, in a public Hub dataset",
+        "status": "pass",
+        "detail": "`spacenets/2605.01136-repro-trace` (2 files)",
+        "required": true
+      },
+      {
+        "key": "secrets",
+        "label": "No keys or tokens in the Space",
+        "status": "pass",
+        "detail": "none found (17 text files scanned)",
+        "required": true
+      },
+      {
+        "key": "personal_data",
+        "label": "Personal data removed from logs and trace",
+        "status": "pass",
+        "detail": "no email addresses or home folders found",
+        "required": false
+      },
+      {
+        "key": "results_file",
+        "label": "Recommended: a machine-readable results file (`results.json` or `submission.yaml`)",
+        "status": "pass",
+        "detail": "`results.json` has the paper's value and yours",
+        "required": false
+      },
+      {
+        "key": "exact_env",
+        "label": "Recommended: an exact environment (a lockfile or a `Dockerfile`)",
+        "status": "warn",
+        "detail": "add `uv.lock` (`uv lock`) or a `Dockerfile` so the environment can be rebuilt exactly, not just installed again",
+        "required": false
+      },
+      {
+        "key": "trace_format",
+        "label": "Recommended: the raw agent session, with its tool calls, tagged `format:agent-traces`",
+        "status": "warn",
+        "detail": "`trace.jsonl` looks like a chat log without tool calls. Judges and the organisers can only replay a raw trace: upload the session file your agent saved, not a summary of it. Removing keys and personal data is fine; rewriting is not",
+        "required": false
+      }
+    ]
+  },
+  "2603.16849": {
+    "space_id": "spacenets/2603.16849",
+    "sha": "bd172c5c944eb636647eb39053c23f4152304c26",
+    "space_author": "spacenets",
+    "commit_authors": [
+      "spacenets"
+    ],
+    "arxiv_id": "2603.16849",
+    "paper": {
+      "arxiv_id": "2603.16849",
+      "title": "GIST: Gauge-Invariant Spectral Transformers for Scalable Graph Neural Operators",
+      "authors": "Mattia Rigotti, Nicholas Thumiger, Thomas Frick",
+      "claim": "Finite-dimensional random spectral embeddings approximate the gauge-invariant attention kernel with decreasing error; the paper reports roughly inverse-square-root convergence with projection dimension on Cora.",
+      "source": "Figure 3",
+      "url": "https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers#2603.16849"
+    },
+    "detected_papers": [
+      "2603.16849"
+    ],
+    "complete": true,
+    "items": [
+      {
+        "key": "space_public",
+        "label": "Space is public on the Hub",
+        "status": "pass",
+        "detail": "`spacenets/2603.16849` (static SDK, 45 files, commit `bd172c5c`)",
+        "required": true
+      },
+      {
+        "key": "paper",
+        "label": "Paper is on the claim list",
+        "status": "pass",
+        "detail": "[GIST: Gauge-Invariant Spectral Transformers for Scalable Graph Neural Operators](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers#2603.16849) (2603.16849)",
+        "required": true
+      },
+      {
+        "key": "code",
+        "label": "Code: one script that runs the experiment from start to finish",
+        "status": "pass",
+        "detail": "found `evidence/local/reproduce.py`",
+        "required": true
+      },
+      {
+        "key": "environment",
+        "label": "Environment: the exact software versions you used",
+        "status": "pass",
+        "detail": "found `evidence/local/requirements.txt`",
+        "required": true
+      },
+      {
+        "key": "results",
+        "label": "Results: the number the paper reports and the number you got",
+        "status": "pass",
+        "detail": "a results table in the README and `followup/results/e2_exact_quadrature.csv`, `followup/results/e3_seed_level.csv`, `results.json`",
+        "required": true
+      },
+      {
+        "key": "logs",
+        "label": "Logs: the full output of every run, including failed ones",
+        "status": "pass",
+        "detail": "found `evidence/local/logs/00_clone.log`, `evidence/local/logs/02_gist_smoke.log`, `evidence/local/logs/03_figure3_run.log`, `evidence/local/logs/04_gist_paper_smoke.log` and 6 more",
+        "required": true
+      },
+      {
+        "key": "verdict",
+        "label": "Verdict: verified, falsified or inconclusive, with a short reason",
+        "status": "pass",
+        "detail": "**inconclusive**, also stated in the README",
+        "required": true
+      },
+      {
+        "key": "agent_trace",
+        "label": "Agent trace: the log of your agent session, in a public Hub dataset",
+        "status": "pass",
+        "detail": "`spacenets/2603.16849-repro-trace` (3 files)",
+        "required": true
+      },
+      {
+        "key": "secrets",
+        "label": "No keys or tokens in the Space",
+        "status": "pass",
+        "detail": "none found (39 text files scanned)",
+        "required": true
+      },
+      {
+        "key": "personal_data",
+        "label": "Personal data removed from logs and trace",
+        "status": "pass",
+        "detail": "no email addresses or home folders found",
+        "required": false
+      },
+      {
+        "key": "results_file",
+        "label": "Recommended: a machine-readable results file (`results.json` or `submission.yaml`)",
+        "status": "pass",
+        "detail": "`results.json` has the paper's value and yours",
+        "required": false
+      },
+      {
+        "key": "exact_env",
+        "label": "Recommended: an exact environment (a lockfile or a `Dockerfile`)",
+        "status": "warn",
+        "detail": "add `uv.lock` (`uv lock`) or a `Dockerfile` so the environment can be rebuilt exactly, not just installed again",
+        "required": false
+      },
+      {
+        "key": "trace_format",
+        "label": "Recommended: the raw agent session, with its tool calls, tagged `format:agent-traces`",
+        "status": "pass",
+        "detail": "raw session with tool calls in `trace.jsonl`",
+        "required": false
+      }
+    ]
+  },
+  "2610.03939": {
+    "space_id": "spacenets/2610.03939",
+    "sha": "155cd577273f7042e306e0e97391ba93a6a164f5",
+    "space_author": "spacenets",
+    "commit_authors": [
+      "spacenets"
+    ],
+    "arxiv_id": "2610.03939",
+    "paper": {
+      "arxiv_id": "2610.03939",
+      "title": "TreeWalker: Partial Evaluation for Grouped Tree-Ensemble Inference",
+      "authors": "Durmus Karatay, Richard Newman",
+      "claim": "On the credit-card scenario benchmark (LightGBM, 500 trees, depth 8), TreeWalker beats its same-layout full walk in all 16 (k,G) configurations on both Intel and Arm. At G=128, Intel speedups are 15.15/12.82/10.32/8.12\u00d7 and Arm 9.21/8.38/7.37/6.22\u00d7 for k=1/2/4/8.",
+      "source": "Table 10 (Appendix F), page 23",
+      "url": "https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers#2610.03939"
+    },
+    "detected_papers": [
+      "2610.03939"
+    ],
+    "complete": true,
+    "items": [
+      {
+        "key": "space_public",
+        "label": "Space is public on the Hub",
+        "status": "pass",
+        "detail": "`spacenets/2610.03939` (static SDK, 133 files, commit `155cd577`)",
+        "required": true
+      },
+      {
+        "key": "paper",
+        "label": "Paper is on the claim list",
+        "status": "pass",
+        "detail": "[TreeWalker: Partial Evaluation for Grouped Tree-Ensemble Inference](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers#2610.03939) (2610.03939)",
+        "required": true
+      },
+      {
+        "key": "code",
+        "label": "Code: one script that runs the experiment from start to finish",
+        "status": "pass",
+        "detail": "found `evidence/reproduce.py`",
+        "required": true
+      },
+      {
+        "key": "environment",
+        "label": "Environment: the exact software versions you used",
+        "status": "pass",
+        "detail": "found `evidence/environment/uv.lock`",
+        "required": true
+      },
+      {
+        "key": "results",
+        "label": "Results: the number the paper reports and the number you got",
+        "status": "pass",
+        "detail": "a results table in the README and `results.json`",
+        "required": true
+      },
+      {
+        "key": "logs",
+        "label": "Logs: the full output of every run, including failed ones",
+        "status": "pass",
+        "detail": "found `evidence/logs/00_clone.log`, `evidence/logs/01_environment.log`, `evidence/logs/02_build.log`, `evidence/logs/03_prepare_dry.log` and 9 more",
+        "required": true
+      },
+      {
+        "key": "verdict",
+        "label": "Verdict: verified, falsified or inconclusive, with a short reason",
+        "status": "pass",
+        "detail": "**inconclusive**, also stated in the README",
+        "required": true
+      },
+      {
+        "key": "agent_trace",
+        "label": "Agent trace: the log of your agent session, in a public Hub dataset",
+        "status": "pass",
+        "detail": "`spacenets/2610.03939-repro-trace` (3 files)",
+        "required": true
+      },
+      {
+        "key": "secrets",
+        "label": "No keys or tokens in the Space",
+        "status": "pass",
+        "detail": "none found (42 text files scanned)",
+        "required": true
+      },
+      {
+        "key": "personal_data",
+        "label": "Personal data removed from logs and trace",
+        "status": "pass",
+        "detail": "no email addresses or home folders found",
+        "required": false
+      },
+      {
+        "key": "results_file",
+        "label": "Recommended: a machine-readable results file (`results.json` or `submission.yaml`)",
+        "status": "pass",
+        "detail": "`results.json` has the paper's value and yours",
+        "required": false
+      },
+      {
+        "key": "exact_env",
+        "label": "Recommended: an exact environment (a lockfile or a `Dockerfile`)",
+        "status": "pass",
+        "detail": "found `evidence/environment/uv.lock`",
+        "required": false
+      },
+      {
+        "key": "trace_format",
+        "label": "Recommended: the raw agent session, with its tool calls, tagged `format:agent-traces`",
+        "status": "warn",
+        "detail": "`trace.jsonl` looks like a chat log without tool calls. Judges and the organisers can only replay a raw trace: upload the session file your agent saved, not a summary of it. Removing keys and personal data is fine; rewriting is not",
+        "required": false
+      }
+    ]
+  },
+  "2510.26401": {
+    "space_id": "spacenets/2510.26401",
+    "sha": "a9b82d7663b7cdb65c1bce0a16722805500715a2",
+    "space_author": "spacenets",
+    "commit_authors": [
+      "spacenets"
+    ],
+    "arxiv_id": "2510.26401",
+    "paper": {
+      "arxiv_id": "2510.26401",
+      "title": "Outlier-Robust Multi-Output Gaussian Processes",
+      "authors": "Joshua Rooijakkers, Leiv R\u00f8nneberg, Francois-Xavier Briol, Jeremias Knoblauch, Matias Altamirano",
+      "claim": "On UCI Energy Efficiency with 10% of heating-load observations contaminated, R-MOGP reaches test RMSE 0.17 \u00b1 0.02 (uniform outliers) and 0.16 \u00b1 0.02 (asymmetric outliers) versus 2.27 \u00b1 0.29 and 2.18 \u00b1 0.18 for a standard MOGP with the same kernel, while matching the MOGP without outliers (0.12 \u00b1 0.01 for both).",
+      "source": "Table 2, page 9",
+      "url": "https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers#2510.26401"
+    },
+    "detected_papers": [
+      "2510.26401"
+    ],
+    "complete": true,
+    "items": [
+      {
+        "key": "space_public",
+        "label": "Space is public on the Hub",
+        "status": "pass",
+        "detail": "`spacenets/2510.26401` (static SDK, 34 files, commit `a9b82d76`)",
+        "required": true
+      },
+      {
+        "key": "paper",
+        "label": "Paper is on the claim list",
+        "status": "pass",
+        "detail": "[Outlier-Robust Multi-Output Gaussian Processes](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers#2510.26401) (2510.26401)",
+        "required": true
+      },
+      {
+        "key": "code",
+        "label": "Code: one script that runs the experiment from start to finish",
+        "status": "pass",
+        "detail": "found `evidence/local/reproduce.py`, `evidence/lor/run_clean_seeds.py`, `evidence/lor/run_paired.py`",
+        "required": true
+      },
+      {
+        "key": "environment",
+        "label": "Environment: the exact software versions you used",
+        "status": "pass",
+        "detail": "found `evidence/local/requirements.txt`",
+        "required": true
+      },
+      {
+        "key": "results",
+        "label": "Results: the number the paper reports and the number you got",
+        "status": "pass",
+        "detail": "a results table in the README and `evidence/local/results/comparison.json`, `evidence/local/results/energy_efficiency.csv`, `evidence/local/results/table2.csv` and 2 more",
+        "required": true
+      },
+      {
+        "key": "logs",
+        "label": "Logs: the full output of every run, including failed ones",
+        "status": "pass",
+        "detail": "found `evidence/local/logs/00_clone.log`, `evidence/local/logs/01_environment.log`, `evidence/local/logs/02_tf_compatibility.log`, `evidence/local/logs/03_smoke.log` and 6 more",
+        "required": true
+      },
+      {
+        "key": "verdict",
+        "label": "Verdict: verified, falsified or inconclusive, with a short reason",
+        "status": "pass",
+        "detail": "**inconclusive**, also stated in the README",
+        "required": true
+      },
+      {
+        "key": "agent_trace",
+        "label": "Agent trace: the log of your agent session, in a public Hub dataset",
+        "status": "pass",
+        "detail": "`spacenets/2510.26401-repro-trace` (3 files)",
+        "required": true
+      },
+      {
+        "key": "secrets",
+        "label": "No keys or tokens in the Space",
+        "status": "pass",
+        "detail": "none found (32 text files scanned)",
+        "required": true
+      },
+      {
+        "key": "personal_data",
+        "label": "Personal data removed from logs and trace",
+        "status": "pass",
+        "detail": "no email addresses or home folders found",
+        "required": false
+      },
+      {
+        "key": "results_file",
+        "label": "Recommended: a machine-readable results file (`results.json` or `submission.yaml`)",
+        "status": "pass",
+        "detail": "`results.json` has the paper's value and yours",
+        "required": false
+      },
+      {
+        "key": "exact_env",
+        "label": "Recommended: an exact environment (a lockfile or a `Dockerfile`)",
+        "status": "warn",
+        "detail": "add `uv.lock` (`uv lock`) or a `Dockerfile` so the environment can be rebuilt exactly, not just installed again",
+        "required": false
+      },
+      {
+        "key": "trace_format",
+        "label": "Recommended: the raw agent session, with its tool calls, tagged `format:agent-traces`",
+        "status": "pass",
+        "detail": "raw session with tool calls in `trace.jsonl`",
+        "required": false
+      }
+    ]
+  },
+  "2605.15470": {
+    "space_id": "spacenets/2605.15470",
+    "sha": "a2ef6b544d56eebc9b7aab6840d762c35eb69724",
+    "space_author": "spacenets",
+    "commit_authors": [
+      "spacenets"
+    ],
+    "arxiv_id": "2605.15470",
+    "paper": {
+      "arxiv_id": "2605.15470",
+      "title": "Njord: A Probabilistic Graph Neural Network for Ensemble Ocean Forecasting",
+      "authors": "Daniel Holmberg, Joel Oskarsson, Erik Wikingsson, Fredrik Lindsten, Teemu Roos",
+      "claim": "On the OceanBench IV-TT CLASS-4 observation track for 2024, Njord's 20-member ensemble mean has the lowest 0-5 m temperature RMSE at every reported lead time: 0.470 / 0.519 / 0.844 / 0.836 / 0.912 \u00b0C at days 1/3/5/7/10. The best competitor at each lead is GLO 12, at 0.491 / 0.570 / 0.865 / 0.881 / 0.961 \u00b0C.",
+      "source": "Table 11, page 34",
+      "url": "https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers#2605.15470"
+    },
+    "detected_papers": [
+      "2605.15470"
+    ],
+    "complete": true,
+    "items": [
+      {
+        "key": "space_public",
+        "label": "Space is public on the Hub",
+        "status": "pass",
+        "detail": "`spacenets/2605.15470` (static SDK, 155 files, commit `a2ef6b54`)",
+        "required": true
+      },
+      {
+        "key": "paper",
+        "label": "Paper is on the claim list",
+        "status": "pass",
+        "detail": "[Njord: A Probabilistic Graph Neural Network for Ensemble Ocean Forecasting](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers#2605.15470) (2605.15470)",
+        "required": true
+      },
+      {
+        "key": "code",
+        "label": "Code: one script that runs the experiment from start to finish",
+        "status": "pass",
+        "detail": "found `evidence/reproduce.py`, `evidence/run_class4_batched.py`, `evidence/run_lor.sh`",
+        "required": true
+      },
+      {
+        "key": "environment",
+        "label": "Environment: the exact software versions you used",
+        "status": "pass",
+        "detail": "found `evidence/requirements.txt`",
+        "required": true
+      },
+      {
+        "key": "results",
+        "label": "Results: the number the paper reports and the number you got",
+        "status": "pass",
+        "detail": "a results table in the README and `followup/results/main/glo12_matched_per_init_glo12_value.csv`, `followup/results/main/per_init_0-5m.csv`, `followup/results/main/summary_0-5m.json` and 1 more",
+        "required": true
+      },
+      {
+        "key": "logs",
+        "label": "Logs: the full output of every run, including failed ones",
+        "status": "pass",
+        "detail": "found `evidence/sandbox-attempt/logs/lor-pilot.log`, `evidence/sandbox-attempt/logs/mem-monitor.log`, `evidence/vm-run/logs/driver.log`, `evidence/vm-run/logs/lor-full.log` and 4 more",
+        "required": true
+      },
+      {
+        "key": "verdict",
+        "label": "Verdict: verified, falsified or inconclusive, with a short reason",
+        "status": "pass",
+        "detail": "**verified**, also stated in the README",
+        "required": true
+      },
+      {
+        "key": "agent_trace",
+        "label": "Agent trace: the log of your agent session, in a public Hub dataset",
+        "status": "pass",
+        "detail": "`spacenets/2605.15470-repro-trace` (3 files)",
+        "required": true
+      },
+      {
+        "key": "secrets",
+        "label": "No keys or tokens in the Space",
+        "status": "pass",
+        "detail": "none found (152 text files scanned)",
+        "required": true
+      },
+      {
+        "key": "personal_data",
+        "label": "Personal data removed from logs and trace",
+        "status": "pass",
+        "detail": "no email addresses or home folders found",
+        "required": false
+      },
+      {
+        "key": "results_file",
+        "label": "Recommended: a machine-readable results file (`results.json` or `submission.yaml`)",
+        "status": "pass",
+        "detail": "`results.json` has the paper's value and yours",
+        "required": false
+      },
+      {
+        "key": "exact_env",
+        "label": "Recommended: an exact environment (a lockfile or a `Dockerfile`)",
+        "status": "warn",
+        "detail": "add `uv.lock` (`uv lock`) or a `Dockerfile` so the environment can be rebuilt exactly, not just installed again",
+        "required": false
+      },
+      {
+        "key": "trace_format",
+        "label": "Recommended: the raw agent session, with its tool calls, tagged `format:agent-traces`",
+        "status": "pass",
+        "detail": "raw session with tool calls in `trace.jsonl`",
+        "required": false
+      }
+    ]
+  }
+}
