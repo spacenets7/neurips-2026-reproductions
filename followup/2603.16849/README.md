@@ -62,17 +62,16 @@ The 20-seed × {64, 256, 1024} Cora sweep therefore stays pending. The GPU candi
 pursued, and no GPU pilot was requested.
 
 ## Effect on the original verdict
-**Unchanged: inconclusive.** The diagnostic strengthens one point in the published README. The relu-Gram estimator with
-FastRP's sparse law converges to a law-dependent kernel, not to arc-cosine, so a relu-Gram reading of Figure 3 cannot give
-the plotted sparse curve with no floor. It cannot say which estimator the authors used, and it says nothing about the Cora
-magnitude (2–3% at r=256).
+**Unchanged: inconclusive.** The diagnostic strengthens one point in the published README. For the controlled inputs tested here, the ReLU-Gram estimator with
+FastRP's sparse law converges to a law-dependent kernel distinct from arc-cosine. The diagnostic does not identify the
+authors' estimator or establish the magnitude or limiting behavior of the Cora error in Figure 3.
 
 ## Files and commands
 ```bash
 python3 -B check_sparse_relu_population.py > results/e1_attached_script_output.json
 ~/gist_audit/.venv/bin/python -B -W ignore gist_operator_diagnostic.py --repo ~/campaign/work/2603.16849/gist --out results
 ```
-- `results/summary.json` (all criteria), `results/e3_seed_level.csv` (1,920 rows), `results/e2_exact_quadrature.csv`,
+- `results/summary.json` (all criteria), `results/e3_seed_level.csv` (960 rows, with two directed cross weights per row), `results/e2_exact_quadrature.csv`,
   `results/e1_exact_population.json`, logs in `logs/` (run log, timing JSON, sampler value check, release search).
 - `prior_audit/`: read-only copy of the prior GIST audit (source commit in `prior_audit/SOURCE_COMMIT.txt`).
 
